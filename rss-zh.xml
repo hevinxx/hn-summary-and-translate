@@ -6,324 +6,165 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Chinese (Simplified)</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:58:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:23:57 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-zh.xml"/>
     <item>
-      <title>我放弃了大型科技，转而使用人工智能进行构建</title>
-      <link>https://drawsolve.com/blog/building-with-ai</link>
-      <description>📝 人工智能消除了简单的工作，让你完成我期望与代理建立的艰苦工作，感觉就像拥有一个团队。有了代理，管道就消失了，剩下的是一系列架构权衡，代理团队准备好对每个错误的调用进行拆解和重写。公司本可以使用它们以更少的工程师来交付相同的产品。
+      <title>我是如何差点找到 eMudhra d=4 私钥的</title>
+      <link>https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</link>
+      <description>📝 我正在开发一个名为 badkeys 的工具，它可以识别不安全的加密公钥。我还已经收集了一些“有趣”的密钥，我会定期使用坏密钥进行扫描。 RSA 密钥有一个很大的公共指数。
 
 
-🔤 Original: I quit big tech to build with AI
+🔤 Original: How I almost found the eMudhra d=4 Private Key
 
-🔗 Read more: https://drawsolve.com/blog/building-with-ai</description>
-      <guid isPermaLink="true">https://drawsolve.com/blog/building-with-ai</guid>
-      <pubDate>Fri, 04 Dec 2026 00:55:48 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50754860</comments>
+🔗 Read more: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</description>
+      <guid isPermaLink="true">https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:15:31 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50758376</comments>
     </item>
     <item>
-      <title>Qwen4-35B-A3B</title>
-      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
-      <description>📝 8-Flash-Next，社区以非凡的创造力拥抱了 Qwen4 架构。 Qwen4 架构由 llama 等通用推理引擎支持。除了模型权重之外，我们还发布了 Qwen4 分词器/处理器的参考实现。
+      <title>没有线程的操作系统：Actor 模型</title>
+      <link>https://www.timdbg.com/posts/dbgos-actor-model/</link>
+      <description>📝 用户在键盘上键入内容，键盘 actor 向窗口管理器 actor 发送消息，窗口管理器 actor 向终端窗口 actor 发送消息，终端窗口 actor 向控制台应用程序的 actor 发送消息。网卡的 actor 向网络堆栈 actor 发送消息，网络堆栈 actor 向 http 服务器 actor 发送消息。宏生成模块的类型元数据。
 
-🔗 Read more: https://huggingface.co/Qwen/Qwen4-35B-A3B</description>
-      <guid isPermaLink="true">https://huggingface.co/Qwen/Qwen4-35B-A3B</guid>
-      <pubDate>Fri, 04 Dec 2026 02:12:12 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50755448</comments>
+
+🔤 Original: An OS with no threads: The Actor Model
+
+🔗 Read more: https://www.timdbg.com/posts/dbgos-actor-model/</description>
+      <guid isPermaLink="true">https://www.timdbg.com/posts/dbgos-actor-model/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:34:13 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50758542</comments>
     </item>
     <item>
-      <title>一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash</title>
-      <link>https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</link>
-      <description>📝 解码和 74 期间每秒 76 个令牌。在 91 中输出 6,862 个提交令牌。解码和 74 期间每秒 76 个令牌。
-
-
-🔤 Original: Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
-
-🔗 Read more: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</description>
-      <guid isPermaLink="true">https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</guid>
-      <pubDate>Thu, 03 Dec 2026 20:30:54 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50751970</comments>
+      <title>有PQC吗？</title>
+      <link>https://www.gotpqc.com</link>
+      <guid isPermaLink="true">https://www.gotpqc.com</guid>
+      <pubDate>Fri, 04 Dec 2026 11:50:20 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50759568</comments>
     </item>
     <item>
-      <title>开放重量模型落后了多少？</title>
-      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
-      <description>📝 1 405B 落后了 71 天，DeepSeek-R1 落后了 130 天，Kimi K3 落后了 95 天，Amazon Ergo 落后了 175 天。 Amazon Ergo 以 323 分领先美国开放重量模型，这一水平是 Claude Fable 5 早 177 天（约 6 个月）达到的。实验室可能已经通过私有模型更早地达到了这些分数。
+      <title>在 Chrome 中保持 HTTPS 连接安全</title>
+      <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
+      <description>📝 com Facebook LinkedIn 邮件 复制链接 Chrome 安全团队 分享 x.自 2027 年 3 月 15 日起，Chrome 打算停止信任使用 ECDSA P-256 (secp256r1) 的证书颁发机构 (CA) 密钥。在此日期之后，Chrome 将向使用链接到 ECDSA P-256 CA 的 TLS 证书访问网站的用户显示全页插页式广告。
 
 
-🔤 Original: How far behind are open-weight models?
+🔤 Original: Keeping HTTPS Connections Safe in Chrome
 
-🔗 Read more: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</description>
-      <guid isPermaLink="true">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
-      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50748168</comments>
+🔗 Read more: https://blog.google/security/keeping-https-connections-safe-in-chrome/</description>
+      <guid isPermaLink="true">https://blog.google/security/keeping-https-connections-safe-in-chrome/</guid>
+      <pubDate>Fri, 04 Dec 2026 05:16:56 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50756729</comments>
     </item>
     <item>
-      <title>雷克斯现在可供所有人使用</title>
-      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
-      <description>📝 它可以立即取代您当前的终端或多路复用器设置。你的工作还是你的。我们看不到您的会话、命令或输出，也不会收集有关您如何使用该应用程序的任何信息。
-
-
-🔤 Original: Rex is now available to everyone
-
-🔗 Read more: https://www.superlogical.com/updates/rex-available-to-everyone</description>
-      <guid isPermaLink="true">https://www.superlogical.com/updates/rex-available-to-everyone</guid>
-      <pubDate>Thu, 03 Dec 2026 17:20:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50749139</comments>
+      <title>Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单）</title>
+      <link>https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:35:38 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50760520</comments>
     </item>
     <item>
-      <title>Tailscale v1.106 中的后量子密钥交换</title>
-      <link>https://tailscale.com/blog/pqc-key-exchange</link>
-      <description>📝 106）介绍了这一转变的第一步：协议变更，保护我们用户的流量免受“现在收获，稍后解密”的攻击。目标是保护过去的流量免受未来针对 WireGuard 加密技术的攻击。任何攻击者都必须破坏 WireGuard 和 ML-KEM-768，才能从更新的 Tailscale 客户端记录的流量中恢复密钥。
+      <title>我们为什么不减少工作量？</title>
+      <link>https://teodordermendzhiev.com/writing/why-arent-we-working-less/</link>
+      <description>📝 在同一半个世纪里，每美国小时的产出增长了约 180%。生产力增长速度大约是薪酬增长速度的三倍。十分之一从劳动力流向资本。
 
 
-🔤 Original: Post-quantum key exchange in Tailscale v1.106
+🔤 Original: Why Aren't We Working Less?
 
-🔗 Read more: https://tailscale.com/blog/pqc-key-exchange</description>
-      <guid isPermaLink="true">https://tailscale.com/blog/pqc-key-exchange</guid>
-      <pubDate>Thu, 03 Dec 2026 18:29:02 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50750276</comments>
+🔗 Read more: https://teodordermendzhiev.com/writing/why-arent-we-working-less/</description>
+      <guid isPermaLink="true">https://teodordermendzhiev.com/writing/why-arent-we-working-less/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:21:58 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50760374</comments>
     </item>
     <item>
-      <title>Cloudflare 将在 2027 年完全后量子</title>
-      <link>https://blog.cloudflare.com/project-quantum-leap/</link>
-      <description>📝 我们关于后量子加密的第一篇博文发布于 2017 年，宣布开源后量子代码。Cloudflare 将要求关键供应商使用后量子加密技术来保护我们的数据。我们投资了后量子密码学。
+      <title>避免尴尬的成本越来越高</title>
+      <link>https://tornikeo.com/avoiding-embarrassment/</link>
+      <description>📝 智力无法解决的其他问题 @aporia9n 的帖子的其余部分提出了一些我完全同意的相同观点：那些一生都生活在奖励原始智力的环境（数学竞赛、精英大学、大型科技）中的人们高估了经济的运作方式。大多数人一生都在避免这些事情，这就是为什么这样做会带来丰厚的回报。没有人需要超级智能来弄清楚伦敦需要更多的住房。
 
 
-🔤 Original: Cloudflare will be fully post-quantum in 2027
+🔤 Original: Avoiding embarrassment is getting expensive
 
-🔗 Read more: https://blog.cloudflare.com/project-quantum-leap/</description>
-      <guid isPermaLink="true">https://blog.cloudflare.com/project-quantum-leap/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:26:38 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50744609</comments>
+🔗 Read more: https://tornikeo.com/avoiding-embarrassment/</description>
+      <guid isPermaLink="true">https://tornikeo.com/avoiding-embarrassment/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:29:18 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50757548</comments>
     </item>
     <item>
-      <title>MiniMax-M4，一种开放权重、原生多模态专家混合模型</title>
-      <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
-      <description>📝 为了继续扩展模型智能，我们通过深度模型-系统协同设计来最大限度地提高计算效率，同时在更广泛的加速器范围内扩展我们的可用计算能力。通过硬件感知模型设计，我们将训练和推理工作负载推向硬件电源墙，实现高计算利用率。联系我们 如需型号查询，请发送电子邮件至 model@minimax。
+      <title>生成式人工智能之后的智力债</title>
+      <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
+      <description>📝 他写道，交付首次代码就像陷入债务，坎宁安称之为“技术债务”。技术债务将成为不优雅代码的常见说法。他称之为“智力债务”。
 
 
-🔤 Original: MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model
+🔤 Original: Intellectual Debt After Generative AI
 
-🔗 Read more: https://github.com/MiniMax-AI/MiniMax-M4</description>
-      <guid isPermaLink="true">https://github.com/MiniMax-AI/MiniMax-M4</guid>
-      <pubDate>Thu, 03 Dec 2026 15:52:34 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50747624</comments>
+🔗 Read more: https://www.noemamag.com/intellectual-debt-after-generative-ai/</description>
+      <guid isPermaLink="true">https://www.noemamag.com/intellectual-debt-after-generative-ai/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:24:44 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50757517</comments>
     </item>
     <item>
-      <title>Laravel 的 COBOL</title>
-      <link>https://github.com/pihedy/laravel-cobol</link>
-      <description>📝 通过内容“/”通过内容“欢迎控制器”通过内容“索引”调用“路由获取”。通过内容“/users/{id}”通过内容“用户控制器”通过内容“显示”调用“路由获取”。通过内容“/users”通过内容“用户控制器”通过内容“存储”调用“路由-发布”。
+      <title>Memtest86+ v9.10 增加了对多路服务器的 NUMA 支持</title>
+      <link>https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</link>
+      <description>📝 过滤器加载 抱歉，出了点问题。请重新加载此页面。 10 该标签是使用提交者经过验证的签名进行签名的。
 
 
-🔤 Original: Laravel for COBOL
+🔤 Original: Memtest86+ v9.10 adds NUMA support for multi-socket servers
 
-🔗 Read more: https://github.com/pihedy/laravel-cobol</description>
-      <guid isPermaLink="true">https://github.com/pihedy/laravel-cobol</guid>
-      <pubDate>Thu, 03 Dec 2026 16:37:44 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50748433</comments>
+🔗 Read more: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</description>
+      <guid isPermaLink="true">https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</guid>
+      <pubDate>Fri, 04 Dec 2026 04:17:06 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50756380</comments>
     </item>
     <item>
-      <title>Prelude 9B 开放欧款</title>
-      <link>https://openeurollm.eu/blog/prelude-announcement</link>
-      <description>📝 Prelude 9B：OpenEuroLLM 的第一个开放模型🎶我们很自豪地宣布 Prelude 9B，这是 OpenEuroLLM 联盟的第一个官方模型：一个密集的纯文本基础模型和新模型系列的开篇注解。欧洲数据组合训练数据涵盖 35 种语言，具有浓郁的欧洲风味，取自 DCLM、Nemotron-CC、FinePDFs、HPLT 3。在去污英语基准上，Prelude 与其他类似规模的完全开放模型具有广泛的竞争力。
+      <title>纯文本会计</title>
+      <link>https://plaintextaccounting.org/</link>
+      <description>📝 纯文本会计是一种使用纯文本文件和高效、命令行友好的软件（如 Ledger、hledger 或 Beancount）进行簿记和会计的方法。快速链接 什么是纯文本会计。这是 PTA 应用明星的历史。
 
 
-🔤 Original: Prelude 9B open European model
+🔤 Original: Plain Text Accounting
 
-🔗 Read more: https://openeurollm.eu/blog/prelude-announcement</description>
-      <guid isPermaLink="true">https://openeurollm.eu/blog/prelude-announcement</guid>
-      <pubDate>Thu, 03 Dec 2026 17:32:51 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50749376</comments>
+🔗 Read more: https://plaintextaccounting.org/</description>
+      <guid isPermaLink="true">https://plaintextaccounting.org/</guid>
+      <pubDate>Fri, 04 Dec 2026 04:29:23 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50756452</comments>
     </item>
     <item>
-      <title>macOS 27.3：新的“辅助功能”权限警告</title>
-      <link>https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</link>
-      <description>📝 权限的用途是什么。与其他应用程序（非沙盒应用程序）交互。此权限不允许做什么。
+      <title>我是一名开发人员还是一名优秀的 Google 员工？ (2013)</title>
+      <link>https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler</link>
+      <description>📝 这是一个非常深刻的问题，值得回答。阅读算法、编程珍珠、设计模式。这是一件好事。
 
 
-🔤 Original: macOS 27.3: New "Accessibility" Permission Warning
+🔤 Original: Am I a developer or just a good Googler? (2013)
 
-🔗 Read more: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</description>
-      <guid isPermaLink="true">https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</guid>
-      <pubDate>Thu, 03 Dec 2026 21:41:18 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50752861</comments>
+🔗 Read more: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler</description>
+      <guid isPermaLink="true">https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler</guid>
+      <pubDate>Fri, 04 Dec 2026 01:49:01 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50755297</comments>
     </item>
     <item>
-      <title>如何在量子紧急情况下进行硬分叉以节省大部分资金（2024）</title>
-      <link>https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</link>
-      <description>📝 但如果我们没有那么多时间，而突然的量子跃迁早在这之前就发生了怎么办？区块链将不得不硬分叉，用户必须下载新的钱包软件，但很少有用户会损失资金。量子计算机的主要挑战如下。
+      <title>软件的未来是开源的</title>
+      <link>https://bexx.io/post/future-of-software-is-open-source/</link>
+      <description>📝 这种摩擦创造了一条天然护城河。这个障碍已经消失了。真正的开源保证即使供应商消失，工件仍然存在。
 
 
-🔤 Original: How to hard-fork to save most funds in a quantum emergency (2024)
+🔤 Original: Future of Software Is Open Source
 
-🔗 Read more: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</description>
-      <guid isPermaLink="true">https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</guid>
-      <pubDate>Thu, 03 Dec 2026 20:15:19 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50751763</comments>
+🔗 Read more: https://bexx.io/post/future-of-software-is-open-source/</description>
+      <guid isPermaLink="true">https://bexx.io/post/future-of-software-is-open-source/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:34:56 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50757204</comments>
     </item>
     <item>
-      <title>通过国际象棋棋手的走棋时间来识别他们的指纹</title>
-      <link>https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings</link>
-      <description>📝 在这个国际象棋指纹中，走棋时间的顺序很重要。思考时间 ÷ 3 分钟。是哪一手的号码。
+      <title>美国银行正在与广告巨头 Reddit、X 共享社会安全号码</title>
+      <link>https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</link>
+      <description>📝 com）我们输入的名字、姓氏、电子邮件地址和社会安全号码的哈希值。在这些应用程序中，哈希数据包括电子邮件地址、电话号码、社会安全号码、驾驶执照号码、护照号码和/或军人身份证号码。经过哈希处理的电子邮件地址仍然可以识别您的身份吗？
 
 
-🔤 Original: Fingerprinting Chess Players by Their Move Timings
+🔤 Original: US banks are sharing Social Security numbers with advertising giants Reddit, X
 
-🔗 Read more: https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings</description>
-      <guid isPermaLink="true">https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings</guid>
-      <pubDate>Thu, 03 Dec 2026 15:40:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50747426</comments>
-    </item>
-    <item>
-      <title>黄仁勋在参议院委员会出席会议时的挑衅态度</title>
-      <link>https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031</link>
-      <guid isPermaLink="true">https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031</guid>
-      <pubDate>Thu, 03 Dec 2026 23:09:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50753804</comments>
-    </item>
-    <item>
-      <title>2026 年 12 月的后量子正确答案</title>
-      <link>https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</link>
-      <description>📝 从承载您仍然关心的数据的连接开始。如果您使用 CDN，请检查它与浏览器协商的内容以及与您的源协商的内容。从最难更新的验证器开始。
-
-
-🔤 Original: The post-quantum right answers for December 2026
-
-🔗 Read more: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</description>
-      <guid isPermaLink="true">https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</guid>
-      <pubDate>Fri, 04 Dec 2026 00:33:40 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50754649</comments>
-    </item>
-    <item>
-      <title>克劳德的个人理财</title>
-      <link>https://claude.com/resources/articles/introducing-personal-finance-in-claude</link>
-      <description>📝 借助克劳德的个人理财，您可以安全地连接您的银行和卡帐户，并用您自己的话进行询问。访问权限是只读的，个人理财无法移动、管理或投资您的资金。对于您在中心外与 Claude 分享的任何内容，您的隐私设置均适用。
-
-
-🔤 Original: Personal Finance in Claude
-
-🔗 Read more: https://claude.com/resources/articles/introducing-personal-finance-in-claude</description>
-      <guid isPermaLink="true">https://claude.com/resources/articles/introducing-personal-finance-in-claude</guid>
-      <pubDate>Fri, 04 Dec 2026 00:23:05 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50754549</comments>
-    </item>
-    <item>
-      <title>通量 3.1 图像</title>
-      <link>https://bfl.ai/blog/flux-3-1</link>
-      <description>📝 1 Image 是世界上最快的前沿图像模型。原图原图。 ”12“用图像 2 中的颜色重新给房间上色”1234“将四张图像中的鸟放在一根电线上......”12“将图像 2 中的动物自然地放置在图像 1 的浴缸内。
-
-
-🔤 Original: Flux 3.1 Image
-
-🔗 Read more: https://bfl.ai/blog/flux-3-1</description>
-      <guid isPermaLink="true">https://bfl.ai/blog/flux-3-1</guid>
-      <pubDate>Thu, 03 Dec 2026 18:30:20 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50750293</comments>
-    </item>
-    <item>
-      <title>证书透明度搜索：所有 CT 日志、免费 JSON API</title>
-      <link>https://ctlogs.dev/</link>
-      <description>📝 com 列出为其颁发的每个证书。每个在域下经过认证的主机名，以及证书计数和首次/最后查看日期。将证书数据放入您的产品中。
-
-
-🔤 Original: Certificate Transparency Search: All CT Logs, Free JSON API
-
-🔗 Read more: https://ctlogs.dev/</description>
-      <guid isPermaLink="true">https://ctlogs.dev/</guid>
-      <pubDate>Fri, 04 Dec 2026 01:05:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50754944</comments>
-    </item>
-    <item>
-      <title>蜜罐可以攻击黑客代理</title>
-      <link>https://github.com/NebuSec/ArtexPot</link>
-      <description>📝 ArtexPot 蜜罐可以攻击黑客代理。 ArtexPot 是七个假目标，这样攻击本身就会以我们的代码在代理自己的容器内运行而结束。完整故事：ArtexPot：七个蜜罐攻击 Artex。
-
-
-🔤 Original: Honeypots that hack the hacking agent back
-
-🔗 Read more: https://github.com/NebuSec/ArtexPot</description>
-      <guid isPermaLink="true">https://github.com/NebuSec/ArtexPot</guid>
-      <pubDate>Thu, 03 Dec 2026 21:20:34 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50752625</comments>
-    </item>
-    <item>
-      <title>尼克斯操作系统 26.11</title>
-      <link>https://nixos.org/blog/announcements/2026/nixos-2611/</link>
-      <description>📝 大家好，我们是 Scrumplex 和 yayayayaka，NixOS 最新版本的发布经理。 NixOS 发行说明强调新模块向后不兼容性其他显着更改 Nixpkgs 发行说明强调向后不兼容性其他显着更改 Nixpkgs 库升级说明 ISO 映像下载 26. 我们还要感谢所有使此版本成为可能的贡献者。
-
-
-🔤 Original: NixOS 26.11
-
-🔗 Read more: https://nixos.org/blog/announcements/2026/nixos-2611/</description>
-      <guid isPermaLink="true">https://nixos.org/blog/announcements/2026/nixos-2611/</guid>
-      <pubDate>Thu, 03 Dec 2026 19:24:34 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50751083</comments>
-    </item>
-    <item>
-      <title>所有软件都很糟糕 (2007)</title>
-      <link>https://harmful.cat-v.org/software/</link>
-      <description>📝 但有一种品质是无法通过这种方式买到的——那就是可靠性。有害的东西危害较小的替代品 SGML、XML、YAML。 headed 11q 有害的东西是如此多余和无用，不需要替代：UTF-8 中的 Unicode BoM。
-
-
-🔤 Original: All software sucks (2007)
-
-🔗 Read more: https://harmful.cat-v.org/software/</description>
-      <guid isPermaLink="true">https://harmful.cat-v.org/software/</guid>
-      <pubDate>Thu, 03 Dec 2026 13:16:56 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50745164</comments>
-    </item>
-    <item>
-      <title>Show HN：Nixorium – NixOS 车队管理，在我学校实验室的日常使用中</title>
-      <link>https://github.com/giovantenne/nixorium</link>
-      <description>📝 每次启动时都有一个干净的桌面。每台学生 PC 均以相同的 GNOME 桌面和应用程序启动。在办公桌上帮助学生。
-
-
-🔤 Original: Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs
-
-🔗 Read more: https://github.com/giovantenne/nixorium</description>
-      <guid isPermaLink="true">https://github.com/giovantenne/nixorium</guid>
-      <pubDate>Thu, 03 Dec 2026 14:15:12 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50746009</comments>
-    </item>
-    <item>
-      <title>米斯特拉尔碰撞动力学，又名 Crashtral</title>
-      <link>https://mistral.ai/news/mistral-crash-dynamics/</link>
-      <description>📝 介绍米斯特拉尔碰撞动力学。亮点跨车辆学习，随着规模的扩大而改进。物理碰撞测试是。
-
-
-🔤 Original: Mistral Crash Dynamics, aka Crashtral
-
-🔗 Read more: https://mistral.ai/news/mistral-crash-dynamics/</description>
-      <guid isPermaLink="true">https://mistral.ai/news/mistral-crash-dynamics/</guid>
-      <pubDate>Thu, 03 Dec 2026 14:02:25 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50745806</comments>
-    </item>
-    <item>
-      <title>2030 年，Object Pascal 会是什么样子？</title>
-      <link>https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/</link>
-      <description>📝 [没有明显的投票] 谁知道这是来自 Free Pascal 的人说的。总的来说，这是关于帕斯卡的。我希望哈斯克尔成长。
-
-
-🔤 Original: What Could Object Pascal Look Like in 2030?
-
-🔗 Read more: https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/</description>
-      <guid isPermaLink="true">https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/</guid>
-      <pubDate>Thu, 03 Dec 2026 13:50:02 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50745638</comments>
-    </item>
-    <item>
-      <title>我如何不再害怕 9000 行 PR 并继续担任工程师</title>
-      <link>https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer</link>
-      <description>📝 好吧，是时候让代码审查再次变得有趣了。随着时间的推移，你的审阅技巧会从你的判断中学习。无论如何，为什么代码审查如此重要？
-
-
-🔤 Original: How I Stopped Dreading 9000-Line PRs and Remain the Engineer
-
-🔗 Read more: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer</description>
-      <guid isPermaLink="true">https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer</guid>
-      <pubDate>Thu, 03 Dec 2026 21:45:42 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50752914</comments>
+🔗 Read more: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</description>
+      <guid isPermaLink="true">https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:37:52 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50759957</comments>
     </item>
   </channel>
 </rss>
