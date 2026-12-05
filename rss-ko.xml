@@ -6,127 +6,16 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Korean</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:47:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:55:05 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ko.xml"/>
     <item>
-      <title>OpenSSH: "switch default key type generated to ECDSA NISTP384"</title>
-      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
-      <description>📝 File treeExpand file treeCollapse file treeOpen diff view settingsFilter optionsssh-keygen. cExpand file treeCollapse file treeOpen diff view settingsCollapse file‎ssh-keygen. c‎Copy file name to clipboardExpand all lines: ssh-keygen.
-
-🔗 Read more: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</description>
-      <guid isPermaLink="true">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
-      <pubDate>Sat, 05 Dec 2026 12:51:07 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50772977</comments>
-    </item>
-    <item>
-      <title>Mistral Vibe: The coding agent for chonky codebases</title>
-      <link>https://mistral.ai/products/vibe/</link>
-      <description>📝 Reading the role credentials. Using the role from outside. Revoke what they took.
-
-🔗 Read more: https://mistral.ai/products/vibe/</description>
-      <guid isPermaLink="true">https://mistral.ai/products/vibe/</guid>
-      <pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50774578</comments>
-    </item>
-    <item>
-      <title>Google Play Integrity locks out alternative operating systems</title>
-      <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
-      <description>📝 [1] Background[edit | edit source] As the Play Integrity API relies on Google to certify devices, any applications requiring MEETS_DEVICE_INTEGRITY or MEETS_STRONG_INTEGRITY are only allowed on operating systems that Google allows. "[9] The GrapheneOS attestation compatibility guide states that apps blocking the system through Play Integrity do so because GrapheneOS does not license Google Mobile Services and "these apps are enforcing Google's business interests rather than security. [11] GrapheneOS opposes that scheme as well, arguing it would replace Google's gatekeeping with a new vendor-managed allow-list rather than open access to any hardened operating system.
-
-🔗 Read more: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</description>
-      <guid isPermaLink="true">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</guid>
-      <pubDate>Sat, 05 Dec 2026 06:44:19 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50770970</comments>
-    </item>
-    <item>
-      <title>OpenEMR Electronic Health Record Platform Under Siege</title>
-      <link>https://www.vulncheck.com/blog/openemr-under-siege</link>
-      <description>📝 On November 9, the first attacks landed. Between November 9 and November 27, 2026, our canary network captured 1,053 OpenEMR-specific attacks. Read back xv_345b85ce.
-
-🔗 Read more: https://www.vulncheck.com/blog/openemr-under-siege</description>
-      <guid isPermaLink="true">https://www.vulncheck.com/blog/openemr-under-siege</guid>
-      <pubDate>Sat, 05 Dec 2026 12:37:21 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50772881</comments>
-    </item>
-    <item>
-      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
-      <link>https://openai.com/index/joint-statement-recent-advances-cryptography/</link>
-      <description>📝 December 5, 2026SecurityJoint statement from OpenAI and Anthropic on recent advances in cryptographyShareIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠(opens in a new window).
-
-🔗 Read more: https://openai.com/index/joint-statement-recent-advances-cryptography/</description>
-      <guid isPermaLink="true">https://openai.com/index/joint-statement-recent-advances-cryptography/</guid>
-      <pubDate>Sat, 05 Dec 2026 17:24:50 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50775658</comments>
-    </item>
-    <item>
-      <title>Reinforcement Learning from Verifiable Rewards (eBook)</title>
-      <link>https://rlvrbook.com/</link>
-      <description>📝 2026-09-05: Revised Chapter 3’s process reward explanations. 2026-09-22: Revised Chapter 4’s verifier explanations and Chapter 5’s reward shaping. GitHub Contributors Yaroslav Petrashko Citation You can cite this book directly with this BibTeX.
-
-🔗 Read more: https://rlvrbook.com/</description>
-      <guid isPermaLink="true">https://rlvrbook.com/</guid>
-      <pubDate>Sat, 05 Dec 2026 14:18:04 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50773827</comments>
-    </item>
-    <item>
-      <title>OpenAI mcpfs: MCP Filesystem Tools</title>
-      <link>https://github.com/openai/mcpfs</link>
-      <description>📝 Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. mkdir -p /tmp/openai-docs target/release/mcpfs-fusefs mount https://developers. Mount multiple servers mkdir -p /tmp/mcp target/release/mcpfs-fusefs mount /tmp/mcp \ --server docs https://developers.
-
-🔗 Read more: https://github.com/openai/mcpfs</description>
-      <guid isPermaLink="true">https://github.com/openai/mcpfs</guid>
-      <pubDate>Sat, 05 Dec 2026 13:06:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50773105</comments>
-    </item>
-    <item>
-      <title>Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic</title>
-      <link>https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/</link>
-      <description>📝 Why does this matter for your YubiKey. Newer firmware also supports Ed25519. None of that is public.
-
-🔗 Read more: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/</description>
-      <guid isPermaLink="true">https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/</guid>
-      <pubDate>Sat, 05 Dec 2026 14:00:02 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50773634</comments>
-    </item>
-    <item>
-      <title>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
-      <link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
-      <guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/10949968261487442</guid>
-      <pubDate>Sat, 05 Dec 2026 14:23:49 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50773867</comments>
-    </item>
-    <item>
-      <title>Show HN: Post-quantum secure boot for the ESP32 and Pico 2</title>
-      <link>https://github.com/microtun/microtun-boot</link>
-      <description>📝 microtun boot A secure boot bootloader written in Rust, using MCUboot's on-flash formats (image header, TLVs, trailer) with a post-quantum signature. Build and flash your own bootloader: follow the board index. License microtun boot is dual-licensed: Noncommercial license: the PolyForm Noncommercial License 1.
-
-🔗 Read more: https://github.com/microtun/microtun-boot</description>
-      <guid isPermaLink="true">https://github.com/microtun/microtun-boot</guid>
-      <pubDate>Sat, 05 Dec 2026 12:50:49 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50772972</comments>
-    </item>
-    <item>
-      <title>Your Attention Costs $100k</title>
-      <link>https://tornikeo.com/your-attention-costs-100k/</link>
-      <description>📝 Screenshots from doomers. Published X creator rate benchmarks from doomers. Doomers AI’s FAQ says every paid post carries X’s Paid Partnership label.
-
-🔗 Read more: https://tornikeo.com/your-attention-costs-100k/</description>
-      <guid isPermaLink="true">https://tornikeo.com/your-attention-costs-100k/</guid>
-      <pubDate>Sat, 05 Dec 2026 10:41:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50772169</comments>
-    </item>
-    <item>
-      <title>Exercise may increase muscle size primarily by reducing protein breakdown</title>
-      <link>https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1</link>
-      <guid isPermaLink="true">https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1</guid>
-      <pubDate>Sat, 05 Dec 2026 14:34:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50773964</comments>
-    </item>
-    <item>
-      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <title>암호화의 최근 발전에 관한 Anthropic과 OpenAI의 공동 성명</title>
       <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-      <description>📝 In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.
+      <description>📝 최근 몇 달 동안 Anthropic과 OpenAI의 연구원들은 미공개 모델을 테스트하면서 인터넷을 보호하는 일부 암호화에서 개별적으로 약점을 발견했습니다. 우리는 이러한 취약점을 미국 정부에 신속하게 보고했으며, 이후 공개할 내용과 시기 등에 대해 긴밀히 협의하는 등 책임감 있고 신속하게 움직여야 한다는 점을 강조하는 등 긴밀히 협력해 왔습니다. 이러한 약점은 격자 암호화에 관한 Anthropic의 최근 논문과도 관련이 없습니다.
+
+
+🔤 Original: Joint statement from Anthropic and OpenAI on recent advances in cryptography
 
 🔗 Read more: https://www.anthropic.com/news/joint-statement-cryptography</description>
       <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-cryptography</guid>
@@ -134,39 +23,195 @@
       <comments>https://news.ycombinator.com/item?id=50775641</comments>
     </item>
     <item>
-      <title>FreeHand</title>
-      <link>https://microsoft.github.io/FreeHand/</link>
-      <description>📝 Give the model a freehand. Give the model a freehand. Freehand returns all three to the model.
+      <title>산업용 UI의 최신 표준인 OpenBridge</title>
+      <link>https://www.openbridge.no</link>
+      <description>📝 OpenBridge 라이브러리 웹 구성 요소 OpenBridge 라이브러리 OpenBridge는 설계자에게 산업 작업장을 위한 포괄적인 오픈 소스 설계 도구 키트를 제공합니다. OpenBridge 인터페이스 설계를 위한 핵심 라이브러리입니다. 아이콘 보기 디자인 사례 실제 디자인 과제와 OpenBridge 시스템을 사용하여 이를 해결하는 방법을 살펴보세요.
 
-🔗 Read more: https://microsoft.github.io/FreeHand/</description>
-      <guid isPermaLink="true">https://microsoft.github.io/FreeHand/</guid>
-      <pubDate>Sat, 05 Dec 2026 05:29:40 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50770612</comments>
+
+🔤 Original: OpenBridge, a modern standard for industrial UIs
+
+🔗 Read more: https://www.openbridge.no</description>
+      <guid isPermaLink="true">https://www.openbridge.no</guid>
+      <pubDate>Sat, 05 Dec 2026 21:31:51 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50778049</comments>
     </item>
     <item>
-      <title>Just know stuff. (Or, how to achieve success in a machine learning PhD)</title>
-      <link>https://kidger.site/thoughts/just-know-stuff/</link>
-      <description>📝 Know your field inside-out. Learn Winograd convolutions. Know the universal approximation theorem.
+      <title>DKIM은 불운한 시기에 도입되었습니다. 또는 CVE-2008-0166의 20주년을 축하합니다.</title>
+      <link>https://dreamstation.systems/personal/dkimdebian.html</link>
+      <description>📝 DKIM과 별도로, 해당 도메인에서 보낸 메일이 승인되었음을 증명하기 위해 보내는 전자 메일에 암호화 방식으로 서명하는 표준인 DomainKeys Identified Mail이 이 무렵에 등장했습니다. DKIM에는 키 순환이 필요하지 않다고 언급했나요? 이메일을 보내는 도메인으로 범위를 좁히지 않고도 그 중 96개는 여전히 CVE-2008-0166 키를 제공합니다.
 
-🔗 Read more: https://kidger.site/thoughts/just-know-stuff/</description>
-      <guid isPermaLink="true">https://kidger.site/thoughts/just-know-stuff/</guid>
-      <pubDate>Sat, 05 Dec 2026 13:36:57 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50773386</comments>
+
+🔤 Original: DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166
+
+🔗 Read more: https://dreamstation.systems/personal/dkimdebian.html</description>
+      <guid isPermaLink="true">https://dreamstation.systems/personal/dkimdebian.html</guid>
+      <pubDate>Sat, 05 Dec 2026 19:12:56 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50776787</comments>
     </item>
     <item>
-      <title>Website where an animated cat generates your password</title>
-      <link>https://www.catpassword.com</link>
-      <description>📝 Cat Password keeps the current password in memory. Does Cat Password work offline. NIST password guidanceShould I still use a password manager.
+      <title>당신의 관심 비용은 $100,000입니다</title>
+      <link>https://tornikeo.com/your-attention-costs-100k/</link>
+      <description>📝 Doomers의 스크린샷. Doomers의 X 제작자 비율 벤치마크를 게시했습니다. Doomers AI의 FAQ에는 모든 유료 게시물에 X의 유료 파트너십 라벨이 표시되어 있다고 나와 있습니다.
 
-🔗 Read more: https://www.catpassword.com</description>
-      <guid isPermaLink="true">https://www.catpassword.com</guid>
-      <pubDate>Sat, 05 Dec 2026 13:49:49 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50773516</comments>
+
+🔤 Original: Your Attention Costs $100k
+
+🔗 Read more: https://tornikeo.com/your-attention-costs-100k/</description>
+      <guid isPermaLink="true">https://tornikeo.com/your-attention-costs-100k/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:41:53 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50772169</comments>
     </item>
     <item>
-      <title>Why not rewrite ESLint in Rust?</title>
+      <title>GTK 바인딩을 보관하고 있습니다.</title>
+      <link>https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601</link>
+      <description>📝 Crystal 왜냐하면 C와 C++로 10년 이상 일했기 때문에 C에서 코드를 읽는 것은 괜찮지만 glib C 코드를 작성하는 것은 고통스럽습니다. C에서 문자열을 사용하는 작업은 끔찍하다고 말하기에는 너무 "수동적"입니다. 그래서 바인딩이 거기에 있었고 그 이후로 나는 그것을 사용하고 있었습니다. TL;DR; AI를 사용하여 애플리케이션을 작성하고 C 코드를 읽어 AI가 작성한 내용을 이해할 수 있다면 요즘 IMHO는 Gtk용 바인딩을 사용하여 애플리케이션을 작성하는 것이 이치에 맞지 않습니다. 따라서 프로젝트를 보관하겠습니다. 패치, 버그 보고서, 시험해 보거나 함께 작성한 앱을 사용하여 도움을 주신 모든 분들께 감사드립니다.
+
+
+🔤 Original: I'm Archiving the GTK Bindings
+
+🔗 Read more: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601</description>
+      <guid isPermaLink="true">https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601</guid>
+      <pubDate>Sat, 05 Dec 2026 21:14:57 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50777899</comments>
+    </item>
+    <item>
+      <title>RSS는 여전히 작동합니다</title>
+      <link>https://toolbox.rss.here.now/</link>
+      <description>📝 가장 큰 호스팅 리더. 소셜 레이어가 포함된 호스팅 리더: 학습 필터로 피드를 훈련하고, 스토리를 공유하고, 원본 사이트 보기를 읽어보세요. RSS/Atom/JSON 피드 지원, 댓글 및 전체 텍스트 추출 기능을 갖춘 조용하고 빠르며 안정적인 호스팅 리더입니다.
+
+
+🔤 Original: RSS Still Works
+
+🔗 Read more: https://toolbox.rss.here.now/</description>
+      <guid isPermaLink="true">https://toolbox.rss.here.now/</guid>
+      <pubDate>Sat, 05 Dec 2026 21:37:19 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50778105</comments>
+    </item>
+    <item>
+      <title>OpenSSH: "생성된 기본 키 유형을 ECDSA NISTP384로 전환"</title>
+      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
+      <description>📝 파일 트리파일 트리 확장파일 트리 축소차이점 보기 설정 열기필터 옵션ssh-keygen. c파일 트리 확장파일 트리 축소Diff 보기 설정 열기파일 축소‎ssh-keygen. c‎파일 이름을 클립보드에 복사모든 줄 확장: ssh-keygen.
+
+
+🔤 Original: OpenSSH: "switch default key type generated to ECDSA NISTP384"
+
+🔗 Read more: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</description>
+      <guid isPermaLink="true">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
+      <pubDate>Sat, 05 Dec 2026 12:51:07 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50772977</comments>
+    </item>
+    <item>
+      <title>암호화폐 관련 소문이 더욱 구체적으로 변하고 있습니다.</title>
+      <link>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</link>
+      <description>📝 AES는 보안을 측정하는 표준이므로 x 비트의 보안은 공격이 x 비트 길이의 키로 AES를 깨는 것만큼 많은 계산을 필요로 한다는 것을 의미합니다. 대부분의 타원 곡선 암호화는 현재 128비트 보안을 제공하는 것으로 알려진 256비트 키를 기반으로 합니다. 85비트의 보안은 여전히 ​​많습니다.
+
+
+🔤 Original: Cryptography rumors are getting more specific
+
+🔗 Read more: https://www.johndcook.com/blog/2026/12/05/dlp-attack/</description>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/05/dlp-attack/</guid>
+      <pubDate>Sat, 05 Dec 2026 20:59:58 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50777765</comments>
+    </item>
+    <item>
+      <title>Mistral Vibe: 조잡한 코드베이스를 위한 코딩 에이전트</title>
+      <link>https://mistral.ai/products/vibe/</link>
+      <description>📝 역할 자격 증명을 읽는 중입니다. 외부에서 역할을 사용합니다. 그들이 가져간 것을 취소하십시오.
+
+
+🔤 Original: Mistral Vibe: The coding agent for chonky codebases
+
+🔗 Read more: https://mistral.ai/products/vibe/</description>
+      <guid isPermaLink="true">https://mistral.ai/products/vibe/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50774578</comments>
+    </item>
+    <item>
+      <title>예, P-256은 아마도 익었을 것입니다.</title>
+      <link>https://www.int08h.com/post/how-cooked-are-your-keys/</link>
+      <description>📝 다른 곡선은 어떻습니까? 이 모든 일이 시작된 이유. 2 이 모든 것이 무엇을 가리키는가?
+
+
+🔤 Original: Yes, P-256 is probably cooked
+
+🔗 Read more: https://www.int08h.com/post/how-cooked-are-your-keys/</description>
+      <guid isPermaLink="true">https://www.int08h.com/post/how-cooked-are-your-keys/</guid>
+      <pubDate>Sat, 05 Dec 2026 17:37:21 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50775795</comments>
+    </item>
+    <item>
+      <title>최소한 세 번째 모바일 OS 옵션이 필요함</title>
+      <link>https://blog.ovalerio.net/archives/3359</link>
+      <guid isPermaLink="true">https://blog.ovalerio.net/archives/3359</guid>
+      <pubDate>Sat, 05 Dec 2026 19:30:07 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50776982</comments>
+    </item>
+    <item>
+      <title>2026년 왕립학회 출판 사진 공모전 결선 진출자</title>
+      <link>https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</link>
+      <description>📝 총 500장의 이미지가 촬영되었습니다. 보정 프레임은 일식 후에 촬영되었습니다. 이미지는 일식 후 정렬되고, 쌓이고, 방사형으로 선명하게 보정되었습니다.
+
+
+🔤 Original: Royal Society Publishing Photography Competition Finalists 2026
+
+🔗 Read more: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</description>
+      <guid isPermaLink="true">https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</guid>
+      <pubDate>Sat, 05 Dec 2026 21:37:08 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50778103</comments>
+    </item>
+    <item>
+      <title>SF를 싫어하는 사람들을 위한 SF</title>
+      <link>https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/</link>
+      <description>📝 일부 SF 이야기는 SF를 좋아하지 않는다고 주장하는 사람들에게도 거의 전 세계적으로 사랑을 받고 있습니다. 그것은 공상 과학 소설이며 공상 과학 소설이 자주 탐구한 주제입니다. 우리를 울게 만드는 공상과학 소설이 더 많이 필요합니다.
+
+
+🔤 Original: Science Fiction for People Who Hate Science Fiction
+
+🔗 Read more: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/</description>
+      <guid isPermaLink="true">https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/</guid>
+      <pubDate>Sat, 05 Dec 2026 21:10:19 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50777858</comments>
+    </item>
+    <item>
+      <title>브라질, 유튜브의 가짜 AI 의사에 대한 청구서를 Google에 보냈습니다.</title>
+      <link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</link>
+      <guid isPermaLink="true">https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</guid>
+      <pubDate>Sat, 05 Dec 2026 21:20:56 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50777949</comments>
+    </item>
+    <item>
+      <title>Anthropic은 이상에 부응하지 않습니다.</title>
+      <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
+      <description>📝 어차피 그들이 추구하는 핑계는 기차를 멈출 수는 없지만 경쟁사보다 더 안전하게 경주할 수 있다는 것입니다. 이것은 약 3년 전의 일이었습니다. 때로는 그들이 책임을 회피하고 있다고 생각한다고 표현하면 그들은 무엇을 할 수 있을 것 같냐고 묻습니다.
+
+
+🔤 Original: Anthropic is not living up to its ideals
+
+🔗 Read more: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</description>
+      <guid isPermaLink="true">https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</guid>
+      <pubDate>Sat, 05 Dec 2026 20:43:01 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50777628</comments>
+    </item>
+    <item>
+      <title>올 어텐션 트랜스포머</title>
+      <link>https://arxiv.org/abs/1907.01470</link>
+      <description>📝 ) Litmaps Toggle Litmaps(Litmaps란 무엇입니까?) DagsHub Toggle DagsHub(DagsHub란 무엇입니까?) ScienceCast Toggle ScienceCast(ScienceCast란 무엇입니까?)
+
+
+🔤 Original: All-Attention Transformer
+
+🔗 Read more: https://arxiv.org/abs/1907.01470</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/1907.01470</guid>
+      <pubDate>Sat, 05 Dec 2026 20:52:00 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50777717</comments>
+    </item>
+    <item>
+      <title>Rust에서 ESLint를 다시 작성하면 어떨까요?</title>
       <link>https://github.com/eslint/eslint/discussions/21626</link>
-      <description>📝 Why not rewrite ESLint in Rust. They see that Rust-based linters are significantly faster than ESLint and they just think, “if ESLint did that, then ESLint would be faster too. Rust is fast, ESLint is not, therefore ESLint built on Rust is the answer.
+      <description>📝 Rust에서 ESLint를 다시 작성해 보세요. 그들은 Rust 기반 린터가 ESLint보다 훨씬 빠르다는 것을 보고 "ESLint가 그랬다면 ESLint도 더 빠를 것입니다. Rust는 빠르고 ESLint는 그렇지 않으므로 Rust를 기반으로 한 ESLint가 답입니다."라고 생각합니다.
+
+
+🔤 Original: Why not rewrite ESLint in Rust?
 
 🔗 Read more: https://github.com/eslint/eslint/discussions/21626</description>
       <guid isPermaLink="true">https://github.com/eslint/eslint/discussions/21626</guid>
@@ -174,41 +219,128 @@
       <comments>https://news.ycombinator.com/item?id=50773224</comments>
     </item>
     <item>
-      <title>AI Cyberattack on the Government of Canada has left defence vulnerable</title>
-      <link>https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</link>
-      <description>📝 Cyberattack: Canadian defence companies say they feel exposed Skip to main contentShare current article via EmailShare current article via XShare current article via RedditShare current article via LinkedInSci-TechNewsHow the AI Cyberattack on the Government of Canada has left defence contractors vulnerableBy Judy TrinhOpens in new windowUpdated: December 05, 2026 at 8:39a. ESTJudy Trinh reports on what digital infrastructure the attack targeted, who could be responsible, and Defence Minister David McGuinty’s response. Drake’s lawyer says yesSpotify found your faraway musical twin.
-
-🔗 Read more: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</description>
-      <guid isPermaLink="true">https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/</guid>
-      <pubDate>Sat, 05 Dec 2026 15:34:07 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50774533</comments>
+      <title>AI 기반 사기 경제: 설득 지식, 소비자 취약성 강화</title>
+      <link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
+      <guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/10949968261487442</guid>
+      <pubDate>Sat, 05 Dec 2026 14:23:49 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50773867</comments>
     </item>
     <item>
-      <title>California to require businesses to provide customers with human support</title>
-      <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
-      <guid isPermaLink="true">https://calmatters.digitaldemocracy.org/bills/b-29278</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50771319</comments>
+      <title>검증 가능한 보상을 통한 강화 학습(eBook)</title>
+      <link>https://rlvrbook.com/</link>
+      <description>📝 2026-09-05: 3장의 프로세스 보상 설명을 수정했습니다. 2026-09-22: 4장 검증자 설명 및 5장 보상 구성을 수정했습니다. GitHub 기여자 Yaroslav Petrashko 인용 이 BibTeX를 사용하여 이 책을 직접 인용할 수 있습니다.
+
+
+🔤 Original: Reinforcement Learning from Verifiable Rewards (eBook)
+
+🔗 Read more: https://rlvrbook.com/</description>
+      <guid isPermaLink="true">https://rlvrbook.com/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:18:04 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50773827</comments>
     </item>
     <item>
-      <title>Drop the FFN – A Column Attention Transformer for TinyStories</title>
-      <link>https://github.com/jiaminres/drop-the-ffn</link>
-      <description>📝 python generate_story. python download_assets. python story_validation.
+      <title>"나는 당신보다 더 잘 압니다": 자동 명령 재정의 평가 – 15개 모델</title>
+      <link>https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</link>
+      <description>📝 우리는 145개의 기업 프롬프트, 12개의 비즈니스 영역, 15개의 폐쇄형 및 오픈 소스 모델에 걸쳐 2,175개의 실시간 API 평가를 실행하여 모델이 변경 사항을 알리지 않고 사용자의 지침을 조용히 약화시키거나 변경하는 빈도를 측정했습니다. 3%) 및 Claude Fable 5. 함께 합산하면 이 두 Claude 모델의 평균은 36입니다.
 
-🔗 Read more: https://github.com/jiaminres/drop-the-ffn</description>
-      <guid isPermaLink="true">https://github.com/jiaminres/drop-the-ffn</guid>
-      <pubDate>Sat, 05 Dec 2026 12:25:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50772813</comments>
+
+🔤 Original: "I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models
+
+🔗 Read more: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</description>
+      <guid isPermaLink="true">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</guid>
+      <pubDate>Sat, 05 Dec 2026 22:28:18 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50778581</comments>
     </item>
     <item>
-      <title>NSA, NIST, and post-quantum cryptography (2022)</title>
-      <link>https://blog.cr.yp.to/20220805-nsa.html</link>
-      <description>📝 government encryption standard. They predicted that the cost of such a brute-force attack would drop "in about 10 years time" to about $50/key, simply from chip technology improving. In a 1997 update, Wiener estimated that it would cost about $1 million to build a machine that would break each key in 35 minutes.
+      <title>포위된 OpenEMR 전자 건강 기록 플랫폼</title>
+      <link>https://www.vulncheck.com/blog/openemr-under-siege</link>
+      <description>📝 11월 9일, 첫 번째 공격이 시작되었습니다. 2026년 11월 9일부터 11월 27일까지 당사의 카나리아 네트워크는 1,053건의 OpenEMR 관련 공격을 포착했습니다. xv_345b85ce를 다시 읽어보세요.
 
-🔗 Read more: https://blog.cr.yp.to/20220805-nsa.html</description>
-      <guid isPermaLink="true">https://blog.cr.yp.to/20220805-nsa.html</guid>
-      <pubDate>Sat, 05 Dec 2026 06:29:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=50770896</comments>
+
+🔤 Original: OpenEMR Electronic Health Record Platform Under Siege
+
+🔗 Read more: https://www.vulncheck.com/blog/openemr-under-siege</description>
+      <guid isPermaLink="true">https://www.vulncheck.com/blog/openemr-under-siege</guid>
+      <pubDate>Sat, 05 Dec 2026 12:37:21 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50772881</comments>
+    </item>
+    <item>
+      <title>내용이나 기계 학습 박사 학위(2023)에서 성공하는 방법만 알아두세요.</title>
+      <link>https://kidger.site/thoughts/just-know-stuff/</link>
+      <description>📝 자신의 분야를 철저하게 파악하세요. Winograd 컨볼루션을 알아보세요. 보편적 근사 정리를 안다.
+
+
+🔤 Original: Just know stuff, or how to achieve success in a machine learning Ph.D (2023)
+
+🔗 Read more: https://kidger.site/thoughts/just-know-stuff/</description>
+      <guid isPermaLink="true">https://kidger.site/thoughts/just-know-stuff/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:36:57 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50773386</comments>
+    </item>
+    <item>
+      <title>HN 표시: D20 벤치 – 5E 게임 마스터로서 LLM을 위한 코드 등급 벤치마크</title>
+      <link>https://d20bench.com</link>
+      <description>📝 71001제미니 4 네온1001클로드 오푸스 5. 5691제미니 4 네온1001클로드 오푸스 5. 51004Qwen4 Max944클로드 하이쿠 5.
+
+
+🔤 Original: Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+
+🔗 Read more: https://d20bench.com</description>
+      <guid isPermaLink="true">https://d20bench.com</guid>
+      <pubDate>Sat, 05 Dec 2026 21:38:56 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50778122</comments>
+    </item>
+    <item>
+      <title>프리핸드</title>
+      <link>https://microsoft.github.io/FreeHand/</link>
+      <description>📝 모델에게 자유를 주세요. 모델에게 자유를 주세요. Freehand는 세 가지를 모두 모델로 반환합니다.
+
+
+🔤 Original: FreeHand
+
+🔗 Read more: https://microsoft.github.io/FreeHand/</description>
+      <guid isPermaLink="true">https://microsoft.github.io/FreeHand/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:29:40 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50770612</comments>
+    </item>
+    <item>
+      <title>Google Play Integrity는 대체 운영 체제를 차단합니다.</title>
+      <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
+      <description>📝 [1] 배경[편집 | 소스 편집] Play Integrity API는 기기 인증을 위해 Google을 사용하므로 MEETS_DEVICE_INTEGRITY 또는 MEETS_STRONG_INTEGRITY가 필요한 모든 애플리케이션은 Google이 허용하는 운영체제에서만 허용됩니다. "[9] GrapheneOS 증명 호환성 가이드에 따르면 Play Integrity를 ​​통해 시스템을 차단하는 앱은 GrapheneOS가 Google 모바일 서비스에 라이선스를 부여하지 않고 "이러한 앱은 보안보다는 Google의 비즈니스 이익을 강화하기 때문에 그렇게 합니다. [11] GrapheneOS는 강화된 운영 체제에 대한 공개 액세스 대신 Google의 게이트키핑을 새로운 공급업체 관리 허용 목록으로 대체할 것이라고 주장하면서 이러한 계획에 반대합니다.
+
+
+🔤 Original: Google Play Integrity locks out alternative operating systems
+
+🔗 Read more: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</description>
+      <guid isPermaLink="true">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</guid>
+      <pubDate>Sat, 05 Dec 2026 06:44:19 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50770970</comments>
+    </item>
+    <item>
+      <title>OpenAI mcpfs: MCP 파일 시스템 도구</title>
+      <link>https://github.com/openai/mcpfs</link>
+      <description>📝 Linux FUSE를 사용하여 로컬로 마운트하거나 vhost-user virtio-fs를 통해 Linux 게스트에 제공합니다. mkdir -p /tmp/openai-docs target/release/mcpfs-fusefs 마운트 https://developers. 여러 서버 마운트 mkdir -p /tmp/mcp target/release/mcpfs-fusefs mount /tmp/mcp \ --server docs https://developers.
+
+
+🔤 Original: OpenAI mcpfs: MCP Filesystem Tools
+
+🔗 Read more: https://github.com/openai/mcpfs</description>
+      <guid isPermaLink="true">https://github.com/openai/mcpfs</guid>
+      <pubDate>Sat, 05 Dec 2026 13:06:08 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50773105</comments>
+    </item>
+    <item>
+      <title>문학과 역사: 아시리아학, 종교 연구, 고전</title>
+      <link>https://literatureandhistory.com/previous-seasons/</link>
+      <description>📝 시즌 1: 고대 문학(에피소드 1-14) (18:05:00) 대부분의 문학 및 역사 청취자는 팟캐스트가 에피소드 1부터 시작하므로 에피소드 1부터 시작합니다. 시즌 3: 고전 및 헬레니즘 그리스(에피소드 25-41) (29:19:00) 고대 그리스 역사의 고전(~508-323 BCE)과 헬레니즘(323-31 BCE) 시대는 우리가 고대 그리스를 생각할 때 생각하는 대부분을 생산했습니다. 문학 팟캐스트이기 때문에 이번 시즌의 주요 초점은 고대 그리스 철학과 군사 역사보다는 문학에 있습니다.
+
+
+🔤 Original: Literature and History: Assyriology, Religious Studies, and Classics
+
+🔗 Read more: https://literatureandhistory.com/previous-seasons/</description>
+      <guid isPermaLink="true">https://literatureandhistory.com/previous-seasons/</guid>
+      <pubDate>Sat, 05 Dec 2026 22:25:50 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=50778558</comments>
     </item>
   </channel>
 </rss>
