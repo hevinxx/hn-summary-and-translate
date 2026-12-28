@@ -47,7 +47,8 @@ class HNRSSTranslator:
             ttl_days=self.config['output']['keep_days']
         )
         # Items with at least one failed translation, retried on every run until
-        # they succeed or expire. processed_at is the time of the first failure.
+        # they succeed or expire, and items over the per-run limit.
+        # processed_at is the time an item was first held.
         self.pending_manager = CacheManager(
             cache_dir='cache',
             ttl_days=self.config['output']['keep_days'],
@@ -147,13 +148,13 @@ class HNRSSTranslator:
             logger.info(f"Found {len(new_items)} new items to process")
             if pending_items:
                 logger.info(f"Retrying {len(pending_items)} items held by earlier translation failures")
-            items_to_process = new_items + pending_items
+            items_to_process = self._select_items_to_process(new_items, pending_items)
 
             # Step 3: Process items or use cached items
             if items_to_process:
-                # Step 3a: Scrape web content for new items
+                # Step 3a: Scrape web content for items not summarized yet
                 logger.info("🌐 Scraping web content...")
-                urls = [item['link'] for item in new_items]
+                urls = [item['link'] for item in items_to_process if 'summary' not in item]
                 content_map = batch_scrape(urls, max_workers=5)
                 self.stats['items_scraped'] = sum(1 for v in content_map.values() if v)
                 logger.info(f"Successfully scraped {self.stats['items_scraped']} pages")
@@ -171,7 +172,9 @@ class HNRSSTranslator:
 
             # Step 5: Generate RSS feeds
             logger.info("📝 Generating RSS feeds...")
-            items_by_language = self._organize_items_by_language(processed_items)
+            items_by_language = self._organize_items_by_language(
+                processed_items, fill_from_cache=not new_items
+            )
             feeds = self.rss_generator.generate_all_feeds(items_by_language)
 
             # Step 6: Save feeds
@@ -217,6 +220,34 @@ class HNRSSTranslator:
         except Exception as e:
             logger.error(f"Pipeline failed: {e}", exc_info=True)
             raise
+
+    def _select_items_to_process(self, new_items: List[Dict], pending_items: List[Dict]) -> List[Dict]:
+        """
+        Limit a run to max_items, which also limits every feed to max_items.
+
+        Held items get at least half of the slots, oldest first, so a steady flow
+        of new items cannot delay them until they expire. New items over the limit
+        are held without a summary; held items over the limit stay held.
+
+        Args:
+            new_items: Items seen for the first time
+            pending_items: Held items, oldest first
+
+        Returns:
+            List of items to process in this run
+        """
+        max_items = self.config['filtering']['max_items']
+        reserved = min(len(pending_items), (max_items + 1) // 2)
+        selected_new = new_items[:max_items - reserved]
+        selected_pending = pending_items[:max_items - len(selected_new)]
+
+        for item in new_items[len(selected_new):]:
+            self.pending_manager.set(item['guid'], dict(item))
+
+        postponed = len(new_items) + len(pending_items) - len(selected_new) - len(selected_pending)
+        if postponed:
+            logger.info(f"Postponing {postponed} items over the limit of {max_items} to the next run")
+        return selected_new + selected_pending
 
     def _process_items(self, items: List[Dict], content_map: Dict[str, str]) -> List[Dict]:
         """
@@ -299,11 +330,11 @@ class HNRSSTranslator:
                         else:
                             # Translate with rate limiting
                             self.rate_limiter.wait()
-                            failures_before = self.translator.failure_count
+                            failures_before = self.translator.failure_count + self.translator.skipped_count
                             translated_title = self.translator.translate_text(item['title'], lang_code)
                             translated_summary = self.translator.translate_text(summary, lang_code)
 
-                            if self.translator.failure_count > failures_before:
+                            if self.translator.failure_count + self.translator.skipped_count > failures_before:
                                 translation_failed = True
                             else:
                                 translations[lang_code] = {
@@ -331,12 +362,12 @@ class HNRSSTranslator:
 
                 if translation_failed:
                     logger.warning(f"Translation failed for {item['title'][:50]}..., holding item for next run")
-                    # setdefault keeps the first failure time, so held items expire
-                    self.pending_manager.cache.setdefault(item['guid'], {
+                    # A held item keeps its first processed_at, so held items expire
+                    self.pending_manager.cache[item['guid']] = {
+                        'processed_at': datetime.now().isoformat(),
                         **item,
-                        'summary': summary,
-                        'processed_at': datetime.now().isoformat()
-                    })
+                        'summary': summary
+                    }
                 else:
                     self.cache_manager.set(item['guid'], processed_item)
                     self.pending_manager.cache.pop(item['guid'], None)
@@ -354,9 +385,12 @@ class HNRSSTranslator:
         if attempts == 0:
             return
 
-        logger.info(f"Translation requests: {attempts - failures}/{attempts} succeeded")
+        skipped = self.translator.skipped_count
+        logger.info(f"Translation requests: {attempts - failures}/{attempts} succeeded, "
+                    f"{skipped} skipped after HTTP 429")
         if failures == attempts:
-            message = (f"All {attempts} translation requests failed; "
+            message = (f"All {attempts} translation requests failed "
+                       f"({skipped} more skipped after HTTP 429); "
                        "new items are held until translation succeeds")
             logger.warning(message)
             if os.environ.get('GITHUB_ACTIONS') == 'true':
@@ -386,18 +420,21 @@ class HNRSSTranslator:
         max_items = self.config['filtering']['max_items']
         return cached_items[:max_items]
 
-    def _organize_items_by_language(self, items: List[Dict]) -> Dict[str, List[Dict]]:
+    def _organize_items_by_language(self, items: List[Dict],
+                                    fill_from_cache: bool = False) -> Dict[str, List[Dict]]:
         """
         Organize items by language for feed generation.
 
         Args:
             items: List of processed items
+            fill_from_cache: Append cached items to every feed, up to max_items
 
         Returns:
             Dictionary mapping language codes to items
         """
         items_by_language = {}
         cached_items = self._get_cached_items()
+        max_items = self.config['filtering']['max_items']
 
         for lang_config in self.config['translation']['target_languages']:
             lang_code = lang_config['code']
@@ -406,9 +443,14 @@ class HNRSSTranslator:
             # If every item is held for this language, republish cached translations:
             # a language without items gets no feed file, and its URL would return 404
             has_items = any(lang_code in item.get('translations', {}) for item in items)
+            candidates = items + cached_items if fill_from_cache or not has_items else items
+            seen_guids = set()
 
-            for item in (items if has_items else cached_items):
-                if lang_code in item.get('translations', {}):
+            for item in candidates:
+                if len(lang_items) >= max_items:
+                    break
+                if lang_code in item.get('translations', {}) and item['guid'] not in seen_guids:
+                    seen_guids.add(item['guid'])
                     translation = item['translations'][lang_code]
                     lang_item = {
                         'title': translation['title'],
