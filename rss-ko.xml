@@ -6,23 +6,16 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Korean</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:28:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:38:09 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ko.xml"/>
     <item>
-      <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
-      <link>http://chunkofcoal.com/posts/gpu-json/</link>
-      <description>📝 Imagine assigning a GPU thread to each comma. Initially, each thread works on 1 byte. We call problems like this embarrassingly parallel because each thread can work entirely independently.
-
-🔗 Read more: http://chunkofcoal.com/posts/gpu-json/</description>
-      <guid isPermaLink="true">http://chunkofcoal.com/posts/gpu-json/</guid>
-      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51075712</comments>
-    </item>
-    <item>
-      <title>Pulling Up the Ladder, Locking Down the Future</title>
+      <title>사다리를 당겨 미래를 잠그다</title>
       <link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
-      <description>📝 And those are no comparison to what they have internally. If future models will be so limited that they lose much of their effectiveness. Once governments, especially ours, have that lever, you can bet they will pull it.
+      <description>📝 그리고 그것은 내부적으로 가지고 있는 것과 비교할 수 없습니다. 미래의 모델이 너무 제한적이어서 효율성이 많이 상실될 경우. 일단 정부, 특히 우리 정부가 그러한 지렛대를 갖게 되면, 그들이 그것을 끌어낼 것이라고 장담할 수 있습니다.
+
+
+🔤 Original: Pulling Up the Ladder, Locking Down the Future
 
 🔗 Read more: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</description>
       <guid isPermaLink="true">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</guid>
@@ -30,9 +23,25 @@
       <comments>https://news.ycombinator.com/item?id=51074546</comments>
     </item>
     <item>
-      <title>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
+      <title>JSON Huang: GPU에서 JSON을 구문 분석하는 알고리즘</title>
+      <link>http://chunkofcoal.com/posts/gpu-json/</link>
+      <description>📝 각 쉼표에 GPU 스레드를 할당한다고 상상해 보세요. 처음에는 각 스레드가 1바이트에서 작동합니다. 각 스레드가 완전히 독립적으로 작동할 수 있기 때문에 이와 같은 문제를 난처한 병렬이라고 부릅니다.
+
+
+🔤 Original: JSON Huang: an algorithm for parsing JSON on GPUs
+
+🔗 Read more: http://chunkofcoal.com/posts/gpu-json/</description>
+      <guid isPermaLink="true">http://chunkofcoal.com/posts/gpu-json/</guid>
+      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51075712</comments>
+    </item>
+    <item>
+      <title>Nvidia의 AI 칩은 전 세계 EUV 용량의 6~9%를 사용합니다. 이는 2023년 1%에서 증가한 수치입니다.</title>
       <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
-      <description>📝 We estimate that Nvidia’s AI chips used 6–9% of the world’s EUV capacity in 2026, up from about 1% in 2023. We used our AI Chip Sales data and our estimates of the exposures each chip requires to estimate that making Nvidia’s AI chips took about 0. DataWe multiply the estimated exposures per chip by the number of each chip sold, as estimated in our AI Chip Sales database.
+      <description>📝 우리는 Nvidia의 AI 칩이 2023년 약 1%에서 2026년에 전 세계 EUV 용량의 6~9%를 사용한 것으로 추정합니다. 우리는 AI 칩 판매 데이터와 각 칩에 필요한 노출 추정치를 사용하여 Nvidia의 AI 칩을 만드는 데 약 0이 걸렸다고 추정했습니다. 데이터우리는 AI 칩 판매 데이터베이스에서 추정된 대로 칩당 추정 노출에 판매된 각 칩 수를 곱합니다.
+
+
+🔤 Original: Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
 
 🔗 Read more: https://epoch.ai/data-insights/nvidia-euv-capacity-share</description>
       <guid isPermaLink="true">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
@@ -40,9 +49,12 @@
       <comments>https://news.ycombinator.com/item?id=51073598</comments>
     </item>
     <item>
-      <title>Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac</title>
+      <title>Tinyapps.org: Windows 및 Mac용 1.44MB 미만 소프트웨어 카탈로그</title>
       <link>https://tinyapps.org/</link>
-      <description>📝 org, an aging catalog of tiny, well-made software primarily for Windows. Categories include: The site, which now serves mainly as an irregular tech blog and document vault, can be explored via search. If this is your first visit, please read the FAQ.
+      <description>📝 org, 주로 Windows용으로 작고 잘 만들어진 소프트웨어의 오래된 카탈로그입니다. 카테고리는 다음과 같습니다. 현재 주로 비정규 기술 블로그 및 문서 보관소 역할을 하는 이 사이트는 검색을 통해 탐색할 수 있습니다. 첫 방문이라면 FAQ를 읽어보세요.
+
+
+🔤 Original: Tinyapps.org: catalog of &lt;1.44MB software for Windows and Mac
 
 🔗 Read more: https://tinyapps.org/</description>
       <guid isPermaLink="true">https://tinyapps.org/</guid>
@@ -50,9 +62,12 @@
       <comments>https://news.ycombinator.com/item?id=51073734</comments>
     </item>
     <item>
-      <title>Model_Citizens: 40th Chaos Communication Congress</title>
+      <title>모델_시민들: 제40회 카오스커뮤니케이션총회</title>
       <link>https://events.ccc.de/congress/2026/infos/startpage.html</link>
-      <description>📝 Event Blog Announcements about Congress and our other events. visit talks &amp; events the Fahrplan Schedule of all curated events on stages during Congress. full Schedule Aggregated schedule of all events and parties: curated and community-made during Congress Self-Organized Sessions Find events and gatherings created by our community.
+      <description>📝 이벤트 블로그 의회 및 기타 이벤트에 대한 공지입니다. 회의 기간 동안 무대에서 진행되는 모든 큐레이팅된 이벤트의 Fahrplan 일정에 대한 대화 및 이벤트를 방문하세요. 전체 일정 모든 이벤트 및 파티의 집계된 일정: 의회 자체 조직 세션 중 큐레이팅 및 커뮤니티 제작 커뮤니티에서 만든 이벤트 및 모임을 찾아보세요.
+
+
+🔤 Original: Model_Citizens: 40th Chaos Communication Congress
 
 🔗 Read more: https://events.ccc.de/congress/2026/infos/startpage.html</description>
       <guid isPermaLink="true">https://events.ccc.de/congress/2026/infos/startpage.html</guid>
@@ -60,19 +75,25 @@
       <comments>https://news.ycombinator.com/item?id=51074580</comments>
     </item>
     <item>
-      <title>Jucheware: The Everyday Software of North Korean IT Workers [video]</title>
-      <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
-      <description>📝 (No deep reverse-engineering or North Korean studies expertise is required. While North Korea-aligned targeted attacks are under constant scrutiny by security researchers, less is known about the non-adversarial software used almost exclusively by North Korean users. By examining these seemingly ordinary tools, we offer a rare glimpse into the environment of North Korean software engineering.
+      <title>Anubis의 모든 문제(기본 구성)</title>
+      <link>https://hackerdude.tech/vault/Anubis/</link>
+      <description>📝 ND4020 펌웨어 스팟 분해 Kindle Scribe는 펌웨어 Kindle PW5 Dev 펌웨어를 진단합니다. Anubis의 모든 문제(기본 구성)Notes프로젝트Baxter교육소프트웨어 디자인소프트웨어 디자인 문서화UML 소프트웨어 디자인 평가 품질 속성 개요 소프트웨어 아키텍처 문서화 분해 및 뷰소프트웨어 디자인 개요 민첩한 사용자 경험 유용성 소프트웨어 요구 사항 개요 소프트웨어 요구 사항 사용자 스토어 및 사용 사례 모델링 소프트웨어 요구 사항 프로토타입 제작 및 평가 소프트웨어 버전 프로토타입 및 슬라이싱 모듈형 분해기계 기초숫자 및 컴퓨터 명제 논리 술어 논리 및 증명 정규형수학세트부분 순서 집합 소개 집합의 연산 데카르트 곱 집합 합집합 및 기타 순서 집합 집합 관계 문자열 및 비트 문자열 함수 함수 및 카디널리티그래프 이론소개 그래프 추가 그래프 유향 그래프 및 알고리즘귀납적 증명 증명 더 많은 벡터 연산 벡터 소개인터넷 서비스프로토콜 스택 네트워킹 및 인터넷 운영 보안 네트워킹 보안 Javascript DOM XML 웹 및 HTTP 전송 계층 프로토콜 계층, 서비스 모델 네트워크 계층 링크 계층 HTML DNS CSS 애플리케이션 계층무한 백로그 북마크Anubis의 모든 문제(기본 구성)2026년 4월변경 로그2026년 2월 9일에 업데이트됨부정확한 비교 표 제거기본값에 대한 더 많은 설명 추가 구성지식에 대한 참조를 추가했습니다. org의 데이터TLDRAnubis는 스크레이퍼보다 합법적인 사용자에게 더 불편을 끼칩니다. 기본 구성에서는 스크래퍼를 차단하지 않습니다. 전용 스크레이퍼로 해결하기 쉬운 과제입니다1스크래퍼 처리량에 영향을 주지 않습니다(기억: 대기 시간. 문제는 작동하지 않습니다. 본질적으로 Anubis의 기본 과제는 실제로 헤드리스 no-JS 스크레이퍼만 중지합니다. 웹에서 널리 사용되는 클라이언트 측 렌더링이 얼마나 널리 퍼져 있는지로 인해 모든 최신 스크레이퍼는 JS 런타임을 구현하며 많은 경우 다음과 같이 감지할 수 없습니다. "헤드리스"(Anubis가 시도한 것도 아님)전용 스크레이퍼는 훨씬 더 공격적이며 직접 우회할 수 있습니다. 실제 스크레이퍼에 도전하지 않습니다. 기본적으로 Anubis는 사용자 에이전트에 Mozilla가 있는 경우에만 클라이언트에 영향을 미칩니다. 즉, 기본적으로 Node의 가져오기, Python의 요청, wget 또는 컬 등을 사용하는 스크레이퍼는 영향을 받지 않습니다. 사실, 실제로 Anubis를 사용하여 사이트를 wget하는 것이 실제보다 더 빠릅니다. 실제로 이는 Anubis가 스크레이퍼보다 합법적인 사용자에게 챌린지를 배포한다는 의미입니다. 스크레이퍼를 중지하지 않습니다. 최상의 시나리오에서 Anubis는 스크레이퍼를 완전히 차단하지 않습니다. 세션당 한 번 챌린지를 발행합니다. 실제로 이는 표준 스크레이퍼(챌린지인 경우)가 사이트에 연결하는 데 약 0.5초 정도 기다려야 하며, 그 후에는 그렇지 않은 경우와 동일한 처리량으로 서버를 계속 해머링할 수 있음을 의미합니다. 지연 시간 증가 처리량이 감소하지 않음nubis의 "작업 증명"은 현재 최신 비전용 스크레이퍼를 통해 최대 난이도 53(기본값은 4)까지 해결되었습니다.
 
-🔗 Read more: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</guid>
-      <pubDate>Sun, 27 Dec 2026 16:16:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51075346</comments>
+
+🔤 Original: Everything Wrong With Anubis('s default configuration)
+
+🔗 Read more: https://hackerdude.tech/vault/Anubis/</description>
+      <guid isPermaLink="true">https://hackerdude.tech/vault/Anubis/</guid>
+      <pubDate>Sun, 27 Dec 2026 21:31:43 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51078422</comments>
     </item>
     <item>
-      <title>New stool test detects 90% of colorectal cancer cases</title>
+      <title>새로운 대변 검사로 대장암 사례의 90% 발견</title>
       <link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
-      <description>📝 New stool test detects 90% of colorectal cancer cases Date: December 26, 2026 Source: Université de Genève Summary: Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY A simple stool sample analyzed by machine learning could detect colorectal cancer nearly as effectively as a colonoscopy. Credit: Shutterstock A simple stool sample could offer a new way to detect colorectal cancer almost as effectively as a colonoscopy.
+      <description>📝 새로운 대변 검사를 통해 대장암 사례의 90%가 검출됩니다. 날짜: 2026년 12월 26일 출처: Université de Genève 요약: 과학자들은 장내 세균의 미묘한 차이가 대장암의 존재를 놀라운 정확도로 밝힐 수 있다는 사실을 발견했습니다. 공유: Facebook Twitter Pinterest LinkedIN 이메일 전체 이야기 기계 학습으로 분석한 간단한 대변 샘플은 대장내시경 검사만큼 효과적으로 대장암을 발견할 수 있습니다. 출처: Shutterstock 간단한 대변 샘플은 대장내시경 검사만큼 효과적으로 대장암을 발견할 수 있는 새로운 방법을 제공할 수 있습니다.
+
+
+🔤 Original: New stool test detects 90% of colorectal cancer cases
 
 🔗 Read more: https://www.sciencedaily.com/releases/2026/12/261220230524.htm</description>
       <guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</guid>
@@ -80,9 +101,45 @@
       <comments>https://news.ycombinator.com/item?id=51076855</comments>
     </item>
     <item>
-      <title>He was one of the world’s most wanted men, so he bought a west African country</title>
+      <title>멀티미디어 특허: MPEG-1, MPEG-2 및 MPEG-4 Visual</title>
+      <link>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</link>
+      <description>📝 MPEG-1 및 MPEG-2 비디오 MPEG-1 비디오(ISO/IEC 11172-2)는 1993년에 표준화되었으며 MPEG-2 비디오(ISO/IEC 13818-2, 일명 H. 원래 ​​MPEG-2 비디오 사양에서는 Simple Profile, Main Profile, SNR Scalable Profile, Spatial Scalable Profile, High Profile의 5가지 프로필을 정의했습니다. MPEG LA 특허 풀에서는 MPEG-2 비디오의 확장 가능한 확장을 제외했습니다.
+
+
+🔤 Original: Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual
+
+🔗 Read more: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</description>
+      <guid isPermaLink="true">https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:02:55 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51076992</comments>
+    </item>
+    <item>
+      <title>AI 부채보험 비용 사상 최고치로 급등</title>
+      <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
+      <guid isPermaLink="true">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</guid>
+      <pubDate>Sun, 27 Dec 2026 19:28:49 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51077249</comments>
+    </item>
+    <item>
+      <title>주체웨어: 북한 IT 노동자들의 일상적인 소프트웨어 [동영상]</title>
+      <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
+      <description>📝 (심층적인 리버스 엔지니어링이나 북한 연구 전문 지식은 필요하지 않습니다. 북한에 맞춰진 표적 공격은 보안 연구원들에 의해 지속적으로 조사되고 있는 반면, 북한 사용자들이 거의 독점적으로 사용하는 비적대적 소프트웨어에 대해서는 알려진 바가 거의 없습니다. 평범해 보이는 이러한 도구를 조사함으로써 우리는 북한 소프트웨어 엔지니어링 환경을 엿볼 수 있는 보기 드문 기회를 제공합니다.
+
+
+🔤 Original: Jucheware: The Everyday Software of North Korean IT Workers [video]
+
+🔗 Read more: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</description>
+      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</guid>
+      <pubDate>Sun, 27 Dec 2026 16:16:26 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51075346</comments>
+    </item>
+    <item>
+      <title>그는 세계에서 가장 지명수배된 사람 중 한 명이었기 때문에 서아프리카 국가를 샀습니다.</title>
       <link>https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</link>
-      <description>📝 So He Bought a West African Country Country: Sierra leone Author: Alexander Clapp Grantee Share this page on Facebook Share this page on Twitter Email this page Print this page English Project The World’s New Cocaine Highway Over the last decade, West Africa has emerged as a major new cocaine conduit from Latin America into. Alexander Clapp Grantee READ MORE ABOUT THIS PROJECT - The World’s New Cocaine Highway SECTIONS Article Illustration by James Wilson. Jos Leijdekkers has been there this whole time.
+      <description>📝 그래서 그는 서아프리카 국가를 구입했습니다. 국가: 시에라리온 저자: Alexander Clapp Grantee 이 페이지를 페이스북에 공유 이 페이지를 트위터에 공유 이 페이지를 이메일로 보내기 이 페이지 인쇄 영어 프로젝트 세계의 새로운 코카인 고속도로 지난 10년 동안 서아프리카는 라틴 아메리카에서 새로운 주요 코카인 전달지로 부상했습니다. Alexander Clapp 수혜자 이 프로젝트에 대해 자세히 알아보십시오 - 세계의 새로운 코카인 고속도로 섹션 기사 삽화: James Wilson. Jos Leijdekkers는 내내 그 자리에 있었습니다.
+
+
+🔤 Original: He was one of the world’s most wanted men, so he bought a west African country
 
 🔗 Read more: https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</description>
       <guid isPermaLink="true">https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</guid>
@@ -90,9 +147,12 @@
       <comments>https://news.ycombinator.com/item?id=51072509</comments>
     </item>
     <item>
-      <title>Ask HN: What is your favorite deep, elegant, or beautiful explanation?</title>
+      <title>HN에게 물어보세요: 당신이 가장 좋아하는 깊고 우아하며 아름다운 설명은 무엇입니까?</title>
       <link>https://news.ycombinator.com/item?id=51073273</link>
-      <description>📝 id=50918296)- December 17th, 2026 | What Questions Have Dissapeared. id=50937460)- December 18th, 2026 | What Now. id=50951492)- December 19th, 2026 | What is your question.
+      <description>📝 id=50918296) - 2026년 12월 17일 | 어떤 질문이 사라졌습니까? id=50937460) - 2026년 12월 18일 | 지금은 무엇입니까? id=50951492) - 2026년 12월 19일 | 당신의 질문은 무엇입니까?
+
+
+🔤 Original: Ask HN: What is your favorite deep, elegant, or beautiful explanation?
 
 🔗 Read more: https://news.ycombinator.com/item?id=51073273</description>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51073273</guid>
@@ -100,51 +160,24 @@
       <comments>https://news.ycombinator.com/item?id=51073273</comments>
     </item>
     <item>
-      <title>Tell HN: Dot refuses to run sudo, lies about reason</title>
-      <link>https://news.ycombinator.com/item?id=51076681</link>
-      <description>📝 Has anyone else run into this issue. It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it. Mighty annoying to be served Claude when I'm trying to use OpenAI models.
+      <title>2028년까지 미국 AI 컴퓨팅이 5배 이상 증가</title>
+      <link>https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</link>
+      <description>📝 당신은 금융 전문가입니까? 보다 관련성이 높은 Apollo에 대한 귀하의 역할을 알려주십시오. 귀하의 기본 설정이 저장되었습니다.
 
-🔗 Read more: https://news.ycombinator.com/item?id=51076681</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51076681</guid>
-      <pubDate>Sun, 27 Dec 2026 18:26:01 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51076681</comments>
+
+🔤 Original: US AI Compute to More Than Quintuple by 2028
+
+🔗 Read more: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</description>
+      <guid isPermaLink="true">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</guid>
+      <pubDate>Sun, 27 Dec 2026 21:24:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51078365</comments>
     </item>
     <item>
-      <title>Dedicated Cryptanalysis Safeguards for Gemini</title>
-      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-      <description>📝 After extensive discussions with defenders and engagement with the U. In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries. Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code, alongside broader math and scientific queries.
-
-🔗 Read more: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</description>
-      <guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
-      <pubDate>Sun, 27 Dec 2026 15:01:07 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51074534</comments>
-    </item>
-    <item>
-      <title>Windows 3.1 source code leaked</title>
+      <title>윈도우 3.1 소스코드 유출</title>
       <link>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</link>
       <guid isPermaLink="true">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</guid>
       <pubDate>Sun, 27 Dec 2026 16:58:30 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51075782</comments>
-    </item>
-    <item>
-      <title>Ask HN: What's with the AI psychosis psyop on this forum these days?</title>
-      <link>https://news.ycombinator.com/item?id=51076993</link>
-      <description>📝 Sure it's harder to get a job and it's harder to earn more money than we did covid era but it's like that in all sectors; regardless how AI can help in that. Even replying to an email with an AI model is still unnatural and people are losing respect to you when they see things like that. Spend time with your family.
-
-🔗 Read more: https://news.ycombinator.com/item?id=51076993</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51076993</guid>
-      <pubDate>Sun, 27 Dec 2026 19:03:14 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51076993</comments>
-    </item>
-    <item>
-      <title>Full Birch and Swinnerton-Dyer Conjecture</title>
-      <link>https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026</link>
-      <description>📝 The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ OpenAI · December 25, 2026 edition · The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields The Birch and Swinnerton-Dyer leading coefficient formula holds for every elliptic curve over ℚ. From this manuscript directory, rebuild the PDF with pdfLaTeX through latexmk. pdf Citation @misc{OAI:The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026, author = {{OpenAI}}, title = {{The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over $\mathbb{Q}$}}, howpublished = {OpenAI Math Release preprint \href{https://github.
-
-🔗 Read more: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026</description>
-      <guid isPermaLink="true">https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026</guid>
-      <pubDate>Sun, 27 Dec 2026 10:10:21 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51072320</comments>
     </item>
   </channel>
 </rss>

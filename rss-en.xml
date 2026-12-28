@@ -6,19 +6,9 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to English</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:28:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:38:09 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-en.xml"/>
-    <item>
-      <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
-      <link>http://chunkofcoal.com/posts/gpu-json/</link>
-      <description>📝 Imagine assigning a GPU thread to each comma. Initially, each thread works on 1 byte. We call problems like this embarrassingly parallel because each thread can work entirely independently.
-
-🔗 Read more: http://chunkofcoal.com/posts/gpu-json/</description>
-      <guid isPermaLink="true">http://chunkofcoal.com/posts/gpu-json/</guid>
-      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51075712</comments>
-    </item>
     <item>
       <title>Pulling Up the Ladder, Locking Down the Future</title>
       <link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
@@ -28,6 +18,16 @@
       <guid isPermaLink="true">https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</guid>
       <pubDate>Sun, 27 Dec 2026 15:02:38 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51074546</comments>
+    </item>
+    <item>
+      <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
+      <link>http://chunkofcoal.com/posts/gpu-json/</link>
+      <description>📝 Imagine assigning a GPU thread to each comma. Initially, each thread works on 1 byte. We call problems like this embarrassingly parallel because each thread can work entirely independently.
+
+🔗 Read more: http://chunkofcoal.com/posts/gpu-json/</description>
+      <guid isPermaLink="true">http://chunkofcoal.com/posts/gpu-json/</guid>
+      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51075712</comments>
     </item>
     <item>
       <title>Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
@@ -60,14 +60,14 @@
       <comments>https://news.ycombinator.com/item?id=51074580</comments>
     </item>
     <item>
-      <title>Jucheware: The Everyday Software of North Korean IT Workers [video]</title>
-      <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
-      <description>📝 (No deep reverse-engineering or North Korean studies expertise is required. While North Korea-aligned targeted attacks are under constant scrutiny by security researchers, less is known about the non-adversarial software used almost exclusively by North Korean users. By examining these seemingly ordinary tools, we offer a rare glimpse into the environment of North Korean software engineering.
+      <title>Everything Wrong With Anubis('s default configuration)</title>
+      <link>https://hackerdude.tech/vault/Anubis/</link>
+      <description>📝 ND4020 Firmware Spot Teardown Kindle Scribe Diags Firmware Kindle PW5 Dev Firmware Everything Wrong With Anubis('s default configuration)NotesProjectsBaxterEducationSoftware DesignDocumenting Software DesignUML Software Design Evaluation Quality Attributes Overview Documenting Software Architectures Decomposition and ViewsSoftware Design Overview Agile User Experience Usability Software Requirements Overview Software Requirements Modelling User Stores &amp; Use Cases Software Requirements Prototyping and Evaluation Software Versions Prototypes and Slicing Modular DecompositionMachine FundamentalsNumbers &amp; Computers Propositional Logic Predicate Logic and Proof Normal FormsMathematicsSetsPartial Orderings Intro To Sets Operations On Sets Cartesian Product Set Unions and More Ordering Sets Set Relations Strings &amp; Bit strings Functions Functions and CardinalityGraph TheoryIntroduction Graph More Graphs Directed Graphs &amp; AlgorithmsProofs Inductive Proofs More Vector Operations Introduction to VectorsInternet ServicesProtocol Stack Networking &amp; Internet Operational Security Networking Security Javascript DOM XML Web and HTTP Transport Layer Protocol Layers, Service Models Network Layer Link Layer HTML DNS CSS Application LayerInfinite Backlog BookmarksEverything Wrong With Anubis('s default configuration)April 2026Changeloglast updated on 02/09/2026Removed innacurate comparison tableAdded even more clarification regarding the default configurationAdded a reference to lore. org’s dataTLDRAnubis inconveniences legitimate users more than scrapersIt DOES NOT BLOCK SCRAPERS in the default configurationIts challenges are TRIVIAL to solve by dedicated scrapers1It does NOT affect scraper throughput (remember: latency. The challenge doesn’t workBy nature, Anubis’s default challenge will only actually stop headless no-JS scrapersDue to how prevalent clientside rendering is on the web, all modern scrapers implement a JS runtime and many cannot be detected as “headless” (not that Anubis even tries)Dedicated scrapers are far more aggressive and can directly bypass itIt doesn’t challenge actual scrapersBY DESIGN Anubis by default ONLY affects a client if it has Mozilla in its user-agentThis means that by default, any scraper using Node’s fetch, Python’s requests, wget or curl, etc WILL NOT BE AFFECTEDIn fact, it is actually FASTER to wget a site using Anubis than it is to wait for the challenge to complete In practice, this means Anubis will deploy a challenge to legitimate users more than scrapersIt doesn’t stop scrapersIn the best-case scenario, the Anubis does NOT outright block scrapersIt issues a challenge ONCE per-sessionIn practice this means that a standard scraper (if it’s even challenged) would need to wait around half a second to connect to a site, after that it can continue hammering the server with the same throughput as it would otherwiseINCREASING LATENCY DOES NOT DECREASE THROUGHPUTAnubis’s “proof of work” is currently solved by modern non-dedicated scrapers up to difficulty 53 (the default is 4).
 
-🔗 Read more: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</guid>
-      <pubDate>Sun, 27 Dec 2026 16:16:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51075346</comments>
+🔗 Read more: https://hackerdude.tech/vault/Anubis/</description>
+      <guid isPermaLink="true">https://hackerdude.tech/vault/Anubis/</guid>
+      <pubDate>Sun, 27 Dec 2026 21:31:43 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51078422</comments>
     </item>
     <item>
       <title>New stool test detects 90% of colorectal cancer cases</title>
@@ -78,6 +78,33 @@
       <guid isPermaLink="true">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</guid>
       <pubDate>Sun, 27 Dec 2026 18:46:34 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51076855</comments>
+    </item>
+    <item>
+      <title>Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</title>
+      <link>https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</link>
+      <description>📝 MPEG-1 and MPEG-2 Video MPEG-1 Video (ISO/IEC 11172-2) was standardized in 1993, and MPEG-2 Video (ISO/IEC 13818-2, aka H. The original MPEG-2 Video specification defined five profiles: Simple Profile; Main Profile; SNR Scalable Profile; Spatially Scalable Profile; High Profile. The MPEG LA patent pool excluded the scalable extensions of MPEG-2 Video.
+
+🔗 Read more: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</description>
+      <guid isPermaLink="true">https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:02:55 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51076992</comments>
+    </item>
+    <item>
+      <title>AI debt insurance cost surges to record level</title>
+      <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
+      <guid isPermaLink="true">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</guid>
+      <pubDate>Sun, 27 Dec 2026 19:28:49 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51077249</comments>
+    </item>
+    <item>
+      <title>Jucheware: The Everyday Software of North Korean IT Workers [video]</title>
+      <link>https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</link>
+      <description>📝 (No deep reverse-engineering or North Korean studies expertise is required. While North Korea-aligned targeted attacks are under constant scrutiny by security researchers, less is known about the non-adversarial software used almost exclusively by North Korean users. By examining these seemingly ordinary tools, we offer a rare glimpse into the environment of North Korean software engineering.
+
+🔗 Read more: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</description>
+      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers</guid>
+      <pubDate>Sun, 27 Dec 2026 16:16:26 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51075346</comments>
     </item>
     <item>
       <title>He was one of the world’s most wanted men, so he bought a west African country</title>
@@ -100,24 +127,14 @@
       <comments>https://news.ycombinator.com/item?id=51073273</comments>
     </item>
     <item>
-      <title>Tell HN: Dot refuses to run sudo, lies about reason</title>
-      <link>https://news.ycombinator.com/item?id=51076681</link>
-      <description>📝 Has anyone else run into this issue. It first claims this is just a technical limitation with systemd nonewprivileges, but then when I show Dot how to get around this limit, it says it wont circumvent it. Mighty annoying to be served Claude when I'm trying to use OpenAI models.
+      <title>US AI Compute to More Than Quintuple by 2028</title>
+      <link>https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</link>
+      <description>📝 Are you a financial professional. Tell us your role for a more relevant Apollo. Your preference has been saved.
 
-🔗 Read more: https://news.ycombinator.com/item?id=51076681</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51076681</guid>
-      <pubDate>Sun, 27 Dec 2026 18:26:01 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51076681</comments>
-    </item>
-    <item>
-      <title>Dedicated Cryptanalysis Safeguards for Gemini</title>
-      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-      <description>📝 After extensive discussions with defenders and engagement with the U. In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries. Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code, alongside broader math and scientific queries.
-
-🔗 Read more: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</description>
-      <guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
-      <pubDate>Sun, 27 Dec 2026 15:01:07 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51074534</comments>
+🔗 Read more: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</description>
+      <guid isPermaLink="true">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</guid>
+      <pubDate>Sun, 27 Dec 2026 21:24:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51078365</comments>
     </item>
     <item>
       <title>Windows 3.1 source code leaked</title>
@@ -125,26 +142,6 @@
       <guid isPermaLink="true">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</guid>
       <pubDate>Sun, 27 Dec 2026 16:58:30 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51075782</comments>
-    </item>
-    <item>
-      <title>Ask HN: What's with the AI psychosis psyop on this forum these days?</title>
-      <link>https://news.ycombinator.com/item?id=51076993</link>
-      <description>📝 Sure it's harder to get a job and it's harder to earn more money than we did covid era but it's like that in all sectors; regardless how AI can help in that. Even replying to an email with an AI model is still unnatural and people are losing respect to you when they see things like that. Spend time with your family.
-
-🔗 Read more: https://news.ycombinator.com/item?id=51076993</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51076993</guid>
-      <pubDate>Sun, 27 Dec 2026 19:03:14 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51076993</comments>
-    </item>
-    <item>
-      <title>Full Birch and Swinnerton-Dyer Conjecture</title>
-      <link>https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026</link>
-      <description>📝 The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ OpenAI · December 25, 2026 edition · The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields The Birch and Swinnerton-Dyer leading coefficient formula holds for every elliptic curve over ℚ. From this manuscript directory, rebuild the PDF with pdfLaTeX through latexmk. pdf Citation @misc{OAI:The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026, author = {{OpenAI}}, title = {{The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over $\mathbb{Q}$}}, howpublished = {OpenAI Math Release preprint \href{https://github.
-
-🔗 Read more: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026</description>
-      <guid isPermaLink="true">https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026</guid>
-      <pubDate>Sun, 27 Dec 2026 10:10:21 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51072320</comments>
     </item>
   </channel>
 </rss>
