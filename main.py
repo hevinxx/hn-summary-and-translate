@@ -46,6 +46,13 @@ class HNRSSTranslator:
             cache_dir='cache',
             ttl_days=self.config['output']['keep_days']
         )
+        # Items with at least one failed translation, retried on every run until
+        # they succeed or expire. processed_at is the time of the first failure.
+        self.pending_manager = CacheManager(
+            cache_dir='cache',
+            ttl_days=self.config['output']['keep_days'],
+            filename='pending_items.json'
+        )
         self.model_cache = ModelCache(cache_dir='cache')
         self.rate_limiter = RateLimiter(calls_per_second=2.0)
 
@@ -127,17 +134,23 @@ class HNRSSTranslator:
             self.stats['items_fetched'] = len(items)
             logger.info(f"Fetched {len(items)} items from RSS feed")
 
-            if not items:
+            pending_items = list(self.pending_manager.cache.values())
+            if not items and not pending_items:
                 logger.warning("No items to process")
                 return
 
             # Step 2: Deduplicate against cache
             logger.info("🔍 Checking for duplicates...")
-            new_items = deduplicate_items(items, self.cache_manager.cache)
+            new_items = deduplicate_items(
+                items, {**self.cache_manager.cache, **self.pending_manager.cache}
+            )
             logger.info(f"Found {len(new_items)} new items to process")
+            if pending_items:
+                logger.info(f"Retrying {len(pending_items)} items held by earlier translation failures")
+            items_to_process = new_items + pending_items
 
             # Step 3: Process items or use cached items
-            if new_items:
+            if items_to_process:
                 # Step 3a: Scrape web content for new items
                 logger.info("🌐 Scraping web content...")
                 urls = [item['link'] for item in new_items]
@@ -147,7 +160,7 @@ class HNRSSTranslator:
 
                 # Step 4a: Process new items (summarize and translate)
                 logger.info("🤖 Processing items...")
-                processed_items = self._process_items(new_items, content_map)
+                processed_items = self._process_items(items_to_process, content_map)
                 self.stats['items_generated'] = len(processed_items)
             else:
                 # Step 3b: No new items, use cached items for RSS generation
@@ -188,12 +201,13 @@ class HNRSSTranslator:
             # Step 9: Save cache
             logger.info("💾 Saving cache...")
             self.cache_manager.save_cache()
+            self.pending_manager.save_cache()
 
             # Print summary
             stats = calculate_processing_stats(
                 start_time,
                 self.stats['items_generated'],
-                len(new_items) - self.stats['items_generated']
+                len(items_to_process) - self.stats['items_generated']
             )
             print_processing_summary(stats)
             self._report_translation_failures()
@@ -207,6 +221,10 @@ class HNRSSTranslator:
     def _process_items(self, items: List[Dict], content_map: Dict[str, str]) -> List[Dict]:
         """
         Process items through summarization and translation.
+
+        A language whose translation failed is left out of the item's translations,
+        so the item is not published in that language. The item is held in
+        pending_manager and retried on the next run.
 
         Args:
             items: List of RSS items
@@ -223,7 +241,10 @@ class HNRSSTranslator:
 
                 # Get content (scraped only - HN RSS description is just "Comments" link)
                 content = content_map.get(item['link'])
-                if not content:
+                if 'summary' in item:
+                    # Held item: already summarized when its translation failed
+                    summary = item['summary']
+                elif not content:
                     logger.warning(f"No scraped content for {item['link'][:50]}..., using empty summary")
                     summary = ""
                 else:
@@ -282,13 +303,13 @@ class HNRSSTranslator:
                             translated_title = self.translator.translate_text(item['title'], lang_code)
                             translated_summary = self.translator.translate_text(summary, lang_code)
 
-                            translations[lang_code] = {
-                                'title': translated_title,
-                                'description': translated_summary
-                            }
-
                             if self.translator.failure_count > failures_before:
                                 translation_failed = True
+                            else:
+                                translations[lang_code] = {
+                                    'title': translated_title,
+                                    'description': translated_summary
+                                }
 
                             # Cache only actual translations so failures are retried next run
                             if translated_title != item['title']:
@@ -308,11 +329,17 @@ class HNRSSTranslator:
 
                 processed_items.append(processed_item)
 
-                # Update cache (skip items with failed translations so they are retried next run)
                 if translation_failed:
-                    logger.warning(f"Translation failed for {item['title'][:50]}..., not caching item")
+                    logger.warning(f"Translation failed for {item['title'][:50]}..., holding item for next run")
+                    # setdefault keeps the first failure time, so held items expire
+                    self.pending_manager.cache.setdefault(item['guid'], {
+                        **item,
+                        'summary': summary,
+                        'processed_at': datetime.now().isoformat()
+                    })
                 else:
                     self.cache_manager.set(item['guid'], processed_item)
+                    self.pending_manager.cache.pop(item['guid'], None)
 
             except Exception as e:
                 logger.error(f"Failed to process item {item.get('title', 'Unknown')}: {e}")
@@ -321,7 +348,7 @@ class HNRSSTranslator:
         return processed_items
 
     def _report_translation_failures(self):
-        """Warn when every translation request failed; the feeds are still published."""
+        """Warn when every translation request failed; the affected items are held."""
         attempts = self.translator.attempt_count
         failures = self.translator.failure_count
         if attempts == 0:
@@ -330,7 +357,7 @@ class HNRSSTranslator:
         logger.info(f"Translation requests: {attempts - failures}/{attempts} succeeded")
         if failures == attempts:
             message = (f"All {attempts} translation requests failed; "
-                       "feeds were published with untranslated text")
+                       "new items are held until translation succeeds")
             logger.warning(message)
             if os.environ.get('GITHUB_ACTIONS') == 'true':
                 # Shows up as an annotation on the workflow run summary
@@ -370,12 +397,17 @@ class HNRSSTranslator:
             Dictionary mapping language codes to items
         """
         items_by_language = {}
+        cached_items = self._get_cached_items()
 
         for lang_config in self.config['translation']['target_languages']:
             lang_code = lang_config['code']
             lang_items = []
 
-            for item in items:
+            # If every item is held for this language, republish cached translations:
+            # a language without items gets no feed file, and its URL would return 404
+            has_items = any(lang_code in item.get('translations', {}) for item in items)
+
+            for item in (items if has_items else cached_items):
                 if lang_code in item.get('translations', {}):
                     translation = item['translations'][lang_code]
                     lang_item = {

@@ -130,6 +130,12 @@ class RSSGenerator:
         # Publication date
         published = item.get('published')
         if published:
+            if isinstance(published, str):
+                # Items restored from the JSON cache have ISO date strings
+                try:
+                    published = datetime.fromisoformat(published)
+                except ValueError:
+                    pass
             if isinstance(published, datetime):
                 pub_date = self._format_date(published)
             else:

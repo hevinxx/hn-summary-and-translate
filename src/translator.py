@@ -64,6 +64,10 @@ class MultiTranslator:
         'en-gb': 'en'      # English (UK)
     }
 
+    MAX_RETRIES = 2         # Per request
+    MAX_RETRIES_PER_RUN = 10  # Bounds the added runtime during a long outage
+    RETRY_DELAY = 1.0       # Seconds, doubled after each retry
+
     def __init__(self,
                  target_languages: List[str],
                  provider: str = 'google',
@@ -82,6 +86,7 @@ class MultiTranslator:
         self.translators = {}
         self.attempt_count = 0
         self.failure_count = 0
+        self.retry_count = 0
         self._initialize_translators()
 
     def _normalize_language_codes(self, languages: List[str]) -> List[str]:
@@ -122,6 +127,34 @@ class MultiTranslator:
                 # Don't fail completely if one language fails
                 continue
 
+    @staticmethod
+    def _is_transient(error: Exception) -> bool:
+        """
+        Return True for errors worth retrying: timeouts, connection errors and 5xx.
+
+        429 is excluded because Google blocks the runner's IP for the whole run.
+        """
+        if isinstance(error, requests.HTTPError):
+            return error.response is not None and error.response.status_code >= 500
+        return isinstance(error, (requests.Timeout, requests.ConnectionError))
+
+    def _translate_with_retry(self, translator, text: str) -> str:
+        """Call the provider, retrying transient errors with backoff."""
+        retries = 0
+        while True:
+            try:
+                return translator.translate(text)
+            except requests.RequestException as e:
+                if (not self._is_transient(e)
+                        or retries >= self.MAX_RETRIES
+                        or self.retry_count >= self.MAX_RETRIES_PER_RUN):
+                    raise
+                delay = self.RETRY_DELAY * 2 ** retries
+                retries += 1
+                self.retry_count += 1
+                logger.warning(f"Transient translation error, retrying in {delay}s: {e}")
+                time.sleep(delay)
+
     def translate_text(self, text: str, target_lang: str) -> str:
         """
         Translate text to target language.
@@ -152,7 +185,7 @@ class MultiTranslator:
                 text = text[:max_length]
 
             self.attempt_count += 1
-            translated = translator.translate(text)
+            translated = self._translate_with_retry(translator, text)
 
             # Validate translation
             if not translated:

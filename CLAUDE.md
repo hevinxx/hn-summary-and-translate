@@ -106,7 +106,7 @@ user_agent = "Mozilla/5.0 (compatible; HN-RSS-Translator/1.0)"
 ### Error Handling Philosophy
 - **Never fail the entire run** due to single item failures
 - Log errors but continue processing remaining items
-- Provide fallbacks: failed translation → use original, failed crawl → use RSS description
+- Provide fallbacks: failed translation → hold the item for that language and retry next run (`cache/pending_items.json`), failed crawl → use RSS description
 - Cache successful results to avoid re-processing
 
 ## Common Tasks & Solutions
