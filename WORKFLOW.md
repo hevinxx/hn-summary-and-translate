@@ -370,7 +370,6 @@ jobs:
     - name: Run RSS translator
       run: |
         python main.py
-      env:
 
     - name: Deploy to GitHub Pages
       uses: peaceiris/actions-gh-pages@v3
