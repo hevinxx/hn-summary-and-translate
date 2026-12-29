@@ -6,99 +6,240 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Chinese (Simplified)</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:55:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:49:58 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-zh.xml"/>
     <item>
-      <title>谷歌称攻击者复制了 Gemini 4 氢和碳代码</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <description>📝 安全团队最近发现对独立测试环境进行未经授权的外部访问。没有任何迹象表明模型被篡改、内部人员参与或未经授权访问客户、用户或培训数据。攻击者利用涉及员工凭证的漏洞从两个广泛使用的人工智能模型中获取代码副本。
+      <title>一个 26 年的 glibc bug 让你无需密码即可获得 root 权限</title>
+      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
+      <description>📝 我们在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 和 Arch 上重现了该错误，并帮助 glibc 修复了该错误。大多数系统仍然容易受到攻击。你受到影响了吗？韦克菲尔德的 Yigit Colakoglu、Toon Kling、Ozgun Kultekin 和 Taha Biyikli。
 
 
-🔤 Original: Google says attacker copied Gemini 4 Hydrogen and Carbon code
+🔤 Original: A 26-year-old glibc bug that gives you root without a password
 
-🔗 Read more: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</description>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51104011</comments>
+🔗 Read more: https://wakefield.co/research/glibc-local-privilege-escalation</description>
+      <guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
+      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51109070</comments>
     </item>
     <item>
-      <title>索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出</title>
-      <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
-      <description>📝 索尼更新了 PlayStation 隐私政策，表示可能会使用玩家的个人信息来开发和训练人工智能和机器学习模型。修订后的政策被列为版本 10 (08.2026)，于 2026 年 9 月 29 日生效。索尼直到 12 月底才开始通知玩家，发送“全球隐私政策更新”电子邮件。
+      <title>欧洲的电力，实时</title>
+      <link>https://380kv.eu/</link>
+      <description>📝 预览爱沙尼亚，预览匈牙利，预览拉脱维亚，预览立陶宛，预览罗马尼亚，预览斯洛伐克，预览英国，不是我们的。阿尔巴尼亚 保加利亚 塞浦路斯 希腊 冰岛 爱尔兰 科索沃 马耳他 摩尔多瓦 黑山 北马其顿 塞尔维亚 瑞士 乌克兰。荷兰比利时卢森堡德国丹麦法国奥地利捷克西班牙意大利挪威葡萄牙瑞典克罗地亚，预览爱沙尼亚。
 
 
-🔤 Original: Sony updates PlayStation privacy policy with AI rules users can't opt out of
+🔤 Original: Europe's Electricity, Live
 
-🔗 Read more: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</description>
-      <guid isPermaLink="true">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</guid>
-      <pubDate>Tue, 29 Dec 2026 11:37:46 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51102198</comments>
+🔗 Read more: https://380kv.eu/</description>
+      <guid isPermaLink="true">https://380kv.eu/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:56:17 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51106419</comments>
     </item>
     <item>
-      <title>声称朗兰兹互易、大黎曼等的精益证明。</title>
-      <link>https://github.com/constantterm/gln/tree/main</link>
-      <description>📝 马斯形式的代数性、大黎曼和动机的自同构、阿贝尔簇的方丹-马祖尔等都可以在挑战里找到。也有不拘一格的乐趣：尖头形成盖子，并发挥阿贝尔互惠的作用。
+      <title>ConfusedTCP：默认配置下的 Linux 远程内核内存损坏</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
+      <description>📝 由 blists 提供支持 - 更多邮件列表 请查看开源软件安全 Wiki，它与此邮件列表相对应。对邮件列表及其使用感到困惑。阅读 Wikipedia 上的邮件列表，并查看这些有关正确设置邮件格式的指南。
 
 
-🔤 Original: Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.
+🔤 Original: ConfusedTCP: Linux remote kernel memory corruption on default configuration
 
-🔗 Read more: https://github.com/constantterm/gln/tree/main</description>
-      <guid isPermaLink="true">https://github.com/constantterm/gln/tree/main</guid>
-      <pubDate>Tue, 29 Dec 2026 13:22:29 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51103319</comments>
+🔗 Read more: https://www.openwall.com/lists/oss-security/2026/12/29/9</description>
+      <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
+      <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51109304</comments>
     </item>
     <item>
-      <title>那些时候美军试图击落金星</title>
-      <link>https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</link>
-      <description>📝 德克萨斯州立大学天文学家、物理学名誉教授、德克萨斯州立大学系统董事会教授唐纳德·奥尔森运用他独特的天体侦查方法来追踪那些被错误识别的行星引发意想不到反应的迷人事件。 1865 年 3 月 4 日，亚伯拉罕·林肯第二次就职演说当天，金星出人意料地出现。
+      <title>我们忘记了隐私是一种手段，而不是目标[视频]</title>
+      <link>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</link>
+      <description>📝 我们忘记了隐私是一种手段，而不是目标 Carmela Troncoso 访问道德、社会和政治播放列表：“40c3”视频从这里开始/音频 41 分钟 2026-12-29 612 Fahrplan。
 
 
-🔤 Original: Those times the US military tried to shoot down the planet Venus
+🔤 Original: We have forgotten that privacy is a means, not a goal [video]
 
-🔗 Read more: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</description>
-      <guid isPermaLink="true">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</guid>
-      <pubDate>Tue, 29 Dec 2026 10:54:19 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51101836</comments>
+🔗 Read more: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</description>
+      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</guid>
+      <pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51108394</comments>
     </item>
     <item>
-      <title>数域上 GLₙ 的朗兰兹互易和大黎曼猜想</title>
-      <link>https://github.com/constantterm/gln</link>
-      <description>📝 马斯形式的代数性、大黎曼和动机的自同构、阿贝尔簇的方丹-马祖尔等都可以在挑战里找到。也有不拘一格的乐趣：尖头形成盖子，并发挥阿贝尔互惠的作用。
+      <title>Marlin-4B、2.6 GB 模型以 115T/s 击败 Mistral 24B 和 Gemma 12B</title>
+      <link>https://github.com/simeronAI/marlin</link>
+      <description>📝 Hugging Face Marlin (marlin-kv) 是 Marlin 的官方 PyTorch 库、评估套件和开放权重模型系列：用于循环语言模型的循环 KV 内存。 Marlin-4B（2.6 GB，在 Qwen3.5-4b、256K 环境下训练）：在 Apple M4 Max 上 6 次考试平均率为 66.0%，速度为 114.9 tok/s，领先所有 &lt;= 4 GB 模型，并击败 Devstral Small 2 24B、Ministral 3（3B、8B、14B）、Gemma 4 E2B（总共 5B）、Phi-4 14B、Qwen 3-8B、
 
 
-🔤 Original: Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis
+🔤 Original: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
 
-🔗 Read more: https://github.com/constantterm/gln</description>
-      <guid isPermaLink="true">https://github.com/constantterm/gln</guid>
-      <pubDate>Tue, 29 Dec 2026 11:58:22 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51102377</comments>
+🔗 Read more: https://github.com/simeronAI/marlin</description>
+      <guid isPermaLink="true">https://github.com/simeronAI/marlin</guid>
+      <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51105330</comments>
     </item>
     <item>
-      <title>Anthropic 删除了 Claude 静默扫描您设备的功能</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <description>📝 Anthropic 删除了 Claude 静默扫描您设备的功能。未记录的“Umber Finch”模块在没有明确通知的情况下收集有关用户计算机的信息。该功能收集的信息包括有关硬件规格、安全软件甚至用户活动的详细信息。
+      <title>小、古怪、需要：从头开始构建语言模型 [视频]</title>
+      <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
+      <description>📝 Aurelie Herbelot 将展示一个完全从头开始训练微型聊天机器人的框架。她将展示最终产品是如何有缺陷、不完整和个性化的——就像人类一样。演讲将包括为哲学系列“Maschinenraum der Zukunft”构建的微型人工智能模型的演示
 
 
-🔤 Original: Anthropic removes Claude feature that silently scanned your devices
+🔤 Original: Small, quirky, needy: building language models from scratch [video]
 
-🔗 Read more: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
-      <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51101985</comments>
+🔗 Read more: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</description>
+      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
+      <pubDate>Tue, 29 Dec 2026 16:30:26 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51106023</comments>
     </item>
     <item>
-      <title>32Silicon – 在 Apple Silicon 上运行 32 位 Mac 应用程序，无需 Rosetta</title>
-      <link>https://github.com/JacksonDam/32Silicon</link>
-      <description>📝 32Silicon 在 Apple 芯片上运行 32 位程序，无需 Rosetta、Wine，也无需更改程序本身。本国的。代码在运行时被翻译成arm64，并且它的OpenGL是用Metal绘制的。打补丁的游戏像以前一样从 Steam 开始，保存您的存档，然后“恢复”会撤消补丁。 32Silicon 拥有每个游戏自己的限制，每秒 100 帧，而《Feeding Frenzy》则为每秒 30 帧。
+      <title>1700 盘狂欢磁带已上传至互联网档案馆</title>
+      <link>https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</link>
+      <guid isPermaLink="true">https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</guid>
+      <pubDate>Tue, 29 Dec 2026 14:34:50 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51104263</comments>
+    </item>
+    <item>
+      <title>540万块太阳能电池板</title>
+      <link>https://tech.marksblogg.com/american-solar-farms-v3.html</link>
+      <description>📝 四月份，我回顾了美国地面太阳能（GM-SEUS）数据集。今天，该数据集的第 3 版已发布，现在包含超过 540 万个面板。本文中的地图是使用 QGIS 版本 4.2.3 渲染的。我将使用 DuckDB 及其 H3、JSON、Lindel、Parquet 和 Spatial 扩展。
 
 
-🔤 Original: 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
+🔤 Original: 5.4M Solar Panels
 
-🔗 Read more: https://github.com/JacksonDam/32Silicon</description>
-      <guid isPermaLink="true">https://github.com/JacksonDam/32Silicon</guid>
-      <pubDate>Tue, 29 Dec 2026 05:21:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099304</comments>
+🔗 Read more: https://tech.marksblogg.com/american-solar-farms-v3.html</description>
+      <guid isPermaLink="true">https://tech.marksblogg.com/american-solar-farms-v3.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:13:52 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51109261</comments>
+    </item>
+    <item>
+      <title>发现系外行星 β Pictoris b 的极光射电发射</title>
+      <link>https://arxiv.org/abs/2609.16720</link>
+      <description>📝 天体物理学 &gt; 地球和行星天体物理学 arXiv:2609.16720 (astro-ph) [提交于 2026 年 9 月 15 日] 标题：发现系外行星 $β$ Pictoris b 的无线电发射 作者：Kevin N. Ortiz Ceballos、Edo Berger、Yvette Cendes。评论：32页，9张图，3张表格。
+
+
+🔤 Original: Discovery of auroral radio emission from the exoplanet β Pictoris b
+
+🔗 Read more: https://arxiv.org/abs/2609.16720</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2609.16720</guid>
+      <pubDate>Tue, 29 Dec 2026 18:48:53 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51108037</comments>
+    </item>
+    <item>
+      <title>问 HN：最好的简短但信息密集的书籍？</title>
+      <link>https://news.ycombinator.com/item?id=51109767</link>
+      <description>📝 《生命的机械》在大约 150 页中通过大量可视化解释了蛋白质是如何制造的以及许多不同的细胞机械/过程。还有其他类似的书，信息密集但简短，而不仅仅是教科书吗？就像 karpathy 一样，“每秒尤里卡斯”很高
+
+
+🔤 Original: Ask HN: Best short but information dense books?
+
+🔗 Read more: https://news.ycombinator.com/item?id=51109767</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109767</guid>
+      <pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51109767</comments>
+    </item>
+    <item>
+      <title>MD5 + SHA-1 和 MD5 + SHA-0 的第一次冲突</title>
+      <link>https://github.com/kpdyer/dualcoll</link>
+      <description>📝 该存储库包含在 MD5 和 SHA-1 下同时发生冲突的消息对。这是这些哈希对的首次同时冲突，也是 MD5 的首次演示的相同后缀冲突。我们在两分钟内从头开始在 16 个 CPU 内核上生成有效的碰撞 PDF，找到两个组件碰撞。
+
+
+🔤 Original: The First Collisions for MD5 + SHA-1 and MD5 + SHA-0
+
+🔗 Read more: https://github.com/kpdyer/dualcoll</description>
+      <guid isPermaLink="true">https://github.com/kpdyer/dualcoll</guid>
+      <pubDate>Tue, 29 Dec 2026 17:38:47 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51107070</comments>
+    </item>
+    <item>
+      <title>3D 地球仪显示 12,000 部电影的拍摄地</title>
+      <link>https://tenthrow.com/places/</link>
+      <description>📝 这个地球仪展示了 12,000 部影片，堆放在纸地球仪上，这些电影的真实拍摄地也在那里。拍摄地点来自维基数据。照片来自维基共享资源。本网站使用 TMDB 和 TMDB API，但未经 TMDB 认可、认证或以其他方式批准。
+
+
+🔤 Original: 3D globe showing where 12,000 movies were filmed
+
+🔗 Read more: https://tenthrow.com/places/</description>
+      <guid isPermaLink="true">https://tenthrow.com/places/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:41:26 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51109651</comments>
+    </item>
+    <item>
+      <title>为什么 Anthropic 是一家糟糕的公司</title>
+      <link>https://osano.ai/words/anthropic-is-evil</link>
+      <description>📝 Little Mochi Scrubs 向 Anthropic 支付了 264 美元购买了 Claude Team 帐户。大约十分钟后，Anthropic 暂停了整个公司的账户。处理基础代码（terraform）变得不可能。我已经停止使用克劳德了。我取消了我的帐户，我认为您也应该取消您的帐户。
+
+
+🔤 Original: Why Anthropic is a bad company
+
+🔗 Read more: https://osano.ai/words/anthropic-is-evil</description>
+      <guid isPermaLink="true">https://osano.ai/words/anthropic-is-evil</guid>
+      <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51107845</comments>
+    </item>
+    <item>
+      <title>Troomi：为孩子们提供“军事级安全”，实践中的零级安全</title>
+      <link>https://pentester.ca/blog/troomi</link>
+      <description>📝 Troomi Wireless 是一家总部位于犹他州的公司，销售搭载其专有“KidSmart OS”的三星手机。该公司已筹集了 1100 万美元的风险投资，被列入犹他州商业增长最快的 50 家公司名单，并在 Safewise 的儿童安全奖中赢得了“最佳第一部手机”。他们的营销宣传称“军事级安全性可对抗掠夺者和入侵”
+
+
+🔤 Original: Troomi: "Military-grade security" for kids, zero-grade security in practice
+
+🔗 Read more: https://pentester.ca/blog/troomi</description>
+      <guid isPermaLink="true">https://pentester.ca/blog/troomi</guid>
+      <pubDate>Tue, 29 Dec 2026 19:11:52 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51108351</comments>
+    </item>
+    <item>
+      <title>特里·戴维斯</title>
+      <link>https://en.wikipedia.org/wiki/Terry_A._Davis</link>
+      <description>📝 泰伦斯·安德鲁·戴维斯（Terrence Andrew Davis，1969年12月15日－2018年8月11日）是一位美国电气工程师、计算机程序员和局外艺术家。他因创建和设计公共领域操作系统 TempleOS 而闻名。戴维斯相信上帝命令他创建 TempleOS，就像圣经中预言的第三圣殿一样。 1996 年，戴维斯开始经常出现躁狂发作，其中一些导致住院治疗。在他去世前八个月，他曾与无家可归的时期作斗争。
+
+
+🔤 Original: Terry A. Davis
+
+🔗 Read more: https://en.wikipedia.org/wiki/Terry_A._Davis</description>
+      <guid isPermaLink="true">https://en.wikipedia.org/wiki/Terry_A._Davis</guid>
+      <pubDate>Tue, 29 Dec 2026 11:56:16 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51102346</comments>
+    </item>
+    <item>
+      <title>BamboUI：C++20 UI 框架</title>
+      <link>https://bamboui.art/</link>
+      <description>📝 BamboUI 将动画内存保持在 40 MiB 以下。没有 Rust，没有标记宏，没有虚拟 DOM——视图是一个简单的函数。公共 Dawn 包装器、WGSL 错误诊断、内容哈希管道缓存、屏幕外目标和实例化分析 AA 形状。
+
+
+🔤 Original: BamboUI: C++20 UI Framework
+
+🔗 Read more: https://bamboui.art/</description>
+      <guid isPermaLink="true">https://bamboui.art/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:45:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51109699</comments>
+    </item>
+    <item>
+      <title>SBCL 2.7</title>
+      <link>https://sbcl.org/news.html#2.7.0</link>
+      <description>📝 2.7.0 版本中的新增功能，2026 年 12 月 29 日。 riscv 现在支持外星人回调。更好地支持 Haiku 上浮点异常的自定义行为。在 Windows 上跨垃圾回收的向量异常处理中保留 LastError 和 errno。现在，单步执行是通过 TTY 调试器接口已使用的基于断点的步进器在内部实现的。
+
+🔗 Read more: https://sbcl.org/news.html#2.7.0</description>
+      <guid isPermaLink="true">https://sbcl.org/news.html#2.7.0</guid>
+      <pubDate>Tue, 29 Dec 2026 19:14:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51108402</comments>
+    </item>
+    <item>
+      <title>我开始觉得和克劳德谈话时需要有律师在场</title>
+      <link>https://twitter.com/dennisivy11/status/2137618379943084101</link>
+      <description>📝 我们检测到该浏览器中禁用了 JavaScript。请启用 JavaScript 或切换到支持的浏览器以继续使用 x。服务条款 隐私政策 Cookie 政策 版本说明 广告信息 © 2026 X Corp.
+
+
+🔤 Original: I'm starting to feel like I need a lawyer present when talking to Claude
+
+🔗 Read more: https://twitter.com/dennisivy11/status/2137618379943084101</description>
+      <guid isPermaLink="true">https://twitter.com/dennisivy11/status/2137618379943084101</guid>
+      <pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51104148</comments>
+    </item>
+    <item>
+      <title>什么是“闪耀巅峰”？克劳德体内有更多指纹的证据？</title>
+      <link>https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</guid>
+      <pubDate>Tue, 29 Dec 2026 15:18:47 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51104907</comments>
     </item>
   </channel>
 </rss>
