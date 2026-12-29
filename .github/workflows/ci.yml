@@ -56,8 +56,6 @@ jobs:
       run: |
         python main.py --test --log-level DEBUG
       env:
-        TRANSFORMERS_CACHE: ~/.cache/huggingface
-        HF_HOME: ~/.cache/huggingface
         TOKENIZERS_PARALLELISM: false
       timeout-minutes: 10
 

@@ -370,9 +370,6 @@ jobs:
     - name: Run RSS translator
       run: |
         python main.py
-      env:
-        TRANSFORMERS_CACHE: ~/.cache/huggingface
-        HF_HOME: ~/.cache/huggingface
 
     - name: Deploy to GitHub Pages
       uses: peaceiris/actions-gh-pages@v3

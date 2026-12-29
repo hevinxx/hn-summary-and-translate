@@ -41,10 +41,10 @@ jobs:
       uses: actions/cache@v4
       with:
         path: ~/.cache/huggingface
-        key: ${{ runner.os }}-huggingface-bart-${{ hashFiles('requirements.txt') }}
+        # v2: the entry saved under the previous key is empty and cannot be overwritten
+        key: ${{ runner.os }}-huggingface-bart-v2-${{ hashFiles('requirements.txt') }}
         restore-keys: |
-          ${{ runner.os }}-huggingface-bart-
-          ${{ runner.os }}-huggingface-
+          ${{ runner.os }}-huggingface-bart-v2-
 
     - name: Cache processed items
       uses: actions/cache@v4
@@ -71,8 +71,6 @@ jobs:
       run: |
         python main.py --log-level INFO
       env:
-        TRANSFORMERS_CACHE: ~/.cache/huggingface
-        HF_HOME: ~/.cache/huggingface
         TOKENIZERS_PARALLELISM: false
 
     - name: Check output files
