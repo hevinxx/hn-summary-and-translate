@@ -15,17 +15,19 @@ logger = logging.getLogger(__name__)
 class CacheManager:
     """Manages caching of processed items."""
 
-    def __init__(self, cache_dir: str = 'cache', ttl_days: int = 7):
+    def __init__(self, cache_dir: str = 'cache', ttl_days: int = 7,
+                 filename: str = 'processed_items.json'):
         """
         Initialize cache manager.
 
         Args:
             cache_dir: Directory for cache files
             ttl_days: Time to live for cached items in days
+            filename: Name of the cache file inside cache_dir
         """
         self.cache_dir = Path(cache_dir)
         self.ttl_days = ttl_days
-        self.cache_file = self.cache_dir / 'processed_items.json'
+        self.cache_file = self.cache_dir / filename
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.cache = self._load_cache()
 

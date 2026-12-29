@@ -6,7 +6,12 @@ from typing import Dict, List, Optional, Tuple
 import requests
 from deep_translator import LibreTranslator, MyMemoryTranslator
 from deep_translator.constants import GOOGLE_LANGUAGES_TO_CODES
-from deep_translator.exceptions import TranslationNotFound, LanguageNotSupportedException
+from deep_translator.exceptions import (
+    TranslationNotFound,
+    LanguageNotSupportedException,
+    ServerException,
+    TooManyRequests
+)
 
 logger = logging.getLogger(__name__)
 
@@ -64,6 +69,10 @@ class MultiTranslator:
         'en-gb': 'en'      # English (UK)
     }
 
+    MAX_RETRIES = 2         # Per request
+    MAX_RETRIES_PER_RUN = 10  # Bounds the added runtime during a long outage
+    RETRY_DELAY = 1.0       # Seconds, doubled after each retry
+
     def __init__(self,
                  target_languages: List[str],
                  provider: str = 'google',
@@ -82,6 +91,10 @@ class MultiTranslator:
         self.translators = {}
         self.attempt_count = 0
         self.failure_count = 0
+        self.retry_count = 0
+        # Set by the first 429; later requests are skipped, not sent
+        self.rate_limited = False
+        self.skipped_count = 0
         self._initialize_translators()
 
     def _normalize_language_codes(self, languages: List[str]) -> List[str]:
@@ -122,6 +135,43 @@ class MultiTranslator:
                 # Don't fail completely if one language fails
                 continue
 
+    @staticmethod
+    def _is_transient(error: Exception) -> bool:
+        """
+        Return True for errors worth retrying: timeouts, connection errors and 5xx.
+
+        429 is excluded because Google blocks the runner's IP for the whole run.
+        """
+        if isinstance(error, requests.HTTPError):
+            return error.response is not None and error.response.status_code >= 500
+        return isinstance(error, (requests.Timeout, requests.ConnectionError))
+
+    @staticmethod
+    def _is_rate_limit(error: Exception) -> bool:
+        """Return True for HTTP 429, which each provider raises differently."""
+        if isinstance(error, requests.HTTPError):  # google
+            return error.response is not None and error.response.status_code == 429
+        if isinstance(error, ServerException):  # libre: keeps only the message
+            return str(error) == ServerException.errors[429]
+        return isinstance(error, TooManyRequests)  # mymemory
+
+    def _translate_with_retry(self, translator, text: str) -> str:
+        """Call the provider, retrying transient errors with backoff."""
+        retries = 0
+        while True:
+            try:
+                return translator.translate(text)
+            except requests.RequestException as e:
+                if (not self._is_transient(e)
+                        or retries >= self.MAX_RETRIES
+                        or self.retry_count >= self.MAX_RETRIES_PER_RUN):
+                    raise
+                delay = self.RETRY_DELAY * 2 ** retries
+                retries += 1
+                self.retry_count += 1
+                logger.warning(f"Transient translation error, retrying in {delay}s: {e}")
+                time.sleep(delay)
+
     def translate_text(self, text: str, target_lang: str) -> str:
         """
         Translate text to target language.
@@ -131,7 +181,9 @@ class MultiTranslator:
             target_lang: Target language code
 
         Returns:
-            Translated text or original if translation fails
+            Translated text or original if translation fails. A failed request
+            increments failure_count; a request skipped after a 429 increments
+            skipped_count.
         """
         if not text or not text.strip():
             return text
@@ -144,6 +196,10 @@ class MultiTranslator:
             logger.warning(f"No translator available for {target_lang}")
             return text
 
+        if self.rate_limited:
+            self.skipped_count += 1
+            return text
+
         try:
             # Limit text length to avoid API limits
             max_length = 5000
@@ -152,7 +208,7 @@ class MultiTranslator:
                 text = text[:max_length]
 
             self.attempt_count += 1
-            translated = translator.translate(text)
+            translated = self._translate_with_retry(translator, text)
 
             # Validate translation
             if not translated:
@@ -174,6 +230,9 @@ class MultiTranslator:
         except Exception as e:
             self.failure_count += 1
             logger.error(f"Translation error for {target_lang}: {e}")
+            if self._is_rate_limit(e):
+                self.rate_limited = True
+                logger.warning("Rate limited (HTTP 429), skipping the remaining translation requests")
             return text
 
     def translate_item(self, item: Dict, fields: List[str] = None) -> Dict[str, Dict]:

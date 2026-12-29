@@ -1,0 +1,227 @@
+"""End-to-end tests for holding items whose translation failed."""
+
+import json
+import sys
+from datetime import datetime, timedelta
+from unittest.mock import Mock, patch
+
+import pytest
+import requests
+import yaml
+from lxml import etree
+
+try:
+    import src.summarizer  # noqa: F401
+except ImportError:
+    # The summarizer is replaced in these tests, so torch is not required
+    sys.modules['src.summarizer'] = Mock(Summarizer=type('Summarizer', (), {}))
+
+import main
+
+ALL = {'ko', 'ja'}
+
+
+class FakeSummarizer:
+    """Summarizer that needs no model."""
+
+    def __init__(self, **_):
+        pass
+
+    def summarize(self, content):
+        """Return a deterministic summary."""
+        return f'summary of {content}'
+
+
+def make_item(name):
+    """Create a feed item as returned by RSSFetcher."""
+    return {
+        'title': f'Title {name}',
+        'link': f'https://example.com/{name}',
+        'guid': f'https://example.com/{name}',
+        'description': 'Comments',
+        'published': datetime(2026, 12, 28, 1, 2, 3),
+    }
+
+
+@pytest.fixture
+def run(tmp_path, monkeypatch):
+    """Return a function that runs the pipeline once and returns the feeds."""
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / 'config.yaml').write_text(yaml.dump({
+        'general': {'source_feed': 'https://example.com/rss'},
+        'summarization': {'model': 'm', 'max_length': 150, 'min_length': 50},
+        'translation': {'provider': 'google', 'target_languages': [
+            {'code': 'ko', 'name': 'Korean', 'feed_name': 'rss-ko.xml'},
+            {'code': 'en', 'name': 'English', 'feed_name': 'rss-en.xml', 'skip_translation': True},
+            {'code': 'ja', 'name': 'Japanese', 'feed_name': 'rss-ja.xml'},
+        ]},
+        'filtering': {'max_items': 30, 'max_age_hours': 24, 'skip_jobs': False},
+        'output': {'base_url': 'https://example.com', 'keep_days': 7, 'generate_index': False},
+    }))
+
+    def _run(names, blocked=(), status=429, allowed=0, max_items=30):
+        """Fail requests for blocked languages after the first `allowed` requests."""
+        config = yaml.safe_load((tmp_path / 'config.yaml').read_text())
+        config['filtering']['max_items'] = max_items
+        (tmp_path / 'config.yaml').write_text(yaml.dump(config))
+        _run.requests = 0
+
+        def translate(self, text):
+            _run.requests += 1
+            if self.target in blocked and _run.requests > allowed:
+                raise requests.HTTPError(str(status), response=Mock(status_code=status))
+            return f'[{self.target}] {text}'
+
+        for old in (tmp_path / 'output').glob('*.xml'):
+            old.unlink()
+
+        with patch('main.RSSFetcher') as fetcher, \
+                patch('main.Summarizer', FakeSummarizer), \
+                patch('main.RateLimiter'), \
+                patch('main.batch_scrape') as scrape, \
+                patch('src.translator.GoogleWebAPITranslator.translate', translate):
+            scrape.side_effect = lambda urls, **_: {u: f'body {u}' for u in urls}
+            fetcher.return_value.fetch_feed.return_value = [make_item(n) for n in names]
+            main.HNRSSTranslator('config.yaml').run()
+            _run.scraped = [u for call in scrape.call_args_list for u in call.args[0]]
+
+        feeds = {}
+        for lang in ('ko', 'en', 'ja'):
+            root = etree.parse(str(tmp_path / 'output' / f'rss-{lang}.xml'))
+            feeds[lang] = [i.findtext('title') for i in root.iter('item')]
+        return feeds
+
+    return _run
+
+
+def test_blocked_item_is_held_and_published_later(run, tmp_path):
+    """Held items are translated even after they leave the source feed."""
+    run(['a'])
+    feeds = run(['b'], blocked=ALL)
+    assert feeds['ko'] == ['[ko] Title a']  # cached translation, not English
+    assert feeds['ja'] == ['[ja] Title a']
+    assert feeds['en'] == ['Title b']
+
+    feeds = run([])
+    assert feeds['ko'] == ['[ko] Title b', '[ko] Title a']
+    assert feeds['ja'] == ['[ja] Title b', '[ja] Title a']
+    assert run.scraped == []  # the stored summary is reused
+    assert '[ko] summary of body' in (tmp_path / 'output/rss-ko.xml').read_text()
+    assert json.loads((tmp_path / 'cache/pending_items.json').read_text()) == {}
+
+
+def test_only_the_failed_language_is_held(run):
+    """A failure in one language does not delay the others."""
+    run(['a'])
+    feeds = run(['b'], blocked={'ja'}, status=400)
+    assert feeds['ko'] == ['[ko] Title b']
+    assert feeds['ja'] == ['[ja] Title a']
+    assert run(['b'])['ja'] == ['[ja] Title b', '[ja] Title a']
+
+
+def test_held_items_expire(run, tmp_path):
+    """Repeated failures keep the first failure time, so items expire."""
+    run(['a'])
+    run(['b'], blocked=ALL)
+    path = tmp_path / 'cache/pending_items.json'
+    first = json.loads(path.read_text())
+    run(['c'], blocked=ALL)
+    second = json.loads(path.read_text())
+    key = 'https://example.com/b'
+    assert len(second) == 2
+    assert second[key]['processed_at'] == first[key]['processed_at']
+
+    for item in second.values():
+        item['processed_at'] = (datetime.now() - timedelta(days=8)).isoformat()
+    path.write_text(json.dumps(second))
+    assert run(['a'], blocked=ALL)['ko'] == ['[ko] Title a']
+    assert json.loads(path.read_text()) == {}
+
+
+def test_restored_items_have_rfc822_dates(run, tmp_path):
+    """Dates restored from the JSON cache are formatted for RSS."""
+    run(['a'])
+    run(['b'], blocked=ALL)
+    run([])
+    root = etree.parse(str(tmp_path / 'output/rss-ko.xml'))
+    assert root.findtext('.//item/pubDate') == 'Mon, 28 Dec 2026 01:02:03 +0000'
+
+
+def test_429_stops_requests_and_holds_skipped_items(run, tmp_path, monkeypatch, capsys):
+    """Items skipped after a 429 are held, never published in English."""
+    monkeypatch.setenv('GITHUB_ACTIONS', 'true')
+    run(['a'])
+    feeds = run(['b', 'c', 'd'], blocked=ALL)
+    assert run.requests == 1
+    assert feeds['ko'] == ['[ko] Title a']
+    assert feeds['ja'] == ['[ja] Title a']
+    assert feeds['en'] == ['Title b', 'Title c', 'Title d']
+    assert len(json.loads((tmp_path / 'cache/pending_items.json').read_text())) == 3
+    assert '::warning title=Translation failed::' in capsys.readouterr().out
+
+
+def test_429_in_the_middle_of_a_run(run, monkeypatch, capsys):
+    """Items translated before the 429 are published, the rest are held."""
+    monkeypatch.setenv('GITHUB_ACTIONS', 'true')
+    # 2 texts x 2 languages for item a, then the title of item b in Korean
+    feeds = run(['a', 'b', 'c'], blocked=ALL, allowed=5)
+    assert run.requests == 6
+    assert feeds['ko'] == ['[ko] Title a']
+    assert feeds['ja'] == ['[ja] Title a']
+    assert '::warning' not in capsys.readouterr().out
+
+    feeds = run(['a', 'b', 'c'])
+    assert feeds['ko'][:2] == ['[ko] Title b', '[ko] Title c']
+
+
+def test_held_items_over_the_limit_are_all_published(run, tmp_path):
+    """Every item is published in every language while new items keep arriving."""
+    run(['seed'])
+    names = []
+    published = {'ko': set(), 'en': set(), 'ja': set()}
+
+    def step(i, **kwargs):
+        # A full feed of new items on every run is the worst case
+        new = [f'{i}-{n}' for n in range(4)]
+        names.extend(new)
+        feeds = run(new, max_items=4, **kwargs)
+        for lang, titles in feeds.items():
+            assert len(titles) <= 4
+            published[lang].update(titles)
+
+    for i in range(3):
+        step(i, blocked=ALL)
+    outage_names = list(names)
+    # At least 2 held items are processed per run, so 12 need at most 6 runs
+    for i in range(3, 9):
+        step(i)
+    assert {f'[ko] Title {n}' for n in outage_names} <= published['ko']
+    assert {f'[ja] Title {n}' for n in outage_names} <= published['ja']
+
+    path = tmp_path / 'cache/pending_items.json'
+    while json.loads(path.read_text()):
+        for lang, titles in run([], max_items=4).items():
+            assert len(titles) <= 4
+            published[lang].update(titles)
+    assert {f'[ko] Title {n}' for n in names} <= published['ko']
+    assert {f'[ja] Title {n}' for n in names} <= published['ja']
+    assert {f'Title {n}' for n in names} <= published['en']
+    # Items postponed before they were summarized still get a summary
+    processed = json.loads((tmp_path / 'cache/processed_items.json').read_text())
+    assert all(processed[f'https://example.com/{n}']['summary'] for n in names)
+
+
+def test_held_items_are_merged_with_cached_items(run):
+    """Without new items, feeds contain held and cached items without duplicates."""
+    run(['a', 'b'])
+    run(['c'], blocked={'ja'}, status=400)
+
+    feeds = run([], blocked={'ja'}, status=400)
+    assert feeds['ko'][0] == '[ko] Title c'
+    assert sorted(feeds['ko']) == ['[ko] Title a', '[ko] Title b', '[ko] Title c']
+    assert sorted(feeds['en']) == ['Title a', 'Title b', 'Title c']
+    assert sorted(feeds['ja']) == ['[ja] Title a', '[ja] Title b']
+
+    feeds = run([])
+    assert sorted(feeds['ja']) == ['[ja] Title a', '[ja] Title b', '[ja] Title c']
+    assert len(run(['a'], max_items=2)['ko']) == 2
