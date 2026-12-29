@@ -139,7 +139,7 @@ The workflow in `.github/workflows/update-rss.yml` handles:
 
 Key environment variables set by the workflow:
 - `GITHUB_TOKEN`: Auto-provided for Pages deployment
-- `HF_HOME`: Points to cached model directory
+- Do not set `HF_HOME` or `TRANSFORMERS_CACHE` to a path with `~`: `~` is not expanded and model loading fails. The default `~/.cache/huggingface` is what the workflow caches
 
 ## Testing Strategy
 

@@ -4,7 +4,6 @@ import logging
 import torch
 from typing import List, Optional, Dict
 from transformers import pipeline, AutoTokenizer, AutoModelForSeq2SeqLM
-import os
 
 logger = logging.getLogger(__name__)
 
@@ -42,15 +41,12 @@ class Summarizer:
         try:
             logger.info(f"Loading summarization model: {self.model_name}")
 
-            # Set cache directory if specified
-            cache_dir = os.environ.get('HF_HOME', None)
-
-            # Try to load the model
+            # Do not pass cache_dir: pipeline() forwards it to generate(), which rejects it.
+            # The model is cached in the Hugging Face default directory.
             self.summarizer = pipeline(
                 "summarization",
                 model=self.model_name,
-                device=self.device,
-                cache_dir=cache_dir
+                device=self.device
             )
 
             logger.info("Model loaded successfully")
