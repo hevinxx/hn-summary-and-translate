@@ -59,6 +59,7 @@ yamllint .github/workflows/update-rss.yml
 - `src/summarizer.py`: BART model integration for content summarization
 - `src/translator.py`: Multi-language translation via deep-translator
 - `src/llm.py`: Optional LLM providers (Anthropic Messages API and OpenAI-compatible Chat Completions)
+- `src/translation_check.py`: Finds foreign scripts and wrong large numbers in LLM translations
 - `src/credentials.py`: API key lookup, log redaction, and leak checks
 - `src/generator.py`: RSS 2.0 XML generation with proper encoding
 - `src/utils.py`: Caching logic, URL deduplication, helper functions
