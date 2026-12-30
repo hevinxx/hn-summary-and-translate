@@ -309,23 +309,53 @@ def test_llm_rejects_every_request(run, llm, tmp_path, capsys):
     feeds = run('abcde')
     assert llm.summaries == 3
     assert llm.translations == 5  # item a: 2 texts x 2 languages, then the title of item b
-    assert feeds['ko'] == ['openai(Title seed)']
-    assert len(_pending(tmp_path)) == 5
+    # Google translated item a, which did not reset the count, and nothing after the stop
+    assert feeds['ko'] == ['[ko] Title a']
+    assert run.requests == 4
+    assert _pending(tmp_path) == {f'https://example.com/{n}' for n in 'bcde'}
     output = capsys.readouterr().out
     assert '::warning title=Summarization failed::anthropic returned HTTP 400' in output
-    assert '::warning title=Translation failed::' in output
-    assert 'openai returned HTTP 400' in output
+    assert '::warning title=Translation stopped::openai returned HTTP 400' in output
+    assert output.count('::warning') == 2
     assert 'response body' not in output
+
+
+def test_llm_rejects_the_only_item(run, llm, tmp_path, capsys):
+    """The fallbacks publish the item, but an invalid key still shows warnings."""
+    llm.reject = lambda *_: 400
+    assert run('a')['ko'] == ['[ko] Title a']
+    assert not _pending(tmp_path)
+    output = capsys.readouterr().out
+    assert '::warning title=Summarization failed::anthropic returned HTTP 400' in output
+    assert '::warning title=Translation failed::openai returned HTTP 400' in output
+    assert output.count('::warning') == 2
+    assert 'response body' not in output
+
+
+def test_rejected_items_do_not_block_later_items(run, llm, tmp_path, capsys):
+    """Two rejected items in a row stop one run, but not the same items on every run."""
+    llm.reject = lambda _, text: 403 if text.endswith(('b', 'c')) else None
+    assert run('bcde')['ko'] == ['[ko] Title b']
+    assert _pending(tmp_path) == {f'https://example.com/{n}' for n in 'cde'}
+    capsys.readouterr()
+
+    feeds = run('f')
+    assert feeds['ko'] == ['openai(Title f)', '[ko] Title c', 'openai(Title d)', 'openai(Title e)']
+    assert feeds['ja'] == ['openai(Title f)', '[ja] Title c', 'openai(Title d)', 'openai(Title e)']
+    assert not _pending(tmp_path)
+    assert '::warning' not in capsys.readouterr().out
 
 
 @pytest.mark.parametrize('status', [400, 403])
 def test_llm_rejects_one_item(run, llm, tmp_path, capsys, status):
-    """An item rejected in every language does not stop the others."""
+    """Google translates an item rejected in every language, and the others are unaffected."""
     llm.reject = lambda _, text: status if text.endswith('b') else None
     feeds = run('abcd')
-    assert feeds['ko'] == feeds['ja'] == [f'openai(Title {n})' for n in 'acd']
+    for lang in ('ko', 'ja'):
+        assert feeds[lang] == [
+            'openai(Title a)', f'[{lang}] Title b', 'openai(Title c)', 'openai(Title d)']
     assert (llm.summaries, llm.translations) == (4, 16)
-    assert _pending(tmp_path) == {'https://example.com/b'}
+    assert not _pending(tmp_path)
     assert '::warning' not in capsys.readouterr().out
 
 

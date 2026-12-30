@@ -48,7 +48,7 @@ class LLMError(Exception):
 
 
 class UnusableOutputError(LLMError):
-    """The model refused this text, or its answer was empty or cut off."""
+    """The provider or model refused this text, or the answer was empty or cut off."""
 
 
 def _check_base_url(base_url: Optional[str]) -> str:
@@ -115,6 +115,10 @@ class LLMClient:
         self.max_seconds = self.budget.seconds * budget_share
         self.seconds_spent = 0.0
         self._rejected_texts = set()
+        self._succeeded = False
+        # The last 400 or 403 while no request has succeeded. It can be an invalid key
+        # that the fallbacks hide, so the caller should warn about it.
+        self.rejection_error = None
         self._key = get_api_key(settings.key_env)
         if not self._key and urlsplit(self.base_url).hostname not in LOCAL_HOSTS:
             raise MissingKeyError(f"{settings.key_env} is not set")
@@ -191,6 +195,8 @@ class LLMClient:
                 status = response.status_code
                 if status == 200:
                     self._rejected_texts.clear()
+                    self._succeeded = True
+                    self.rejection_error = None
                     try:
                         return response.json()
                     except ValueError:
@@ -200,8 +206,11 @@ class LLMClient:
                     # One text can cause these (moderation), but so can an invalid key
                     # (Gemini) or a spending limit (Anthropic)
                     self._rejected_texts.add(body['messages'][-1]['content'])
-                    raise LLMError(
-                        error, stops_run=len(self._rejected_texts) >= self.MAX_REJECTED_TEXTS)
+                    if not self._succeeded:
+                        self.rejection_error = error
+                    if len(self._rejected_texts) >= self.MAX_REJECTED_TEXTS:
+                        raise LLMError(error, stops_run=True)
+                    raise UnusableOutputError(error)
                 if status != 429 and status < 500:
                     raise LLMError(error, stops_run=True)  # Affects every request
                 retry_after = response.headers.get('Retry-After')
@@ -289,7 +298,7 @@ class LLMTranslator:
             client: LLM client
             source: Source language code
             target: Target language code
-            fallback: Translator for texts the model refuses to translate
+            fallback: Translator for texts the provider or model refuses to translate
         """
         self.client = client
         self.prompt = self.PROMPT.format(source=source, target=target)

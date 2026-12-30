@@ -106,6 +106,7 @@ class MultiTranslator:
         # Set by the first 429 or LLM account error; later requests are skipped, not sent
         self.rate_limited = False
         self.stop_error = None  # The LLM error that set rate_limited
+        self.llm_client = None
         self.skipped_count = 0
         self._initialize_translators()
 
@@ -121,10 +122,10 @@ class MultiTranslator:
     def _initialize_translators(self):
         """Initialize translator instances for each language."""
         if self.provider in LLM_PROVIDERS:
-            client = LLMClient(self.provider, self.model, self.base_url, self.budget)
+            self.llm_client = LLMClient(self.provider, self.model, self.base_url, self.budget)
             for lang in self.target_languages:
                 self.translators[lang] = LLMTranslator(
-                    client, self.source_language, lang,
+                    self.llm_client, self.source_language, lang,
                     fallback=GoogleWebAPITranslator(self.source_language, lang)
                 )
             return

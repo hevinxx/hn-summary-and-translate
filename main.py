@@ -256,9 +256,10 @@ class HNRSSTranslator:
             )
             print_processing_summary(stats)
             self._report_translation_failures()
-            if isinstance(self.summarizer, LLMSummarizer) and self.summarizer.stop_error:
-                self._warn('Summarization failed',
-                           f"{self.summarizer.stop_error}; used the free local model instead")
+            if isinstance(self.summarizer, LLMSummarizer):
+                reason = self.summarizer.stop_error or self.summarizer.client.rejection_error
+                if reason:
+                    self._warn('Summarization failed', f"{reason}; used the free local model instead")
 
             logger.info("✅ Translation pipeline completed successfully!")
 
@@ -428,7 +429,11 @@ class HNRSSTranslator:
         return processed_items
 
     def _report_translation_failures(self):
-        """Warn when every request failed or an LLM error stopped them; affected items are held."""
+        """
+        Warn when every request failed, an LLM error stopped them, or the LLM only rejected them.
+
+        Items without a translation are held. Rejected texts are translated by Google.
+        """
         attempts = self.translator.attempt_count
         failures = self.translator.failure_count
         if attempts == 0:
@@ -437,16 +442,22 @@ class HNRSSTranslator:
         skipped = self.translator.skipped_count
         logger.info(f"Translation requests: {attempts - failures}/{attempts} succeeded, "
                     f"{skipped} skipped after the provider blocked requests")
-        reason = self.translator.stop_error
+        stop_error = self.translator.stop_error
+        client = self.translator.llm_client
+        rejection = client.rejection_error if client else None
         if failures == attempts:
+            reason = stop_error or rejection
             message = (f"All {attempts} translation requests failed "
                        f"({skipped} more skipped after the provider blocked requests); "
                        "new items are held until translation succeeds")
             self._warn('Translation failed', f"{message}. Reason: {reason}" if reason else message)
-        elif reason:
+        elif stop_error:
             self._warn('Translation stopped',
-                       f"{reason}; skipped {skipped} translation requests, "
+                       f"{stop_error}; skipped {skipped} translation requests, "
                        "the affected items are held for the next run")
+        elif rejection:
+            self._warn('Translation failed',
+                       f"{rejection}; used Google Translate for the rejected texts")
 
     def _get_cached_items(self) -> List[Dict]:
         """
