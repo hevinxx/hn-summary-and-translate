@@ -70,7 +70,7 @@ The `config.yaml` file controls all behavior:
 - `summarization.max_length`: Summary length in tokens (default: 150)
 - `llm.requests_per_minute`: Limit for all LLM requests of a run (the Gemini free tier allows 15)
 - `translation.target_languages`: Array of language configurations
-- `filtering.max_items`: Limits items to process (important for GitHub Actions time limits)
+- `filtering.max_items`: Limits items to process per run (important for GitHub Actions time limits), and the size of each feed. Feeds are filled with recent cached items up to this number
 - `output.base_url`: GitHub Pages URL for absolute RSS links
 
 ### Performance Constraints

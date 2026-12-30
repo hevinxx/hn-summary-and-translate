@@ -78,7 +78,7 @@ translation:
       feed_name: "rss-ko.xml"
 
 filtering:
-  max_items: 30  # Limit for GitHub Actions runtime
+  max_items: 30  # Items processed per run, and items in each feed
   max_age_hours: 24
   skip_jobs: false  # Filter out job postings
 

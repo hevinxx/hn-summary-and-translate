@@ -180,7 +180,7 @@ class HNRSSTranslator:
             logger.info(f"Fetched {len(items)} items from RSS feed")
 
             pending_items = list(self.pending_manager.cache.values())
-            if not items and not pending_items:
+            if not items and not pending_items and not self._get_cached_items():
                 logger.warning("No items to process")
                 return
 
@@ -216,9 +216,7 @@ class HNRSSTranslator:
 
             # Step 5: Generate RSS feeds
             logger.info("📝 Generating RSS feeds...")
-            items_by_language = self._organize_items_by_language(
-                processed_items, fill_from_cache=not new_items
-            )
+            items_by_language = self._organize_items_by_language(processed_items)
             feeds = self.rss_generator.generate_all_feeds(items_by_language)
 
             # Step 6: Save feeds
@@ -484,14 +482,15 @@ class HNRSSTranslator:
         max_items = self.config['filtering']['max_items']
         return cached_items[:max_items]
 
-    def _organize_items_by_language(self, items: List[Dict],
-                                    fill_from_cache: bool = False) -> Dict[str, List[Dict]]:
+    def _organize_items_by_language(self, items: List[Dict]) -> Dict[str, List[Dict]]:
         """
         Organize items by language for feed generation.
 
+        Every feed is filled with recent cached items up to max_items, so a reader
+        that does not poll between two runs does not miss items.
+
         Args:
-            items: List of processed items
-            fill_from_cache: Append cached items to every feed, up to max_items
+            items: List of items processed in this run
 
         Returns:
             Dictionary mapping language codes to items
@@ -504,13 +503,9 @@ class HNRSSTranslator:
             lang_code = lang_config['code']
             lang_items = []
 
-            # If every item is held for this language, republish cached translations:
-            # a language without items gets no feed file, and its URL would return 404
-            has_items = any(lang_code in item.get('translations', {}) for item in items)
-            candidates = items + cached_items if fill_from_cache or not has_items else items
             seen_guids = set()
 
-            for item in candidates:
+            for item in items + cached_items:
                 if len(lang_items) >= max_items:
                     break
                 if lang_code in item.get('translations', {}) and item['guid'] not in seen_guids:
