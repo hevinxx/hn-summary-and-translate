@@ -5,13 +5,14 @@ general:
 
 # NEVER put an API key in this file: it is public. See "Choosing Models" in README.md.
 summarization:
-  provider: "local"  # local (free), anthropic, openai, gemini, openrouter, groq, deepseek, custom
-  model: "facebook/bart-large-cnn"
+  provider: "gemini"  # local (free), anthropic, openai, gemini, openrouter, groq, deepseek, custom
+  model: "gemini-3.5-flash-lite"
   max_length: 150  # Tokens for local, words for the other providers
   min_length: 50
 
 translation:
-  provider: "google"  # Free: google, libre, mymemory. LLM: same names as above, and set model
+  provider: "gemini"  # Free: google, libre, mymemory. LLM: same names as above, and set model
+  model: "gemini-3.5-flash-lite"
   target_languages:
     - code: "ko"
       name: "Korean"
@@ -26,6 +27,11 @@ translation:
     - code: "zh-CN"
       name: "Chinese (Simplified)"
       feed_name: "rss-zh.xml"
+
+llm:
+  # Limit for summaries and translations together. The Gemini free tier allows 15.
+  # Remove this setting if your provider has no low limit.
+  requests_per_minute: 14
 
 filtering:
   max_items: 30

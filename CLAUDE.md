@@ -68,6 +68,7 @@ yamllint .github/workflows/update-rss.yml
 The `config.yaml` file controls all behavior:
 - `general.update_frequency`: Cron expression for GitHub Actions schedule
 - `summarization.max_length`: Summary length in tokens (default: 150)
+- `llm.requests_per_minute`: Limit for all LLM requests of a run (the Gemini free tier allows 15)
 - `translation.target_languages`: Array of language configurations
 - `filtering.max_items`: Limits items to process (important for GitHub Actions time limits)
 - `output.base_url`: GitHub Pages URL for absolute RSS links

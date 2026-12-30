@@ -90,7 +90,9 @@ output:
 
 ## Choosing Models 🧠
 
-The default models are free and need no API key. For better quality, select an LLM provider for summarization, translation, or both.
+Without an API key, the feeds use free models: BART for summaries and Google Translate. For better quality, select an LLM provider for summarization, translation, or both.
+
+This repository's `config.yaml` selects Gemini (`gemini-3.5-flash-lite`), which has a free tier. In a fork without the `GEMINI_API_KEY` secret, the free models are used and each run shows a warning. To remove the warning, set the summarization `provider` to `local` with `model` `facebook/bart-large-cnn`, and the translation `provider` to `google`.
 
 | `provider` | Used for | Secret name | Example `model` |
 |---|---|---|---|
@@ -134,6 +136,17 @@ translation:
 ```
 
 For local runs, copy `.env.example` to `.env` and write the key there. Git ignores `.env`.
+
+To stay within a provider's limit per minute, set one value for summaries and translations together:
+
+```yaml
+llm:
+  requests_per_minute: 14
+```
+
+**Gemini free tier**: create the key in a project without billing, so requests over the limit fail instead of costing money. Google can use free tier content to improve its products.
+
+The free tier also has a daily request limit, which `requests_per_minute` does not protect you from. It applies per project and resets at midnight Pacific time; see your value in [Google AI Studio](https://aistudio.google.com/rate-limit). If you use it up, LLM requests stop for the rest of the run after a few retries: missing translations are held for the next run, not sent to Google Translate, and the local model writes the remaining summaries, which Gemini does not redo later.
 
 ### Keeping Your API Key Private
 
