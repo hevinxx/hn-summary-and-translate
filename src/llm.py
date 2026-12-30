@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 import requests
 
 from src.credentials import MissingKeyError, get_api_key
+from src.translation_check import find_problem
 
 logger = logging.getLogger(__name__)
 
@@ -325,13 +326,25 @@ class LLMTranslator:
             fallback: Translator for texts the provider or model refuses to translate
         """
         self.client = client
+        self.target = target
         self.prompt = self.PROMPT.format(source=source, target=target)
         self.fallback = fallback
 
     def translate(self, text: str) -> str:
-        """Translate text, raising LLMError on failure."""
+        """
+        Translate text, raising LLMError on failure.
+
+        A translation that fails a check is requested once more, because the answers
+        vary. After that, the fallback translates the text.
+        """
         try:
-            return self.client.complete(self.prompt, text)
+            for _ in range(2):
+                answer = self.client.complete(self.prompt, text)
+                problem = find_problem(text, answer, self.target)
+                if not problem:
+                    return answer
+                logger.warning(f"Translation to {self.target} {problem}")
+            raise UnusableOutputError(f"{self.client.provider} translation failed the check twice")
         except UnusableOutputError as e:
             if self.fallback is None:
                 raise

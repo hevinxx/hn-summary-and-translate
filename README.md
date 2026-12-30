@@ -164,6 +164,7 @@ Also set a spending limit at your provider, and use a key that you created only 
 
 - **The secret is missing**: the free model is used and the workflow run shows a warning.
 - **Summarization fails**: the free local model writes that summary.
+- **An LLM translation looks wrong**: a translation with characters of another script, or with a wrong value for a number in millions or more (Korean, Japanese and Chinese), is requested once more. If it fails again, Google Translate translates the text.
 - **Translation fails**: the item is held and retried on the next run. If the provider or model refuses a text, Google Translate translates it.
 - **The provider rejects requests**: an invalid key, a missing credit or an unknown model stops the LLM requests of that run. For HTTP 400 and 403, which one text can also cause, they stop after 3 different texts are rejected without a success in between. Until then, the free models process the rejected texts.
 - **The LLM requests take too long**: they stop after 15 minutes per run, retries included. Summaries can use at most half of that time. The free model writes the remaining summaries, and items without a translation are held for the next run.
