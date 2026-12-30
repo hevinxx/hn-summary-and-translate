@@ -60,7 +60,7 @@ pyyaml             # 설정 파일 파싱
 # GitHub Actions 캐시를 활용하여 모델 다운로드 최소화
 - uses: actions/cache@v3
   with:
-    path: ~/.cache/huggingface
+    path: ~/.cache/huggingface/hub/models--*
     key: huggingface-models-bart
     # 캐시 유지: 7일 (자동)
 ```
@@ -185,7 +185,7 @@ jobs:
     - name: Cache Hugging Face models
       uses: actions/cache@v3
       with:
-        path: ~/.cache/huggingface
+        path: ~/.cache/huggingface/hub/models--*
         key: ${{ runner.os }}-huggingface-bart
     
     - name: Install dependencies

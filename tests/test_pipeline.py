@@ -225,3 +225,190 @@ def test_held_items_are_merged_with_cached_items(run):
     feeds = run([])
     assert sorted(feeds['ja']) == ['[ja] Title a', '[ja] Title b', '[ja] Title c']
     assert len(run(['a'], max_items=2)['ko']) == 2
+
+
+def _select_llm(tmp_path):
+    path = tmp_path / 'config.yaml'
+    config = yaml.safe_load(path.read_text())
+    config['summarization'].update(provider='anthropic', model='claude')
+    config['translation'].update(provider='openai', model='gpt')
+    path.write_text(yaml.dump(config))
+
+
+def test_llm_providers(run, tmp_path, monkeypatch):
+    """Summaries and translations can come from different LLM providers."""
+    monkeypatch.setenv('ANTHROPIC_API_KEY', 'anthropic-key-123')
+    monkeypatch.setenv('OPENAI_API_KEY', 'openai-key-123')
+    _select_llm(tmp_path)
+
+    def complete(self, _system, text):
+        return f'{self.provider}({text})'
+
+    with patch('src.llm.LLMClient.complete', complete):
+        feeds = run(['a'])
+    assert feeds['ko'] == ['openai(Title a)']
+    assert feeds['en'] == ['Title a']
+    assert 'anthropic(body' in (tmp_path / 'output/rss-en.xml').read_text()
+    assert run.requests == 0
+
+
+class FakeLLM:
+    """Answers the HTTP requests of both LLM providers and simulates the time they take."""
+
+    def __init__(self, tmp_path, monkeypatch):
+        monkeypatch.setenv('GITHUB_ACTIONS', 'true')
+        monkeypatch.setenv('ANTHROPIC_API_KEY', 'anthropic-key-123')
+        monkeypatch.setenv('OPENAI_API_KEY', 'openai-key-123')
+        _select_llm(tmp_path)
+        self.now = 0
+        self.seconds = 0  # Duration of a request
+        self.reject = lambda provider, text: None  # Returns an HTTP status or an exception
+        self.summaries = self.translations = 0
+        monkeypatch.setattr('src.llm.time', Mock(monotonic=lambda: self.now, sleep=self.sleep))
+        monkeypatch.setattr('src.llm.requests.post', self.post)
+
+    def sleep(self, seconds):
+        """Advance the clock."""
+        self.now += seconds
+
+    def post(self, url, json, **_):  # pylint: disable=redefined-outer-name
+        """Count the request and return a response."""
+        self.sleep(self.seconds)
+        provider = 'anthropic' if 'anthropic' in url else 'openai'
+        if provider == 'anthropic':
+            self.summaries += 1
+        else:
+            self.translations += 1
+        text = json['messages'][-1]['content']
+        failure = self.reject(provider, text)
+        if isinstance(failure, Exception):
+            raise failure
+        if failure:
+            return Mock(status_code=failure, headers={}, text='response body')
+        answer = f'{provider}({text})'
+        return Mock(status_code=200, json=lambda: {
+            'stop_reason': 'end_turn', 'content': [{'type': 'text', 'text': answer}],
+            'choices': [{'finish_reason': 'stop', 'message': {'content': answer}}]})
+
+
+@pytest.fixture
+def llm(run, tmp_path, monkeypatch):  # pylint: disable=unused-argument
+    """Select LLM providers for both steps and fake their HTTP responses."""
+    return FakeLLM(tmp_path, monkeypatch)
+
+
+def _pending(tmp_path):
+    return set(json.loads((tmp_path / 'cache/pending_items.json').read_text()))
+
+
+def test_llm_rejects_every_request(run, llm, tmp_path, capsys):
+    """An invalid key that returns 400 stops the requests and shows warnings."""
+    run(['seed'])
+    llm.summaries = llm.translations = 0
+    llm.reject = lambda *_: 400
+    feeds = run('abcde')
+    assert llm.summaries == 3
+    assert llm.translations == 5  # item a: 2 texts x 2 languages, then the title of item b
+    # Google translated item a, which did not reset the count, and nothing after the stop
+    assert feeds['ko'] == ['[ko] Title a']
+    assert run.requests == 4
+    assert _pending(tmp_path) == {f'https://example.com/{n}' for n in 'bcde'}
+    output = capsys.readouterr().out
+    assert '::warning title=Summarization failed::anthropic returned HTTP 400' in output
+    assert '::warning title=Translation stopped::openai returned HTTP 400' in output
+    assert output.count('::warning') == 2
+    assert 'response body' not in output
+
+
+def test_llm_rejects_the_only_item(run, llm, tmp_path, capsys):
+    """The fallbacks publish the item, but an invalid key still shows warnings."""
+    llm.reject = lambda *_: 400
+    assert run('a')['ko'] == ['[ko] Title a']
+    assert not _pending(tmp_path)
+    output = capsys.readouterr().out
+    assert '::warning title=Summarization failed::anthropic returned HTTP 400' in output
+    assert '::warning title=Translation failed::openai returned HTTP 400' in output
+    assert output.count('::warning') == 2
+    assert 'response body' not in output
+
+
+def test_rejected_items_do_not_block_later_items(run, llm, tmp_path, capsys):
+    """Two rejected items in a row stop one run, but not the same items on every run."""
+    llm.reject = lambda _, text: 403 if text.endswith(('b', 'c')) else None
+    assert run('bcde')['ko'] == ['[ko] Title b']
+    assert _pending(tmp_path) == {f'https://example.com/{n}' for n in 'cde'}
+    capsys.readouterr()
+
+    feeds = run('f')
+    assert feeds['ko'] == ['openai(Title f)', '[ko] Title c', 'openai(Title d)', 'openai(Title e)']
+    assert feeds['ja'] == ['openai(Title f)', '[ja] Title c', 'openai(Title d)', 'openai(Title e)']
+    assert not _pending(tmp_path)
+    assert '::warning' not in capsys.readouterr().out
+
+
+@pytest.mark.parametrize('status', [400, 403])
+def test_llm_rejects_one_item(run, llm, tmp_path, capsys, status):
+    """Google translates an item rejected in every language, and the others are unaffected."""
+    llm.reject = lambda _, text: status if text.endswith('b') else None
+    feeds = run('abcd')
+    for lang in ('ko', 'ja'):
+        assert feeds[lang] == [
+            'openai(Title a)', f'[{lang}] Title b', 'openai(Title c)', 'openai(Title d)']
+    assert (llm.summaries, llm.translations) == (4, 16)
+    assert not _pending(tmp_path)
+    assert '::warning' not in capsys.readouterr().out
+
+
+def test_llm_stops_at_the_time_budget(run, llm, tmp_path, capsys):
+    """Summaries and translations share 15 minutes; held items are not summarized again."""
+    llm.seconds = 60
+    feeds = run('abcde')
+    # 5 requests of 1 minute per item
+    assert feeds['ko'] == feeds['ja'] == [f'openai(Title {n})' for n in 'abc']
+    assert (llm.summaries, llm.translations) == (3, 12)
+    assert len(_pending(tmp_path)) == 2
+    output = capsys.readouterr().out
+    assert '::warning title=Summarization failed::anthropic reached the time limit' in output
+    assert '::warning title=Translation stopped::openai reached the time limit' in output
+
+    feeds = run('')
+    assert feeds['ko'][:2] == ['openai(Title d)', 'openai(Title e)']
+    assert (llm.summaries, llm.translations) == (3, 20)
+    assert not _pending(tmp_path)
+
+
+def test_slow_summaries_leave_time_for_translation(run, llm, tmp_path):
+    """An outage of the summarization provider does not stop translation."""
+
+    def reject(provider, _):
+        if provider == 'openai':
+            return None
+        llm.sleep(60)
+        return requests.ReadTimeout('timed out')
+
+    llm.seconds = 1
+    llm.reject = reject
+    feeds = run('abcde')
+    assert feeds['ko'] == feeds['ja'] == [f'openai(Title {n})' for n in 'abcde']
+    assert not _pending(tmp_path)
+    assert llm.now < 15 * 60
+
+
+def test_missing_key_uses_free_providers(run, tmp_path, monkeypatch, capsys):
+    """A fork without the secret still publishes, and the run shows a warning."""
+    monkeypatch.setenv('GITHUB_ACTIONS', 'true')
+    monkeypatch.setenv('ANTHROPIC_API_KEY', '')
+    monkeypatch.delenv('OPENAI_API_KEY', raising=False)
+    _select_llm(tmp_path)
+    assert run(['a'])['ko'] == ['[ko] Title a']
+    assert capsys.readouterr().out.count('::warning title=API key missing::') == 2
+
+
+def test_leaked_key_stops_the_run(run, tmp_path, monkeypatch):
+    """A feed that contains a key is deleted before deployment."""
+    monkeypatch.setenv('LLM_API_KEY', 'leaked-key-123')
+    with pytest.raises(RuntimeError, match='rss-en.xml'):
+        run(['leaked-key-123'])
+    for directory in ('output', 'cache'):
+        for path in (tmp_path / directory).iterdir():
+            assert b'leaked-key-123' not in path.read_bytes()

@@ -38,6 +38,8 @@ output/*.html
 
 # Environment
 .env
+.env.*
+!.env.example
 .venv
 
 # IDE
