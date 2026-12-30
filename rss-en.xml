@@ -6,9 +6,26 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to English</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:04:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:08:59 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-en.xml"/>
+    <item>
+      <title>An image diffusion model inside a font</title>
+      <link>https://glyphs.maxbridgland.com/</link>
+      <description>📝 Neuron.ttf is an experimental font project by Max Bridgland that embeds a latent diffusion model within a font file, enabling a web browser to generate images directly from text prompts without JavaScript. Operating at a resolution of 192 by 128 pixels, the 42.6 MB font executes 16 diffusion steps per character. Users input text into a prompt interface, and the font renders the corresponding image as output, demonstrating how modifying a single character alters the resulting visual.
+
+🔗 Read more: https://glyphs.maxbridgland.com/</description>
+      <guid isPermaLink="true">https://glyphs.maxbridgland.com/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:07:01 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51099688</comments>
+    </item>
+    <item>
+      <title>France's National Assembly website defaced</title>
+      <link>https://www.assemblee-nationale.fr/</link>
+      <guid isPermaLink="true">https://www.assemblee-nationale.fr/</guid>
+      <pubDate>Wed, 30 Dec 2026 04:01:11 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51114179</comments>
+    </item>
     <item>
       <title>I Can't Afford to Quit Facebook</title>
       <link>https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</link>
@@ -20,21 +37,264 @@
       <comments>https://news.ycombinator.com/item?id=51114340</comments>
     </item>
     <item>
-      <title>France's National Assembly website defaced</title>
-      <link>https://www.assemblee-nationale.fr/</link>
-      <guid isPermaLink="true">https://www.assemblee-nationale.fr/</guid>
-      <pubDate>Wed, 30 Dec 2026 04:01:11 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51114179</comments>
+      <title>Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
+      <link>https://github.com/Kaiyao-Ge/vg-api</link>
+      <description>📝 VG is an experimental programming language designed for heterogeneous parallel computing across CPUs and GPUs. It uses CPU functions to coordinate work and GPU functions to iterate over matrix elements, grid cells, or fragments using a consistent parallel for syntax. The compiler automatically generates execution plans based on function reads and writes, while the runtime manages storage, memory transfers, and synchronization. VG supports targeting both native CPU execution and Vulkan 1.3 devices. Technical details include automatic handling of data dependencies, such as keeping array values separate in fluid simulations and managing asynchronous execution between the CPU and GPU. The language includes examples ranging from fluid simulations and particle rendering to training a GPT-2 model with AdamW on Tiny Shakespeare, achieving a validation loss reduction from 5.55 to 2.13 nats per byte over 1,000 steps on an RTX 5070.
+
+🔗 Read more: https://github.com/Kaiyao-Ge/vg-api</description>
+      <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51113247</comments>
     </item>
     <item>
-      <title>An image diffusion model inside a font</title>
-      <link>https://glyphs.maxbridgland.com/</link>
-      <description>📝 Neuron.ttf is an experimental font project by Max Bridgland that embeds a latent diffusion model within a font file, enabling a web browser to generate images directly from text prompts without JavaScript. Operating at a resolution of 192 by 128 pixels, the 42.6 MB font executes 16 diffusion steps per character. Users input text into a prompt interface, and the font renders the corresponding image as output, demonstrating how modifying a single character alters the resulting visual.
+      <title>AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</title>
+      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
+      <description>📝 Spotify's biggest AI-generated music acts experienced a 68% drop in total monthly listeners over a six-month period, falling from 17.3 million in June to 5.5 million in December 2026. 
 
-🔗 Read more: https://glyphs.maxbridgland.com/</description>
-      <guid isPermaLink="true">https://glyphs.maxbridgland.com/</guid>
-      <pubDate>Tue, 29 Dec 2026 06:07:01 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099688</comments>
+Tracking data shows audience declines across multiple genres and artists. Major drops included V A E L O R A down 87%, Red Village down 81%, and The Naughty Jukebox down 80%. Conversely, AI covers of pre-existing songs retained audiences better; mikeeysmind's "Papaoutai (Afro Soul)" fell by only 20%, maintaining 12.7 million monthly listeners. Meanwhile, regional successes emerged, such as MEOMURU's "The Adult I Dreamed Of"—produced using human-written lyrics and Suno-generated vocals—which reached number one on South Korea's Melon chart in November and attracted 497,000 monthly listeners by late December. Additionally, Billboard's year-end Hot Gospel Songs chart featured seven tracks by four AI acts.
+
+🔗 Read more: https://soullessmusic.com/articles/biggest-ai-artists-december-2026</description>
+      <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51113632</comments>
+    </item>
+    <item>
+      <title>Using Merkle trees as a final line of defense and a challenge</title>
+      <link>https://blog.magnolia-ca.eu/signer/</link>
+      <description>📝 Merkle Tree Certificates integrate transparency into the certificate issuance process. A certificate simply does not exist if it’s not in a signed log. If an attacker can get a misissued certificate but can’t hide it from the log, this means that the legitimate website owner can detect this.
+
+🔗 Read more: https://blog.magnolia-ca.eu/signer/</description>
+      <guid isPermaLink="true">https://blog.magnolia-ca.eu/signer/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:01:36 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51098273</comments>
+    </item>
+    <item>
+      <title>How Postgres Gets Developed</title>
+      <link>https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</link>
+      <guid isPermaLink="true">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:16:18 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51109285</comments>
+    </item>
+    <item>
+      <title>Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
+      <link>https://melb.now/</link>
+      <description>📝 A live map of Melbourne in 3D. Every tram, train, V/Line service and bus is on it, moving along its route right now. The city is built from surveyed buildings and lit by the real sun. Pick any vehicle and ride along with it, drop to the street and walk, or stand at a stop and see what is due.
+
+🔗 Read more: https://melb.now/</description>
+      <guid isPermaLink="true">https://melb.now/</guid>
+      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51099219</comments>
+    </item>
+    <item>
+      <title>Scientists turned fish cells into lasers</title>
+      <link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</link>
+      <description>📝 Last year, we reported that iridescent peacock feathers can emit laser light when dyed multiple times. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish) The bright iridescence comes from how the materials are structured.
+
+🔗 Read more: https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</description>
+      <guid isPermaLink="true">https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</guid>
+      <pubDate>Tue, 29 Dec 2026 04:10:38 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51098743</comments>
+    </item>
+    <item>
+      <title>Oooops they did it again</title>
+      <link>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</link>
+      <description>📝 40C3: Model Citizens Streaming Relive: Ooops they did it again Download Click here to Download this Relive recording. This is an unprocessed streamdump – a final release will follow soon. Beware! This is a streamdump.
+
+🔗 Read more: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</description>
+      <guid isPermaLink="true">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</guid>
+      <pubDate>Wed, 30 Dec 2026 00:04:58 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51112272</comments>
+    </item>
+    <item>
+      <title>EWM – Emacs Wayland Manager</title>
+      <link>https://codeberg.org/ezemtsov/ewm</link>
+      <description>📝  ewm is a modern, fast Linux desktop environment written in Rust, based on Smith. Graphical commands appear as normal emacs buffers, and are managed with the same commands, keybindings, and workflows of your main configuration. The only missing piece with emacs is the graphical windows, and ewm solves that by making the Wayland windows part of the Emacs environment.
+
+🔗 Read more: https://codeberg.org/ezemtsov/ewm</description>
+      <guid isPermaLink="true">https://codeberg.org/ezemtsov/ewm</guid>
+      <pubDate>Tue, 29 Dec 2026 05:16:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51099258</comments>
+    </item>
+    <item>
+      <title>Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</title>
+      <link>https://github.com/colombo-77/trapman</link>
+      <description>📝 Trapman is a deterministic, low-interaction honeynet that works as a tarpit. It plays the network of an invented freight company. Every service leaks a little: an address, a low-privilege token, a handover note. Each leak works and opens one more service, without end.
+
+🔗 Read more: https://github.com/colombo-77/trapman</description>
+      <guid isPermaLink="true">https://github.com/colombo-77/trapman</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51102137</comments>
+    </item>
+    <item>
+      <title>TexFont: A font that typesets LaTeX</title>
+      <link>https://theblazehen.github.io/texfont/</link>
+      <description>📝 TexFont uses 158,816 glyphs to lay out math. Each math piece expands to itself plus three invisible base-16 digit glyphs that store its width in 10-unit steps, alongside its height and depth. The font spells out visible glyphs with invisible ‘move’ glyphs between them.
+
+🔗 Read more: https://theblazehen.github.io/texfont/</description>
+      <guid isPermaLink="true">https://theblazehen.github.io/texfont/</guid>
+      <pubDate>Tue, 29 Dec 2026 17:13:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51106701</comments>
+    </item>
+    <item>
+      <title>Building a Statically Typed Shell</title>
+      <link>https://crowdhailer.me/2026-12-29/statically-typed-shell/</link>
+      <description>📝 EYG is a statically typed, structurally edited shell for EYG. It has syntax highlighting, type checking on every key press, and autocomplete. It also has a structural type system and extensible tagged unions to represent values that can be one thing or another.
+
+🔗 Read more: https://crowdhailer.me/2026-12-29/statically-typed-shell/</description>
+      <guid isPermaLink="true">https://crowdhailer.me/2026-12-29/statically-typed-shell/</guid>
+      <pubDate>Tue, 29 Dec 2026 13:15:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51103200</comments>
+    </item>
+    <item>
+      <title>Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM</title>
+      <link>https://john-leitch.github.io/win31.html</link>
+      <guid isPermaLink="true">https://john-leitch.github.io/win31.html</guid>
+      <pubDate>Tue, 29 Dec 2026 15:16:26 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51104864</comments>
+    </item>
+    <item>
+      <title>String operations are evil</title>
+      <link>https://boppreh.com/strings</link>
+      <description>📝 String manipulation looks easy, but it can lead to security problems. The problem begins with string manipulation looking easy. String manipulation is a type of in-band signaling. They whisper to you: easy to input! Human readable! Keep the same type declaration! How bad could it be?
+
+🔗 Read more: https://boppreh.com/strings</description>
+      <guid isPermaLink="true">https://boppreh.com/strings</guid>
+      <pubDate>Tue, 29 Dec 2026 21:29:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51110347</comments>
+    </item>
+    <item>
+      <title>Building a joyful and extensive font-testing machine</title>
+      <link>https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</link>
+      <description>📝 Bureau Brut asked me to imagine a type tester for a week-long exhibition-party to celebrate the 10 years of their type foundry. Around 500 people used the machine and printed nearly 2000 souvenir stickers in this week. It featured picking a font by picking a floppy disk, type size/kerning/leading levers with analog feedback gauges, a trackball to roll to input random words from a bank, a little keypad to act on text alignemnt and text nature.
+
+🔗 Read more: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</description>
+      <guid isPermaLink="true">https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</guid>
+      <pubDate>Tue, 29 Dec 2026 07:39:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51100388</comments>
+    </item>
+    <item>
+      <title>The next wave of software innovation will come from removing layers</title>
+      <link>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</link>
+      <description>📝 The next wave of software innovation will come from removing layers, says Sergey Tselovalnikov. The need to create ever higher levels of abstraction has always been driven by the limitations of our brains. Each level of abstraction comes with a trade-off, and only some trade-offs are worth accepting.
+
+🔗 Read more: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</description>
+      <guid isPermaLink="true">https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</guid>
+      <pubDate>Tue, 29 Dec 2026 15:33:56 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51105149</comments>
+    </item>
+    <item>
+      <title>A £6 radar motion sensor that detects people through a closed door</title>
+      <link>https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:36:59 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51098506</comments>
+    </item>
+    <item>
+      <title>Why is everyone making the same game?</title>
+      <link>https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</link>
+      <description>📝 There has been a flood of posts about people making browser games across my various social feeds. Since subscription usage expires if you don’t use it, a browser game is an easy thing to spend it on. One emerging trend is to blow this on a three.js browser game and nice visuals, which seem to do well in social media feed engagement.
+
+🔗 Read more: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</description>
+      <guid isPermaLink="true">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</guid>
+      <pubDate>Tue, 29 Dec 2026 22:09:08 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51110905</comments>
+    </item>
+    <item>
+      <title>Japan engineer behind QR code drew inspiration from Go board games with father</title>
+      <link>https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</link>
+      <description>📝 Masahiro Hara, 69, is a chief engineer at Denso Wave Inc., a group company of major auto parts maker Denso Corp. Hara's decision to follow the same path was strongly influenced by the days they spent playing Go together as a hobby. After failing to pass the entrance exam for his first choice of high school, Hara was worried about his future.
+
+🔗 Read more: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</description>
+      <guid isPermaLink="true">https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</guid>
+      <pubDate>Tue, 29 Dec 2026 17:06:32 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51106581</comments>
+    </item>
+    <item>
+      <title>Happy 17th Birthday to Krebsonsecurity.com</title>
+      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+      <description>📝 KrebsOnSecurity celebrates its 17th anniversary today. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. An early and frequent target for coverage here this year was the Kimwolf botnet.
+
+🔗 Read more: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</description>
+      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
+      <pubDate>Tue, 29 Dec 2026 23:33:38 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51111927</comments>
+    </item>
+    <item>
+      <title>ChatGPT is not your friend</title>
+      <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
+      <description>📝 Some people have come to interact with ChatGPT as though it were a kind of friend or romantic partner. Many people have raised concerns about humans engaging with LLMs in the manner of a friend. I will argue that such relationships are inherently disvaluable, for the reason that they obstruct the exercise of a centrally valuable human capacity, namely the capacity for friendship.
+
+🔗 Read more: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</description>
+      <guid isPermaLink="true">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</guid>
+      <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51112813</comments>
+    </item>
+    <item>
+      <title>What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?</title>
+      <link>https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/</guid>
+      <pubDate>Tue, 29 Dec 2026 15:18:47 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51104907</comments>
+    </item>
+    <item>
+      <title>I'm starting to feel like I need a lawyer present when talking to Claude</title>
+      <link>https://twitter.com/dennisivy11/status/2137618379943084101</link>
+      <description>📝 We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x. Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
+
+🔗 Read more: https://twitter.com/dennisivy11/status/2137618379943084101</description>
+      <guid isPermaLink="true">https://twitter.com/dennisivy11/status/2137618379943084101</guid>
+      <pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51104148</comments>
+    </item>
+    <item>
+      <title>SBCL 2.7</title>
+      <link>https://sbcl.org/news.html#2.7.0</link>
+      <description>📝 New in version 2.7.0, 2026-12-29. alien callbacks are now supported on riscv. better support for custom behaviour of floating point exceptions on Haiku. preserve LastError as well as errno in vectored exception handling on Windows across garbage collections. Single stepping is now internally implemented with the breakpoint-based stepper already used by the TTY debugger interface.
+
+🔗 Read more: https://sbcl.org/news.html#2.7.0</description>
+      <guid isPermaLink="true">https://sbcl.org/news.html#2.7.0</guid>
+      <pubDate>Tue, 29 Dec 2026 19:14:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51108402</comments>
+    </item>
+    <item>
+      <title>BamboUI: C++20 UI Framework</title>
+      <link>https://bamboui.art/</link>
+      <description>📝 BamboUI keeps animated memory under 40 MiB. No Rust, no markup macros, no virtual DOM — the view is a plain function. Public Dawn wrapper, WGSL error diagnostics, content-hashed pipeline cache, offscreen targets and instanced analytic-AA shapes.
+
+🔗 Read more: https://bamboui.art/</description>
+      <guid isPermaLink="true">https://bamboui.art/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:45:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51109699</comments>
+    </item>
+    <item>
+      <title>Terry A. Davis</title>
+      <link>https://en.wikipedia.org/wiki/Terry_A._Davis</link>
+      <description>📝 Terrence Andrew Davis (December 15, 1969 – August 11, 2018) was an American electrical engineer, computer programmer, and outsider artist. He was best known for creating and designing TempleOS, a public-domain operating system. Davis believed God had commanded him to create TempleOS as the Third Temple prophesied in the Bible. In 1996, Davis began experiencing regular manic episodes, some of which led to hospitalization. Eight months before his death, he struggled with periods of homelessness.
+
+🔗 Read more: https://en.wikipedia.org/wiki/Terry_A._Davis</description>
+      <guid isPermaLink="true">https://en.wikipedia.org/wiki/Terry_A._Davis</guid>
+      <pubDate>Tue, 29 Dec 2026 11:56:16 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51102346</comments>
+    </item>
+    <item>
+      <title>Troomi: "Military-grade security" for kids, zero-grade security in practice</title>
+      <link>https://pentester.ca/blog/troomi</link>
+      <description>📝 Troomi Wireless is a Utah-based company that sells Samsung phones loaded with their proprietary "KidSmart OS" They've raised $11 million in venture capital, were recognized on Utah Business's Fast 50 fastest-growing companies list, and won Safewise's "Best First Phone" in their Kids Safety Awards. Their marketing says "military-grade security to combat predators and intrusions"
+
+🔗 Read more: https://pentester.ca/blog/troomi</description>
+      <guid isPermaLink="true">https://pentester.ca/blog/troomi</guid>
+      <pubDate>Tue, 29 Dec 2026 19:11:52 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51108351</comments>
+    </item>
+    <item>
+      <title>Why Anthropic is a bad company</title>
+      <link>https://osano.ai/words/anthropic-is-evil</link>
+      <description>📝 Little Mochi Scrubs paid Anthropic $264 for a Claude Team account. About ten minutes later Anthropic suspended the entire company's account. Working on infra code (terraform) became impossible. I've stopped using Claude. I cancelled my account and I think you should cancel yours too.
+
+🔗 Read more: https://osano.ai/words/anthropic-is-evil</description>
+      <guid isPermaLink="true">https://osano.ai/words/anthropic-is-evil</guid>
+      <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51107845</comments>
     </item>
   </channel>
 </rss>
