@@ -225,3 +225,48 @@ def test_held_items_are_merged_with_cached_items(run):
     feeds = run([])
     assert sorted(feeds['ja']) == ['[ja] Title a', '[ja] Title b', '[ja] Title c']
     assert len(run(['a'], max_items=2)['ko']) == 2
+
+
+def _select_llm(tmp_path):
+    path = tmp_path / 'config.yaml'
+    config = yaml.safe_load(path.read_text())
+    config['summarization'].update(provider='anthropic', model='claude')
+    config['translation'].update(provider='openai', model='gpt')
+    path.write_text(yaml.dump(config))
+
+
+def test_llm_providers(run, tmp_path, monkeypatch):
+    """Summaries and translations can come from different LLM providers."""
+    monkeypatch.setenv('ANTHROPIC_API_KEY', 'anthropic-key-123')
+    monkeypatch.setenv('OPENAI_API_KEY', 'openai-key-123')
+    _select_llm(tmp_path)
+
+    def complete(self, _system, text):
+        return f'{self.provider}({text})'
+
+    with patch('src.llm.LLMClient.complete', complete):
+        feeds = run(['a'])
+    assert feeds['ko'] == ['openai(Title a)']
+    assert feeds['en'] == ['Title a']
+    assert 'anthropic(body' in (tmp_path / 'output/rss-en.xml').read_text()
+    assert run.requests == 0
+
+
+def test_missing_key_uses_free_providers(run, tmp_path, monkeypatch, capsys):
+    """A fork without the secret still publishes, and the run shows a warning."""
+    monkeypatch.setenv('GITHUB_ACTIONS', 'true')
+    monkeypatch.setenv('ANTHROPIC_API_KEY', '')
+    monkeypatch.delenv('OPENAI_API_KEY', raising=False)
+    _select_llm(tmp_path)
+    assert run(['a'])['ko'] == ['[ko] Title a']
+    assert capsys.readouterr().out.count('::warning title=API key missing::') == 2
+
+
+def test_leaked_key_stops_the_run(run, tmp_path, monkeypatch):
+    """A feed that contains a key is deleted before deployment."""
+    monkeypatch.setenv('LLM_API_KEY', 'leaked-key-123')
+    with pytest.raises(RuntimeError, match='rss-en.xml'):
+        run(['leaked-key-123'])
+    for directory in ('output', 'cache'):
+        for path in (tmp_path / directory).iterdir():
+            assert b'leaked-key-123' not in path.read_bytes()

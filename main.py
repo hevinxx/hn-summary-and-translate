@@ -9,8 +9,12 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict, List
 
+from dotenv import load_dotenv
+
 # Import our modules
+from src.credentials import MissingKeyError, remove_files_with_secrets
 from src.fetcher import RSSFetcher
+from src.llm import PROVIDERS as LLM_PROVIDERS, LLMClient, LLMSummarizer
 from src.scraper import batch_scrape
 from src.summarizer import Summarizer, LightweightSummarizer
 from src.translator import TranslatorWithCache
@@ -79,17 +83,8 @@ class HNRSSTranslator:
         # RSS Fetcher
         self.fetcher = RSSFetcher(self.config['general']['source_feed'])
 
-        # Summarizer (with fallback)
-        try:
-            self.summarizer = Summarizer(
-                model_name=self.config['summarization']['model'],
-                max_length=self.config['summarization']['max_length'],
-                min_length=self.config['summarization']['min_length']
-            )
-        except Exception as e:
-            logger.error(f"Failed to initialize transformer summarizer: {e}")
-            logger.info("Using lightweight summarizer as fallback")
-            self.summarizer = LightweightSummarizer(max_sentences=3)
+        # Summarizer
+        self.summarizer = self._create_summarizer()
 
         # Translator
         # Only include languages that need translation (skip those with skip_translation=true)
@@ -98,10 +93,17 @@ class HNRSSTranslator:
             for lang in self.config['translation']['target_languages']
             if not lang.get('skip_translation', False)
         ]
-        self.translator = TranslatorWithCache(
-            target_languages=target_languages,
-            provider=self.config['translation']['provider']
-        )
+        translation = self.config['translation']
+        try:
+            self.translator = TranslatorWithCache(
+                target_languages=target_languages,
+                provider=translation['provider'],
+                model=translation.get('model'),
+                base_url=translation.get('base_url')
+            )
+        except MissingKeyError as e:
+            self._warn('API key missing', f"{e}; translating with the free provider 'google'")
+            self.translator = TranslatorWithCache(target_languages=target_languages, provider='google')
 
         # RSS Generator
         self.rss_generator = MultiLanguageRSSGenerator(
@@ -110,6 +112,41 @@ class HNRSSTranslator:
         )
 
         logger.info("Components initialized successfully")
+
+    def _create_summarizer(self):
+        """Create the configured summarizer, or the free one if its key is missing."""
+        settings = self.config['summarization']
+        provider = settings.get('provider', 'local')
+        if provider == 'local':
+            return self._create_local_summarizer(settings['model'])
+        if provider not in LLM_PROVIDERS:
+            raise ValueError(f"Summarization provider {provider} not supported")
+        try:
+            client = LLMClient(provider, settings.get('model'), settings.get('base_url'))
+        except MissingKeyError as e:
+            self._warn('API key missing', f"{e}; summarizing with the free local model")
+            return self._create_local_summarizer()
+        return LLMSummarizer(client, settings['max_length'], self._create_local_summarizer)
+
+    def _create_local_summarizer(self, model_name: str = None):
+        """Create the summarizer that needs no API key (default model if None)."""
+        try:
+            return Summarizer(
+                model_name=model_name,
+                max_length=self.config['summarization']['max_length'],
+                min_length=self.config['summarization']['min_length']
+            )
+        except Exception as e:
+            logger.error(f"Failed to initialize transformer summarizer: {e}")
+            logger.info("Using lightweight summarizer as fallback")
+            return LightweightSummarizer(max_sentences=3)
+
+    @staticmethod
+    def _warn(title: str, message: str):
+        """Log a warning and show it on the workflow run summary."""
+        logger.warning(message)
+        if os.environ.get('GITHUB_ACTIONS') == 'true':
+            print(f"::warning title={title}::{message}")
 
     def run(self):
         """Run the complete translation pipeline."""
@@ -214,12 +251,19 @@ class HNRSSTranslator:
             )
             print_processing_summary(stats)
             self._report_translation_failures()
+            if isinstance(self.summarizer, LLMSummarizer) and self.summarizer.stop_error:
+                self._warn('Summarization failed',
+                           f"{self.summarizer.stop_error}; used the free local model instead")
 
             logger.info("✅ Translation pipeline completed successfully!")
 
         except Exception as e:
             logger.error(f"Pipeline failed: {e}", exc_info=True)
             raise
+
+        finally:
+            # Also after a failure, because the workflow uploads output/ as an artifact
+            remove_files_with_secrets(['output', 'cache'])
 
     def _select_items_to_process(self, new_items: List[Dict], pending_items: List[Dict]) -> List[Dict]:
         """
@@ -387,15 +431,12 @@ class HNRSSTranslator:
 
         skipped = self.translator.skipped_count
         logger.info(f"Translation requests: {attempts - failures}/{attempts} succeeded, "
-                    f"{skipped} skipped after HTTP 429")
+                    f"{skipped} skipped after the provider blocked requests")
         if failures == attempts:
             message = (f"All {attempts} translation requests failed "
-                       f"({skipped} more skipped after HTTP 429); "
+                       f"({skipped} more skipped after the provider blocked requests); "
                        "new items are held until translation succeeds")
-            logger.warning(message)
-            if os.environ.get('GITHUB_ACTIONS') == 'true':
-                # Shows up as an annotation on the workflow run summary
-                print(f"::warning title=Translation failed::{message}")
+            self._warn('Translation failed', message)
 
     def _get_cached_items(self) -> List[Dict]:
         """
@@ -491,6 +532,9 @@ def main():
     )
 
     args = parser.parse_args()
+
+    # Local API keys; the workflow uses GitHub Actions secrets instead
+    load_dotenv(Path(__file__).parent / '.env')
 
     # Setup logging
     setup_logging(args.log_level)

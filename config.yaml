@@ -3,13 +3,15 @@ general:
   update_frequency: "0 */3 * * *"  # Every 3 hours
   timezone: "UTC"
 
+# NEVER put an API key in this file: it is public. See "Choosing Models" in README.md.
 summarization:
+  provider: "local"  # local (free), anthropic, openai, gemini, openrouter, groq, deepseek, custom
   model: "facebook/bart-large-cnn"
-  max_length: 150
+  max_length: 150  # Tokens for local, words for the other providers
   min_length: 50
 
 translation:
-  provider: "google"
+  provider: "google"  # Free: google, libre, mymemory. LLM: same names as above, and set model
   target_languages:
     - code: "ko"
       name: "Korean"

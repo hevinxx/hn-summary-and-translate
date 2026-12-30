@@ -9,6 +9,8 @@ from datetime import datetime, timedelta
 from typing import Dict, List, Optional, Any
 import pickle
 
+from src.credentials import RedactingFormatter, reject_keys_in_config
+
 logger = logging.getLogger(__name__)
 
 
@@ -196,10 +198,11 @@ def setup_logging(level: str = 'INFO'):
         level: Logging level
     """
     log_format = '%(asctime)s | %(name)s | %(levelname)s | %(message)s'
+    handler = logging.StreamHandler()
+    handler.setFormatter(RedactingFormatter(log_format, datefmt='%Y-%m-%d %H:%M:%S'))
     logging.basicConfig(
         level=getattr(logging, level.upper(), logging.INFO),
-        format=log_format,
-        datefmt='%Y-%m-%d %H:%M:%S'
+        handlers=[handler]
     )
 
 
@@ -255,6 +258,7 @@ def load_config(config_path: str = 'config.yaml') -> Dict:
     try:
         with open(config_path, 'r', encoding='utf-8') as f:
             config = yaml.safe_load(f)
+        reject_keys_in_config(config)
         logger.debug(f"Loaded configuration from {config_path}")
         return config
     except Exception as e:

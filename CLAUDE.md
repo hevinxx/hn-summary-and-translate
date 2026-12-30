@@ -16,7 +16,7 @@ This is a **serverless application** designed to run entirely on GitHub Actions 
 - **Caching**: Uses GitHub Actions cache for Hugging Face models (~1.6GB BART model)
 
 ### Key Technical Decisions
-- **No API Keys Required**: Uses facebook/bart-large-cnn for summarization (runs locally) and Google Translate via deep-translator (free tier)
+- **No API Keys Required by Default**: Uses facebook/bart-large-cnn for summarization (runs locally) and Google Translate via deep-translator (free tier)
 - **Web Content Extraction**: BeautifulSoup4 extracts actual article content from linked pages, not just RSS descriptions
 - **Parallel Processing**: Implements concurrent web crawling (max 5 simultaneous) to optimize GitHub Actions runtime
 - **Stateless Design**: Each run is independent; uses file-based caching for processed items
@@ -58,6 +58,8 @@ yamllint .github/workflows/update-rss.yml
 - `src/scraper.py`: Web content extraction with BeautifulSoup4, handles various site structures
 - `src/summarizer.py`: BART model integration for content summarization
 - `src/translator.py`: Multi-language translation via deep-translator
+- `src/llm.py`: Optional LLM providers (Anthropic Messages API and OpenAI-compatible Chat Completions)
+- `src/credentials.py`: API key lookup, log redaction, and leak checks
 - `src/generator.py`: RSS 2.0 XML generation with proper encoding
 - `src/utils.py`: Caching logic, URL deduplication, helper functions
 - `main.py`: Orchestrates the entire pipeline with error recovery
@@ -77,6 +79,13 @@ GitHub Actions limits that affect the design:
 - **2000 minutes/month free**: Running every 3 hours uses ~480 minutes/month
 
 ## Critical Implementation Notes
+
+### API Key Safety
+This repository and its forks are public. When you change provider code:
+- Read keys only with `get_api_key()`. Never add a key field to `config.yaml`
+- Never log or raise a response body, request headers, or a chained `requests` exception
+- Keep `allow_redirects=False`, and keep each key bound to its provider's fixed host in `PROVIDERS`
+- For a new provider, add its variable to `KEY_ENV_VARS`, `PROVIDERS`, `.env.example`, `README.md`, and the "Run RSS translator" step only
 
 ### Model Caching Strategy
 The BART model (~1.6GB) MUST be cached to avoid re-downloading:

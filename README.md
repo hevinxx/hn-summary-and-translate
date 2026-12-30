@@ -8,7 +8,8 @@ Automatically summarize and translate Hacker News RSS feeds into multiple langua
 - 🌐 **Web Content Extraction**: Scrapes actual article content, not just RSS descriptions
 - 🤖 **AI Summarization**: Uses Facebook's BART model for intelligent summarization
 - 🌍 **Multi-Language Translation**: Supports 100+ languages via Google Translate
-- 💰 **Completely Free**: Runs on GitHub Actions and GitHub Pages
+- 🧠 **Choice of Models**: Free models by default, or Claude, GPT, Gemini and others with your own API key
+- 💰 **Free by Default**: Runs on GitHub Actions and GitHub Pages without an API key
 - 🚀 **Serverless**: No server required, fully automated
 - ⚡ **Cached & Optimized**: Smart caching to avoid reprocessing
 
@@ -64,6 +65,7 @@ general:
   update_frequency: "0 */3 * * *"  # Every 3 hours
 
 summarization:
+  provider: "local"  # See "Choosing Models"
   model: "facebook/bart-large-cnn"  # Or "sshleifer/distilbart-cnn-12-6" for speed
   max_length: 150
   min_length: 50
@@ -85,6 +87,73 @@ output:
   keep_days: 7
   generate_index: true
 ```
+
+## Choosing Models 🧠
+
+The default models are free and need no API key. For better quality, select an LLM provider for summarization, translation, or both.
+
+| `provider` | Used for | Secret name | Example `model` |
+|---|---|---|---|
+| `local` | Summaries | none | `facebook/bart-large-cnn` |
+| `google`, `libre`, `mymemory` | Translation | none | not used |
+| `anthropic` | Both | `ANTHROPIC_API_KEY` | `claude-haiku-5-5`, `claude-opus-5-6` |
+| `openai` | Both | `OPENAI_API_KEY` | `gpt-6-luna`, `gpt-6.2-sol` |
+| `gemini` | Both | `GEMINI_API_KEY` | `gemini-3.8-flash` |
+| `openrouter` | Both | `OPENROUTER_API_KEY` | `openai/gpt-6.2-sol` |
+| `groq` | Both | `GROQ_API_KEY` | `openai/gpt-oss-120b` |
+| `deepseek` | Both | `DEEPSEEK_API_KEY` | `deepseek-flash` |
+| `custom` | Both | `LLM_API_KEY` | any model on your OpenAI-compatible server |
+
+Model IDs change. Check the provider's documentation for current IDs and prices.
+
+### Setup
+
+1. In **your fork**, go to Settings → Secrets and variables → Actions → **Secrets** → New repository secret. Do not use the "Variables" tab: variables are not masked.
+2. Enter the secret name from the table and paste your key as the value.
+3. Edit `config.yaml`:
+
+```yaml
+summarization:
+  provider: "anthropic"
+  model: "claude-haiku-5-5"
+  max_length: 150  # Words
+  min_length: 50   # Used by the free model only
+
+translation:
+  provider: "gemini"  # Can differ from the summarization provider
+  model: "gemini-3.8-flash"
+```
+
+For your own server, also set `base_url`. It must use `https`, except for `localhost`:
+
+```yaml
+translation:
+  provider: "custom"
+  model: "your-model"
+  base_url: "https://llm.example.com/v1"
+```
+
+For local runs, copy `.env.example` to `.env` and write the key there. Git ignores `.env`.
+
+### Keeping Your API Key Private
+
+**Never write a key in `config.yaml`, code, an issue, or a commit.** Your fork is public. If you publish a key by mistake, revoke it at the provider first; deleting the commit is not enough.
+
+- Keys are read from environment variables only. A run stops if `config.yaml` appears to contain a key.
+- Only the workflow step that runs the translator receives the keys. GitHub does not give secrets to pull requests from forks.
+- Each key is sent only to its own provider, over HTTPS, and redirects are not followed.
+- Keys are removed from logs. Error messages omit the provider's response, which can contain part of a key.
+- Generated files are checked before deployment. A file that contains a key is deleted and the run fails.
+
+Also set a spending limit at your provider, and use a key that you created only for this project.
+
+### When a Provider Fails
+
+- **The secret is missing**: the free model is used and the workflow run shows a warning.
+- **Summarization fails**: the free local model writes that summary.
+- **Translation fails**: the item is held and retried on the next run. If the model refuses a text, Google Translate translates it.
+
+One item needs 1 summary request, and 2 translation requests (title and summary) per language.
 
 ## Architecture 🏗️
 

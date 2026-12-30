@@ -63,7 +63,8 @@ jobs:
       run: |
         REPO_OWNER="${{ github.repository_owner }}"
         REPO_NAME="${{ github.event.repository.name }}"
-        sed -i "s|base_url:.*|base_url: \"https://${REPO_OWNER}.github.io/${REPO_NAME}\"|g" config.yaml
+        # Only in the output section: summarization and translation can have their own base_url
+        sed -i "/^output:/,/^[^[:space:]#]/ s|base_url:.*|base_url: \"https://${REPO_OWNER}.github.io/${REPO_NAME}\"|" config.yaml
         echo "Updated base_url to: https://${REPO_OWNER}.github.io/${REPO_NAME}"
         cat config.yaml | grep base_url
 
@@ -71,6 +72,14 @@ jobs:
       run: |
         python main.py --log-level INFO
       env:
+        # Only this step can read the keys. A secret that is not set is an empty string.
+        ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
         TOKENIZERS_PARALLELISM: false
 
     - name: Check output files
