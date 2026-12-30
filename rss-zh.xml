@@ -6,36 +6,41 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Chinese (Simplified)</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:04:47 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-zh.xml"/>
     <item>
-      <title>AI 艺术家崩盘：Spotify 最大规模的 AI 创作者在 6 个月内流失了 68% 的听众</title>
-      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-      <description>📝 Spotify 最大的 AI 生成音乐乐队在六个月内月度总听众人数暴跌了 68%，从 2026 年 6 月的 1730 万跌至 12 月的 550 万。
-
-追踪数据表明多个流派和艺人的受众都在下降。主要跌幅包括 V A E L O R A 下跌 87%，Red Village 下跌 81%，以及 The Naughty Jukebox 下跌 80%。相反，对已有歌曲的 AI 翻唱保留了更好的受众；mikeeysmind 的“Papaoutai (Afro Soul)”仅下跌了 20%，维持着 1270 万的月度听众。与此同时，区域性成功案例也涌现出来，例如由人类作词、Suno 生成人声制作的 MEOMURU 的“The Adult I Dreamed Of”——该曲在 11 月登上了韩国 Melon 排行榜第一，并在 12 月下旬吸引了 49,7000 月度听众。此外，Billboard 的年终热门福音歌曲排行榜（Hot Gospel Songs）收录了四个 AI 艺人的七首曲目。
+      <title>我舍不得离开Facebook</title>
+      <link>https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</link>
+      <description>📝 一位本地音乐人解释了为什么他们无法删除Facebook账号，尽管该平台已经沦为充满AI生成广告的场所，因为这里依然是接触本地粉丝和场地联系人的首要工具。尽管Mastodon等替代网络提供了更好的环境，但它们缺乏演出预订和活动推广所需的区域受众。作者指出，构成其粉丝群体主力的年长 demographic，几乎完全依赖Facebook来发现本地乐队。虽然由用户运营的网站和邮件列表能够留住现有粉丝，但Facebook对于初次被发现至关重要。因此，小型乐队和演出场馆必须继续使用该平台，尽管这客观上维系了其赖以生存的互动量。
 
 
-🔤 Original: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
+🔤 Original: I Can't Afford to Quit Facebook
 
-🔗 Read more: https://soullessmusic.com/articles/biggest-ai-artists-december-2026</description>
-      <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
-      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113632</comments>
+🔗 Read more: https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</description>
+      <guid isPermaLink="true">https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</guid>
+      <pubDate>Wed, 30 Dec 2026 04:23:57 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51114340</comments>
     </item>
     <item>
-      <title>Show HN: VG – 一个用于 CPU 和 GPU 的异构并行语言</title>
-      <link>https://github.com/Kaiyao-Ge/vg-api</link>
-      <description>📝 VG 是一种实验性编程语言，旨在实现跨 CPU 和 GPU 的异构并行计算。它使用 CPU 函数来协调工作，并使用 GPU 函数通过一致的并行 for 语法来迭代矩阵元素、网格单元或片元。编译器根据函数的读写操作自动生成执行计划，而运行时则负责管理存储、内存传输和同步。VG 支持以原生 CPU 执行和 Vulkan 1.3 设备为目标。技术细节包括自动处理数据依赖关系，例如在流体模拟中保持数组值独立以及管理 CPU 与 GPU 之间的异步执行。该语言包含各种示例，从流体模拟、粒子渲染到在 RTX 5070 上使用 Tiny Shakespeare 上的 AdamW 训练 GPT-2 模型，在 1,000 个步数内将验证损失从每字节 5.55 nat 降低到 2.13 nat。
+      <title>法国国民议会网站遭篡改</title>
+      <link>https://www.assemblee-nationale.fr/</link>
+      <guid isPermaLink="true">https://www.assemblee-nationale.fr/</guid>
+      <pubDate>Wed, 30 Dec 2026 04:01:11 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51114179</comments>
+    </item>
+    <item>
+      <title>字体内的图像扩散模型</title>
+      <link>https://glyphs.maxbridgland.com/</link>
+      <description>📝 Neuron.ttf 是由 Max Bridgland 开发的一个实验性字体项目，它将一个潜在扩散模型（latent diffusion model）嵌入到了字体文件中，使得网页浏览器无需 JavaScript 就能直接从文本提示词生成图像。该字体大小为 42.6 MB，运行分辨率为 192x128 像素，每个字符执行 16 个扩散步骤。用户在提示词界面输入文本，字体就会输出相应的图像，这展示了修改单个字符是如何改变最终视觉效果的。
 
 
-🔤 Original: Show HN: VG – A heterogeneous parallel language for CPUs and GPUs
+🔤 Original: An image diffusion model inside a font
 
-🔗 Read more: https://github.com/Kaiyao-Ge/vg-api</description>
-      <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113247</comments>
+🔗 Read more: https://glyphs.maxbridgland.com/</description>
+      <guid isPermaLink="true">https://glyphs.maxbridgland.com/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:07:01 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51099688</comments>
     </item>
   </channel>
 </rss>

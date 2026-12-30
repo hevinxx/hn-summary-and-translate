@@ -6,36 +6,41 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Korean</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:04:47 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ko.xml"/>
     <item>
-      <title>AI 아티스트 추락: 스포티파이의 최대 AI 아티스트들, 6개월 만에 청취자 68% 잃어버려</title>
-      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-      <description>📝 스포티파이(Spotify)의 가장 큰 AI 생성 음악 아티스트들은 6개월 동안 전체 월간 청취자가 68% 급감하며, 2026년 6월 1,730만 명에서 12월 550만 명으로 떨어졌다.
-
-추적 데이터에 따르면 여러 장르와 아티스트에 걸쳐 청취자 감소가 나타났다. 주요 하락세로는 V A E L O R A가 87%, Red Village가 81%, The Naughty Jukebox가 80% 감소했다. 반면, 기존 곡의 AI 커버 곡들은 청취층을 더 잘 유지했는데, mikeeysmind의 "Papaoutai (Afro Soul)"은 단 20%만 하락하며 1,270만 명의 월간 청취자를 유지했다. 한편, 사람이 쓴 가사와 Suno가 생성한 보컬로 제작된 MEOMURU의 "내가 꿈꾸던 어른" 같은 지역적 성공작들이 등장하여 11월에 한국 멜론(Melon) 차트 1위를 기록했고 12월 말까지 49만 7천 명의 월간 청취자를 끌어모았다. 또한, 빌보드(Billboard)의 연말 핫 고스펠 송(Hot Gospel Songs) 차트에는 4개 AI 아티스트의 7개 트랙이 올랐다.
+      <title>페이스북을 그만둘 여유가 없다</title>
+      <link>https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</link>
+      <description>📝 지역 음악가가 페이스북 플랫폼이 AI 생성 광고로 망가졌음에도 불구하고 계정을 삭제할 수 없는 이유를 설명합니다. 이 플랫폼이 여전히 지역 팬들과 공연장 관계자들에게 연락하는 주요 수단이기 때문입니다. 마스토돈 같은 대안 네트워크가 더 나은 환경을 제공하지만, 공연 예약과 이벤트 홍보에 필요한 지역 오디언스가 부족합니다. 저자는 팬층의 대부분을 차지하는 고령층이 지역 밴드를 발견하기 위해 거의 전적으로 페이스북에 의존한다고 지적합니다. 사용자가 직접 운영하는 웹사이트와 메일링 리스트가 기존 팬들은 유지해주지만, 초기 발견에는 페이스북이 필수적입니다. 결과적으로 소규모 아티스트들과 공연장들은 그것을 유지하는 참여에 기여하고 있음에도 불구하고 계속해서 플랫폼을 사용할 수밖에 없습니다.
 
 
-🔤 Original: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
+🔤 Original: I Can't Afford to Quit Facebook
 
-🔗 Read more: https://soullessmusic.com/articles/biggest-ai-artists-december-2026</description>
-      <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
-      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113632</comments>
+🔗 Read more: https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</description>
+      <guid isPermaLink="true">https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</guid>
+      <pubDate>Wed, 30 Dec 2026 04:23:57 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51114340</comments>
     </item>
     <item>
-      <title>Show HN: VG – CPU와 GPU를 위한 이기종 병렬 언어</title>
-      <link>https://github.com/Kaiyao-Ge/vg-api</link>
-      <description>📝 VG는 CPU와 GPU 전반에 걸친 이기종 병렬 연산을 위해 설계된 실험용 프로그래밍 언어입니다. CPU 함수를 사용해 작업을 조율하고, 일관된 병렬 for 구문을 이용해 GPU 함수로 행렬 요소, 격자 셀 또는 프래그먼트를 반복 처리합니다. 컴파일러는 함수의 읽기와 쓰기(read and write)를 기반으로 실행 계획을 자동으로 생성하며, 런타임은 스토리지, 메모리 전송, 동기화를 관리합니다. VG는 네이티브 CPU 실행과 Vulkan 1.3 기기를 모두 타겟팅할 수 있도록 지원합니다. 기술적 세부 사항에는 유체 시뮬레이션에서 배열 값을 분리 유지하고 CPU와 GPU 간의 비동기 실행을 관리하는 등 데이터 의존성에 대한 자동 처리가 포함됩니다. 이 언어는 유체 시뮬레이션과 파티クル 렌더링부터 Tiny Shakespeare 데이터셋에서 AdamW로 GPT-2 모델을 훈련하는 예제까지 제공하며, RTX 5070에서 1,000스텝 동안 검증 손실을 바이트당 5.55에서 2.13 nats로 줄이는 성능을 달성했습니다.
+      <title>프랑스 하원(National Assembly) 웹사이트 해킹 피해 발생</title>
+      <link>https://www.assemblee-nationale.fr/</link>
+      <guid isPermaLink="true">https://www.assemblee-nationale.fr/</guid>
+      <pubDate>Wed, 30 Dec 2026 04:01:11 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51114179</comments>
+    </item>
+    <item>
+      <title>폰트 내부의 이미지 확산 모델</title>
+      <link>https://glyphs.maxbridgland.com/</link>
+      <description>📝 Neuron.ttf는 Max Bridgland의 실험적인 폰트 프로젝트로, 폰트 파일 안에 잠재 확산 모델(latent diffusion model)을 내장하여 웹 브라우저가 자바스크립트 없이도 텍스트 프롬프트로부터 직접 이미지를 생성할 수 있게 해줍니다. 192x128 픽셀의 해상도로 작동하는 이 42.6MB 크기의 폰트는 글자당 16번의 확산 단계를 실행합니다. 사용자가 프롬프트 인터페이스에 텍스트를 입력하면 폰트가 해당 이미지를 출력물로 렌더링하며, 단일 문자를 수정하는 것이 최종 시각 결과물에 어떤 변화를 주는지 보여줍니다.
 
 
-🔤 Original: Show HN: VG – A heterogeneous parallel language for CPUs and GPUs
+🔤 Original: An image diffusion model inside a font
 
-🔗 Read more: https://github.com/Kaiyao-Ge/vg-api</description>
-      <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113247</comments>
+🔗 Read more: https://glyphs.maxbridgland.com/</description>
+      <guid isPermaLink="true">https://glyphs.maxbridgland.com/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:07:01 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51099688</comments>
     </item>
   </channel>
 </rss>
