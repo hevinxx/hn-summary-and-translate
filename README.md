@@ -146,6 +146,8 @@ llm:
 
 **Gemini free tier**: create the key in a project without billing, so requests over the limit fail instead of costing money. Google can use free tier content to improve its products.
 
+The free tier also has a daily request limit, which `requests_per_minute` does not protect you from. It applies per project and resets at midnight Pacific time; see your value in [Google AI Studio](https://aistudio.google.com/rate-limit). If you use it up, LLM requests stop for the rest of the run after a few retries: missing translations are held for the next run, not sent to Google Translate, and the local model writes the remaining summaries, which Gemini does not redo later.
+
 ### Keeping Your API Key Private
 
 **Never write a key in `config.yaml`, code, an issue, or a commit.** Your fork is public. If you publish a key by mistake, revoke it at the provider first; deleting the commit is not enough.
