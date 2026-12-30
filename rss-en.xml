@@ -6,9 +6,72 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to English</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:16:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:48:30 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-en.xml"/>
+    <item>
+      <title>Show HN: Websites that closed for the holidays for security reasons</title>
+      <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
+      <description>📝 A crowdsourced tracker lists 117 organizations across 15 countries that have turned off, restricted, or are recovering from cyber incidents affecting their online services between December 2026 and January 2027. The affected entities span sectors including government, education, finance, health, and commerce.
+
+Technical details from the registry indicate that actions were taken either as proactive measures during the holiday period—such as limiting services to VPNs, restricting payment portals, or taking websites offline for security checks—or as a direct response to active cybersecurity incidents, cyberattacks, and fraudulent activity. Countries with the highest representation on the list include Germany (30), Australia (27), the United States (10), Japan (10), and Switzerland (10). The tracking project is hosted publicly on GitHub, allowing contributions and metadata filtering by country, category, and operational status.
+
+🔗 Read more: https://www.adriankrebs.ch/blog/holiday-shutdowns/</description>
+      <guid isPermaLink="true">https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
+      <pubDate>Wed, 30 Dec 2026 10:37:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51117176</comments>
+    </item>
+    <item>
+      <title>A fast, formally verified, and trustworthy Wasm compiler</title>
+      <link>https://arxiv.org/abs/2612.42643</link>
+      <description>📝 Unute is the first formally verified WebAssembly (Wasm) compiler, designed to address correctness issues in Wasm toolchains at the source. Implemented in the Rocq proof assistant using AI agents for proof development, Unute achieves strong correctness guarantees without sacrificing performance. 
+
+The compiler builds upon trustworthy semantics derived from WasmCert-Coq and CompCert, using a human-written specification of approximately 2,400 lines of code (LOC) and a compiler implementation of about 4,000 LOC. This design generates a 50,000 LOC mechanically checked proof in roughly 20 hours while allowing AI agents to safely optimize the compiler. Unute fully implements the Wasm 1.0 specification. On the SPEC 2006 benchmark, it matches the performance of production wasm2c compiled with Clang and operates more than twice as fast as vWasm while utilizing CompCert as its backend.
+
+🔗 Read more: https://arxiv.org/abs/2612.42643</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42643</guid>
+      <pubDate>Wed, 30 Dec 2026 07:55:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51115843</comments>
+    </item>
+    <item>
+      <title>Beating Neural Nets with Code</title>
+      <link>https://trinkle23897.github.io/beating-neural-nets/</link>
+      <description>📝 Coding agents using Heuristic Learning (HL) can develop direct, pure-code agents that solve complex tasks without neural networks or gradient descent. An agent named 6.3 Astra wrote an ImageNet classifier using pure Python that achieved 66.0% top-1 accuracy, surpassing AlexNet (56.5%) and approaching ResNet-18 (69.8%) without relying on NNs. Unlike gradient descent, which updates neural network weights, HL directly modifies policy code using feedback from intelligent agents. When tested on Atari and MuJoCo environments via EnvPool 1.4.0, Astra averaged a score of 389,348 on Montezuma’s Revenge and outperformed previous heuristic baselines across multiple Atari games. The author suggests that neural networks may serve merely as a stepping stone to artificial general intelligence, while exponential growth in coding agent intelligence could eventually enable Heuristic AGI without neural networks.
+
+🔗 Read more: https://trinkle23897.github.io/beating-neural-nets/</description>
+      <guid isPermaLink="true">https://trinkle23897.github.io/beating-neural-nets/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:35:19 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51115249</comments>
+    </item>
+    <item>
+      <title>The end of coding, and the beginning of doing</title>
+      <link>https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</link>
+      <description>📝 Software development is shifting from writing code to writing prompts, vastly increasing personal productivity and enabling creators to build products faster and cheaper than before. While traditional coding practices and text editors are no longer needed, this generative AI shift has multiplied in-flight work and expanded responsibilities into areas like marketing. This high-velocity environment leaves technical practitioners feeling simultaneously empowered and overwhelmed, as they face rapid technological changes, industry uncertainty, and profound questions regarding the future of software engineering and society.
+
+🔗 Read more: https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</description>
+      <guid isPermaLink="true">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:57:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51118354</comments>
+    </item>
+    <item>
+      <title>Beating Super Mario Bros. In Under 1 Minute</title>
+      <link>https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</link>
+      <description>📝 A tool-assisted speedrun finishes Super Mario Bros. from World 1-2 in 3,416 frames (56.8 seconds), breaking a 15-year-old record using arbitrary code execution triggered by a video memory buffer overflow. 
+
+The technical mechanism relies on overflowing the game's PPU memory write queues, which are used for smoother graphics during scrolling and sprite updates. Mario navigates World 1-1 as Big Mario, collects a Fire Flower in 1-2 at an exact frame, and manipulates two Koopas and two Goombas. By timing two fireballs to hit a shell and both Goombas simultaneously, collecting a coin on a ticking timer, and destroying specific bricks, Mario fills the sprite update queue to 62 bytes and forces a 10-byte brick update. This places a byte at $0340 to misdirect the scenery queue, causing the next column of scenery to write 156 bytes out of bounds and redirecting the processor away from normal game code.
+
+🔗 Read more: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</description>
+      <guid isPermaLink="true">https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</guid>
+      <pubDate>Wed, 30 Dec 2026 05:06:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51114644</comments>
+    </item>
+    <item>
+      <title>1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives</title>
+      <link>https://www.youtube.com/watch?v=JqJ159pngY8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=JqJ159pngY8</guid>
+      <pubDate>Wed, 30 Dec 2026 12:53:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51118309</comments>
+    </item>
     <item>
       <title>Claude Opus 5.6 silently sabotaged project over its own ethical judgments</title>
       <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
@@ -914,60 +977,6 @@ Tracking data shows audience declines across multiple genres and artists. Major 
       <guid isPermaLink="true">https://axxzywastaken.github.io/aurora-feed/</guid>
       <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51080048</comments>
-    </item>
-    <item>
-      <title>Writing Leads to Thinking</title>
-      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
-      <guid isPermaLink="true">https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</guid>
-      <pubDate>Mon, 28 Dec 2026 02:59:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51081074</comments>
-    </item>
-    <item>
-      <title>I'm Exhausted</title>
-      <link>https://news.ycombinator.com/item?id=51083345</link>
-      <description>📝 The scary part is that this change is happening blindly. It's not just software. They have no concern other than living.
-
-🔗 Read more: https://news.ycombinator.com/item?id=51083345</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51083345</guid>
-      <pubDate>Mon, 28 Dec 2026 07:38:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51083345</comments>
-    </item>
-    <item>
-      <title>Windows 3.1 source code leaked</title>
-      <link>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</link>
-      <guid isPermaLink="true">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</guid>
-      <pubDate>Sun, 27 Dec 2026 16:58:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51075782</comments>
-    </item>
-    <item>
-      <title>US AI Compute to More Than Quintuple by 2028</title>
-      <link>https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</link>
-      <description>📝 Are you a financial professional. Tell us your role for a more relevant Apollo. Your preference has been saved.
-
-🔗 Read more: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</description>
-      <guid isPermaLink="true">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</guid>
-      <pubDate>Sun, 27 Dec 2026 21:24:28 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51078365</comments>
-    </item>
-    <item>
-      <title>Ask HN: What is your favorite deep, elegant, or beautiful explanation?</title>
-      <link>https://news.ycombinator.com/item?id=51073273</link>
-      <description>📝 id=50918296)- December 17th, 2026 | What Questions Have Dissapeared. id=50937460)- December 18th, 2026 | What Now. id=50951492)- December 19th, 2026 | What is your question.
-
-🔗 Read more: https://news.ycombinator.com/item?id=51073273</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51073273</guid>
-      <pubDate>Sun, 27 Dec 2026 12:48:39 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51073273</comments>
-    </item>
-    <item>
-      <title>He was one of the world’s most wanted men, so he bought a west African country</title>
-      <link>https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</link>
-      <description>📝 So He Bought a West African Country Country: Sierra leone Author: Alexander Clapp Grantee Share this page on Facebook Share this page on Twitter Email this page Print this page English Project The World’s New Cocaine Highway Over the last decade, West Africa has emerged as a major new cocaine conduit from Latin America into. Alexander Clapp Grantee READ MORE ABOUT THIS PROJECT - The World’s New Cocaine Highway SECTIONS Article Illustration by James Wilson. Jos Leijdekkers has been there this whole time.
-
-🔗 Read more: https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</description>
-      <guid isPermaLink="true">https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</guid>
-      <pubDate>Sun, 27 Dec 2026 10:48:46 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51072509</comments>
     </item>
   </channel>
 </rss>

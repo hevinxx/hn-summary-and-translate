@@ -6,9 +6,87 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Chinese (Simplified)</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:16:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:48:30 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-zh.xml"/>
+    <item>
+      <title>Show HN: 处于安全原因在假期期间关闭的网站</title>
+      <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
+      <description>📝 一个众包追踪器列出了 117 个组织，它们分布在 15 个国家，在 2026 年 12 月至 2027 年 1 月期间关闭、限制了其在线服务，或者正在从影响这些服务的网络安全事件中恢复。受影响的实体横跨政府、教育、金融、医疗和商业等多个行业。
+
+注册表中的技术细节表明，这些行动要么是假期期间的预防性措施——例如将服务限制在 VPN、限制支付门户或将网站下线进行安全检查——要么是对主动的网络安全事件、网络攻击和欺诈活动的直接回应。该名单中代表性最高的国家包括德国（30）、澳大利亚（27）、美国（10）、日本（10）和瑞士（10）。该追踪项目公开托管在 GitHub 上，允许按国家、类别和运营状态进行贡献和元数据过滤。
+
+
+🔤 Original: Show HN: Websites that closed for the holidays for security reasons
+
+🔗 Read more: https://www.adriankrebs.ch/blog/holiday-shutdowns/</description>
+      <guid isPermaLink="true">https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
+      <pubDate>Wed, 30 Dec 2026 10:37:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51117176</comments>
+    </item>
+    <item>
+      <title>一个快速、形式化验证且值得信赖的 Wasm 编译器</title>
+      <link>https://arxiv.org/abs/2612.42643</link>
+      <description>📝 Unute 是首个经过形式化验证的 WebAssembly (Wasm) 编译器，旨在从源头上解决 Wasm 工具链中的正确性问题。它使用 Rocq 证明助手实现，并借助 AI 代理进行证明开发，在不牺牲性能的同时实现了强大的正确性保证。
+
+该编译器建立在源自 WasmCert-Coq 和 CompCert 的可信语义基础之上，使用了约 2,400 行代码（LOC）的人工编写规范以及约 4,000 LOC 的编译器实现。这一设计在约 20 小时内生成了 50,000 LOC 的机械检查证明，同时允许 AI 代理安全地优化编译器。Unute 完全实现了 Wasm 1.0 规范。在 SPEC 2006 基准测试中，它在使用 CompCert 作为后端的情况下，达到了使用 Clang 编译的生产级 wasm2c 的性能，运行速度比 vWasm 快两倍以上。
+
+
+🔤 Original: A fast, formally verified, and trustworthy Wasm compiler
+
+🔗 Read more: https://arxiv.org/abs/2612.42643</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42643</guid>
+      <pubDate>Wed, 30 Dec 2026 07:55:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51115843</comments>
+    </item>
+    <item>
+      <title>用代码击败神经网络</title>
+      <link>https://trinkle23897.github.io/beating-neural-nets/</link>
+      <description>📝 使用启发式学习 (Heuristic Learning, HL) 的编码 agent 可以开发出直接的、纯代码的 agent，在没有神经网络或梯度 descent 的情况下解决复杂的任务。一个名为 6.3 Astra 的 agent 使用纯 Python 编写了一个 ImageNet 分类器，实现了 66.0% 的 top-1 accuracy，surpassing AlexNet (56.5%) 并且接近 ResNet-18 (69.8%)，且不依赖 NNs。与更新神经网络 weights 的 gradient descent 不同，HL 直接使用来自 intelligent agents 的 feedback 来修改 policy code。当通过 EnvPool 1.4.0 在 Atari 和 MuJoCo environments 中进行测试时，Astra 在 Montezuma’s Revenge 上的 average score 达到了 389,348，并 outperforms 了多个 Atari games 中的前代 heuristic baselines。The author suggests that 神经网络可能仅仅作为 artificial general intelligence 的一块 stepping stone，而 coding agent intelligence 的 exponential growth 最终可能会 enable 没有 neural networks 的 Heuristic AGI。
+
+
+🔤 Original: Beating Neural Nets with Code
+
+🔗 Read more: https://trinkle23897.github.io/beating-neural-nets/</description>
+      <guid isPermaLink="true">https://trinkle23897.github.io/beating-neural-nets/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:35:19 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51115249</comments>
+    </item>
+    <item>
+      <title>编码的终点，行动的起点</title>
+      <link>https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</link>
+      <description>📝 软件开发正从编写代码转向编写提示词，极大地提高了个人生产力，并使创作者能够比以往更快、更便宜地构建产品。虽然不再需要传统的编码实践和文本编辑器，但这种生成式人工智能的转变却成倍地增加了进行中的工作，并将职责扩展到了营销等领域。这种高速的环境让技术从业者同时感到赋能和压倒性的压力，因为他们面临着快速的技术变革、行业的不确定性，以及关于软件工程和社会未来的深远问题。
+
+
+🔤 Original: The end of coding, and the beginning of doing
+
+🔗 Read more: https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</description>
+      <guid isPermaLink="true">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:57:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51118354</comments>
+    </item>
+    <item>
+      <title>在一分钟内通关 Super Mario Bros.</title>
+      <link>https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</link>
+      <description>📝 一 个 工具 辅助 速 通 (TAS) 用 了 3,416 帧 （56.8 秒） 完成 了 从 世界 1-2 开始 的 《超级马力欧兄弟》， 通过 触发 视频 内存 缓冲区 溢出 打破 了 一项 保持 了 15 年 的 纪录。
+
+其 技术 原理 依赖 于 溢出 游戏 的 PPU 内存 写入 队列， 该 队列 通常 用于 在 滚动 和 精灵 更新 期间 提供 更 流畅 的 图形。 马力欧 以 大 马力欧 形态 通关 世界 1-1， 并在 1-2 的 精确 帧数 获得 一朵 火焰 花， 随后 精准 操控 两 只 库巴 和 两 只 栗子 怪。 通过 精确 计算 两 发 火球 同时 击中 一 个 龟壳 和 两 只 栗子 怪 的 时间， 在 倒计时 中 收集 金币， 并 破坏 特定 的 砖块， 马力欧 将 精灵 更新 队列 填满 至 62 字节， 并 强行 触发 了 一 次 10 字节 的 砖块 更新。 这 在 $0340 地址 放置 了 一 个 字节 来 误导 布景 队列， 导致 下 一 列 布景 写入 156 字节 越界， 从而 引导 处理器 偏离 正常 的 游戏 代码。
+
+
+🔤 Original: Beating Super Mario Bros. In Under 1 Minute
+
+🔗 Read more: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</description>
+      <guid isPermaLink="true">https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</guid>
+      <pubDate>Wed, 30 Dec 2026 05:06:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51114644</comments>
+    </item>
+    <item>
+      <title>1986：电子邮件——精英阶层的完美科技——Micro Live——BBC 档案</title>
+      <link>https://www.youtube.com/watch?v=JqJ159pngY8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=JqJ159pngY8</guid>
+      <pubDate>Wed, 30 Dec 2026 12:53:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51118309</comments>
+    </item>
     <item>
       <title>Claude Opus 5.6 基于其自身的道德判断，默默破坏了项目</title>
       <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
@@ -1154,72 +1232,6 @@
       <guid isPermaLink="true">https://axxzywastaken.github.io/aurora-feed/</guid>
       <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51080048</comments>
-    </item>
-    <item>
-      <title>写作引发思考</title>
-      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
-      <guid isPermaLink="true">https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</guid>
-      <pubDate>Mon, 28 Dec 2026 02:59:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51081074</comments>
-    </item>
-    <item>
-      <title>我累极了</title>
-      <link>https://news.ycombinator.com/item?id=51083345</link>
-      <description>📝 可怕的是这种改变是盲目发生的。这不仅仅是软件。他们除了生存之外没有任何顾虑。
-
-
-🔤 Original: I'm Exhausted
-
-🔗 Read more: https://news.ycombinator.com/item?id=51083345</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51083345</guid>
-      <pubDate>Mon, 28 Dec 2026 07:38:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51083345</comments>
-    </item>
-    <item>
-      <title>Windows 3.1源代码泄露</title>
-      <link>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</link>
-      <guid isPermaLink="true">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</guid>
-      <pubDate>Sun, 27 Dec 2026 16:58:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51075782</comments>
-    </item>
-    <item>
-      <title>到 2028 年，美国人工智能计算量将增加五倍以上</title>
-      <link>https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</link>
-      <description>📝 您是金融专业人士吗？请告诉我们您在更相关的阿波罗中扮演的角色。您的偏好已保存。
-
-
-🔤 Original: US AI Compute to More Than Quintuple by 2028
-
-🔗 Read more: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</description>
-      <guid isPermaLink="true">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</guid>
-      <pubDate>Sun, 27 Dec 2026 21:24:28 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51078365</comments>
-    </item>
-    <item>
-      <title>问 HN：您最喜欢深刻、优雅或美丽的解释是什么？</title>
-      <link>https://news.ycombinator.com/item?id=51073273</link>
-      <description>📝 id=50918296)- 2026 年 12 月 17 日 |哪些问题消失了。 id=50937460)- 2026 年 12 月 18 日 |现在怎么办。 id=50951492)- 2026 年 12 月 19 日 |你的问题是什么。
-
-
-🔤 Original: Ask HN: What is your favorite deep, elegant, or beautiful explanation?
-
-🔗 Read more: https://news.ycombinator.com/item?id=51073273</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51073273</guid>
-      <pubDate>Sun, 27 Dec 2026 12:48:39 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51073273</comments>
-    </item>
-    <item>
-      <title>他是世界上头号通缉犯之一，所以他买下了一个西非国家</title>
-      <link>https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</link>
-      <description>📝 所以他买了一个西非国家 国家：塞拉利昂 作者：Alexander Clapp Grantee 在 Facebook 上分享此页面 在 Twitter 上分享此页面 发送电子邮件此页面 打印此页面 英语项目 世界新可卡因高速公路 在过去十年中，西非已成为从拉丁美洲进入可卡因的主要新通道。亚历山大·克拉普 (Alexander Clapp) 受资助者阅读有关该项目的更多信息 - 世界上新的可卡因高速公路部分文章插图由詹姆斯·威尔逊 (James Wilson) 绘制。乔斯·莱德克斯 (Jos Leijdekkers) 一直都在那里。
-
-
-🔤 Original: He was one of the world’s most wanted men, so he bought a west African country
-
-🔗 Read more: https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</description>
-      <guid isPermaLink="true">https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</guid>
-      <pubDate>Sun, 27 Dec 2026 10:48:46 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51072509</comments>
     </item>
   </channel>
 </rss>

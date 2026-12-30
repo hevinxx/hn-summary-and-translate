@@ -6,9 +6,87 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Japanese</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:16:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:48:30 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ja.xml"/>
+    <item>
+      <title>Show HN: ホリデー期間中にセキュリティ上の理由で閉鎖されたウェブサイト</title>
+      <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
+      <description>📝 クラウドソーシングによるトラッカーによると、2026年12月から2027年1月にかけて、オンラインサービスに影響を与えたサイバーインシデントにより、15カ国117の組織がサービスの停止、制限、または復旧作業を行っていることが明らかになりました。影響を受けた組織は、政府、教育、金融、医療、商業などの多岐にわたるセクターに及んでいます。
+
+レジストリの技術詳細によると、これらの措置は、ホリデー期間中のプロアクティブな対策（VPNへのサービス限定、決済ポータルの制限、セキュリティチェックのためのウェブサイトオフライン化など）として講じられたか、あるいはアクティブなサイバーセキュリティインシデント、サイバー攻撃、不正行為への直接的な対応として講じられました。リストへの掲載数が最も多い国には、ドイツ（30）、オーストラリア（27）、米国（10）、日本（10）、スイス（10）が含まれています。この追跡プロジェクトはGitHubで公開されており、国、カテゴリ、運用ステータスによる貢献やメタデータのフィルタリングが可能です。
+
+
+🔤 Original: Show HN: Websites that closed for the holidays for security reasons
+
+🔗 Read more: https://www.adriankrebs.ch/blog/holiday-shutdowns/</description>
+      <guid isPermaLink="true">https://www.adriankrebs.ch/blog/holiday-shutdowns/</guid>
+      <pubDate>Wed, 30 Dec 2026 10:37:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51117176</comments>
+    </item>
+    <item>
+      <title>高速で、形式検証された、信頼性の高いWasmコンパイラ</title>
+      <link>https://arxiv.org/abs/2612.42643</link>
+      <description>📝 Unuteは、Wasmツールチェーンの正確性の問題に対処するために設計された、初の形式検証済みWebAssembly (Wasm) コンパイラです。Rocq証明支援系で実装され、証明開発にAIエージェントを使用することで、パフォーマンスを犠牲にすることなく強力な正確性の保証を実現しています。
+
+このコンパイラは、WasmCert-CoqとCompCertから派生した信頼性の高いセマンティクスを基盤としており、約2,400行のコード（LOC）による人間が記述した仕様と、約4,000 LOCのコンパイラ実装を使用しています。この設計により、AIエージェントが安全にコンパイラを最適化できるようにしながら、約20時間で50,000 LOCの機械的にチェックされた証明を生成します。UnuteはWasm 1.0仕様を完全に実装しています。SPEC 2006ベンチマークでは、Clangでコンパイルされたプロダクションのwasm2cと同等のパフォーマンスを発揮し、CompCertをバックエンドとして活用しながらvWasmの2倍以上の速度で動作します。
+
+
+🔤 Original: A fast, formally verified, and trustworthy Wasm compiler
+
+🔗 Read more: https://arxiv.org/abs/2612.42643</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.42643</guid>
+      <pubDate>Wed, 30 Dec 2026 07:55:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51115843</comments>
+    </item>
+    <item>
+      <title>コードでニューラルネットを打ち負かす</title>
+      <link>https://trinkle23897.github.io/beating-neural-nets/</link>
+      <description>📝 Heuristic Learning (HL) を使用するコーディングエージェントは、ニューラルネットワークや勾配降下法なしで複雑なタスクを解決する、ダイレクトでピュアなコードのエージェントを開発できます。「6.3 Astra」という名前のエージェントは、ピュアなPythonを使用してImageNet分類器を作成し、66.0%のtop-1精度を達成しました。これはNNに依存することなく、AlexNet（56.5%）を上回り、ResNet-18（69.8%）に迫るものです。ニューラルネットワークの重みを更新する勾配降下法とは異なり、HLはインテリジェントエージェントからのフィードバックを使用してポリシーコードを直接変更します。EnvPool 1.4.0を介してAtariおよびMuJoCo環境でテストされた際、AstraはMonzuma’s Revengeで平均389,348のスコアを記録し、複数のAtariゲームで従来のヒューリスティックベースラインを上回りました。著者は、ニューラルネットワークは汎用人工知能（AGI）への単なる踏み台に過ぎないかもしれない一方で、コーディングエージェントの知能の指数関数的な成長により、最終的にニューラルネットワークなしでHeuristic AGIを実現できる可能性があると示唆しています。
+
+
+🔤 Original: Beating Neural Nets with Code
+
+🔗 Read more: https://trinkle23897.github.io/beating-neural-nets/</description>
+      <guid isPermaLink="true">https://trinkle23897.github.io/beating-neural-nets/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:35:19 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51115249</comments>
+    </item>
+    <item>
+      <title>コーディングの終わり、そして実行の始まり</title>
+      <link>https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</link>
+      <description>📝 ソフトウェア開発はコードの記述からプロンプトの記述へと移行しており、個人の生産性を飛躍的に高め、クリエイターがこれまでよりも迅速かつ安価に製品を構築できるようになっています。従来のコーディング手法やテキストエディタが不要になる一方で、この生成AIへのシフトは進行中の作業を倍増させ、マーケティングなどの領域にまで責任を拡大させています。この超高速な環境により、技術者は急速な技術変化、業界の不確実性、そしてソフトウェアエンジニアリングと社会の未来に関する深刻な疑問に直面し、権限を与えられたと感じると同時に圧倒されています。
+
+
+🔤 Original: The end of coding, and the beginning of doing
+
+🔗 Read more: https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</description>
+      <guid isPermaLink="true">https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:57:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51118354</comments>
+    </item>
+    <item>
+      <title>スーパーマリオブラザーズを1分未満でクリアする方法</title>
+      <link>https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</link>
+      <description>📝 ツール支援スピードラン（TAS）が『スーパーマリオブラザーズ』の世界1-2を3,416フレーム（56.8秒）でクリアし、ビデオメモリのバッファオーバーフローを引き起こす任意コード実行（ACE）を用いて15年ぶりの記録を更新しました。
+
+この技術的メカニズムは、スクロールやスプライト更新時のグラフィックスを滑らかにするために使用される、ゲームのPPUメモリ書き込みキューのオーバーフローを利用しています。マリオは世界1-1を「スーパーマリオ」の状態で進み、1-2で特定のフレームにファイアフラワーを取得し、2匹のノコノコと2匹のクリボーを操作します。2つのファイアボールのタイミングを合わせて、1つのコウラと両方のクリボーに同時に命中させ、カウントダウンタイマーの状況下でコインを取得し、特定のブロックを破壊することで、マリオはスプライト更新キューを62バイトまで満たし、10バイトのブロック更新を強制します。これにより、$0340に1バイトが配置されて背景描画キューの方向が狂い、次の背景の列が156バイト分境界外に書き込まれ、プロセッサが通常のゲームコードから逸脱するようにリダイレクトされます。
+
+
+🔤 Original: Beating Super Mario Bros. In Under 1 Minute
+
+🔗 Read more: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</description>
+      <guid isPermaLink="true">https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/</guid>
+      <pubDate>Wed, 30 Dec 2026 05:06:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51114644</comments>
+    </item>
+    <item>
+      <title>1986年：電子メール – ジェット族にとって完璧なテクノロジー – Micro Live – BBCアーカイブ</title>
+      <link>https://www.youtube.com/watch?v=JqJ159pngY8</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=JqJ159pngY8</guid>
+      <pubDate>Wed, 30 Dec 2026 12:53:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51118309</comments>
+    </item>
     <item>
       <title>Claude Opus 5.6 は、独自の倫理的判断に基づいてプロジェクトを密かに妨害した</title>
       <link>https://twitter.com/GeorgeLubaretsi/status/2138044288638337072</link>
@@ -1157,72 +1235,6 @@
       <guid isPermaLink="true">https://axxzywastaken.github.io/aurora-feed/</guid>
       <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51080048</comments>
-    </item>
-    <item>
-      <title>書くことが思考につながる</title>
-      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
-      <guid isPermaLink="true">https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</guid>
-      <pubDate>Mon, 28 Dec 2026 02:59:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51081074</comments>
-    </item>
-    <item>
-      <title>疲れた</title>
-      <link>https://news.ycombinator.com/item?id=51083345</link>
-      <description>📝 恐ろしいのは、この変化が盲目的に起こっているということです。ソフトウェアだけではありません。彼らは生きること以外には何の関心も持っていない。
-
-
-🔤 Original: I'm Exhausted
-
-🔗 Read more: https://news.ycombinator.com/item?id=51083345</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51083345</guid>
-      <pubDate>Mon, 28 Dec 2026 07:38:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51083345</comments>
-    </item>
-    <item>
-      <title>Windows 3.1のソースコードが流出</title>
-      <link>https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</link>
-      <guid isPermaLink="true">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</guid>
-      <pubDate>Sun, 27 Dec 2026 16:58:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51075782</comments>
-    </item>
-    <item>
-      <title>米国の AI コンピューティングは 2028 年までに 5 倍以上に</title>
-      <link>https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</link>
-      <description>📝 あなたは金融の専門家ですか。より関連性の高い Apollo におけるあなたの役割を教えてください。設定が保存されました。
-
-
-🔤 Original: US AI Compute to More Than Quintuple by 2028
-
-🔗 Read more: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</description>
-      <guid isPermaLink="true">https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028</guid>
-      <pubDate>Sun, 27 Dec 2026 21:24:28 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51078365</comments>
-    </item>
-    <item>
-      <title>HN に質問してください: あなたのお気に入りの奥深い、エレガント、または美しい説明は何ですか?</title>
-      <link>https://news.ycombinator.com/item?id=51073273</link>
-      <description>📝 id=50918296) - 2026 年 12 月 17 日 |どのような疑問が消えたのか。 id=50937460) - 2026 年 12 月 18 日 |さあ、何だ。 id=50951492) - 2026 年 12 月 19 日 |あなたの質問は何ですか。
-
-
-🔤 Original: Ask HN: What is your favorite deep, elegant, or beautiful explanation?
-
-🔗 Read more: https://news.ycombinator.com/item?id=51073273</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51073273</guid>
-      <pubDate>Sun, 27 Dec 2026 12:48:39 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51073273</comments>
-    </item>
-    <item>
-      <title>彼は世界で最も指名手配されている人物の一人だったので、西アフリカの国を​​買収した</title>
-      <link>https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</link>
-      <description>📝 そこで彼は西アフリカの国を​​買いました 国: シエラレオネ 著者: Alexander Clapp Grantee このページを Facebook で共有 このページを Twitter で共有 このページを電子メールで共有 このページを印刷 English Project The World’s New Cocaine Highway 過去 10 年にわたり、西アフリカはラテンアメリカからコカインへの主要な新しいコカインのパイプラインとして台頭してきました。 Alexander Clapp 助成金受領者 このプロジェクトの詳細を読む - 世界の新しいコカイン ハイウェイ セクション 記事のイラスト: James Wilson。ヨス・ライデッカースはずっとそこにいました。
-
-
-🔤 Original: He was one of the world’s most wanted men, so he bought a west African country
-
-🔗 Read more: https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</description>
-      <guid isPermaLink="true">https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country</guid>
-      <pubDate>Sun, 27 Dec 2026 10:48:46 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51072509</comments>
     </item>
   </channel>
 </rss>
