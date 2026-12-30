@@ -41,5 +41,6 @@ filtering:
 
 output:
   base_url: "https://username.github.io/hn-rss-translator"
+  feed_items: 100  # Items in each feed. Keep it at or above filtering.max_items
   keep_days: 7
   generate_index: true

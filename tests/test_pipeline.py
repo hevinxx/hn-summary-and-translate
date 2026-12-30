@@ -59,10 +59,17 @@ def run(tmp_path, monkeypatch):
         'output': {'base_url': 'https://example.com', 'keep_days': 7, 'generate_index': False},
     }))
 
-    def _run(names, blocked=(), status=429, allowed=0, max_items=30):
-        """Fail requests for blocked languages after the first `allowed` requests."""
+    def _run(names, blocked=(), status=429, allowed=0, max_items=30, feed_items=None):
+        """
+        Fail requests for blocked languages after the first `allowed` requests.
+
+        Without feed_items, the config has no such key.
+        """
         config = yaml.safe_load((tmp_path / 'config.yaml').read_text())
         config['filtering']['max_items'] = max_items
+        config['output'].pop('feed_items', None)
+        if feed_items is not None:
+            config['output']['feed_items'] = feed_items
         (tmp_path / 'config.yaml').write_text(yaml.dump(config))
         _run.requests = 0
 
@@ -100,7 +107,7 @@ def test_blocked_item_is_held_and_published_later(run, tmp_path):
     feeds = run(['b'], blocked=ALL)
     assert feeds['ko'] == ['[ko] Title a']  # cached translation, not English
     assert feeds['ja'] == ['[ja] Title a']
-    assert feeds['en'] == ['Title b']
+    assert feeds['en'] == ['Title b', 'Title a']
 
     feeds = run([])
     assert feeds['ko'] == ['[ko] Title b', '[ko] Title a']
@@ -114,7 +121,7 @@ def test_only_the_failed_language_is_held(run):
     """A failure in one language does not delay the others."""
     run(['a'])
     feeds = run(['b'], blocked={'ja'}, status=400)
-    assert feeds['ko'] == ['[ko] Title b']
+    assert feeds['ko'] == ['[ko] Title b', '[ko] Title a']
     assert feeds['ja'] == ['[ja] Title a']
     assert run(['b'])['ja'] == ['[ja] Title b', '[ja] Title a']
 
@@ -155,7 +162,7 @@ def test_429_stops_requests_and_holds_skipped_items(run, tmp_path, monkeypatch, 
     assert run.requests == 1
     assert feeds['ko'] == ['[ko] Title a']
     assert feeds['ja'] == ['[ja] Title a']
-    assert feeds['en'] == ['Title b', 'Title c', 'Title d']
+    assert feeds['en'] == ['Title b', 'Title c', 'Title d', 'Title a']
     assert len(json.loads((tmp_path / 'cache/pending_items.json').read_text())) == 3
     assert '::warning title=Translation failed::' in capsys.readouterr().out
 
@@ -184,7 +191,7 @@ def test_held_items_over_the_limit_are_all_published(run, tmp_path):
         # A full feed of new items on every run is the worst case
         new = [f'{i}-{n}' for n in range(4)]
         names.extend(new)
-        feeds = run(new, max_items=4, **kwargs)
+        feeds = run(new, max_items=4, feed_items=4, **kwargs)
         for lang, titles in feeds.items():
             assert len(titles) <= 4
             published[lang].update(titles)
@@ -200,7 +207,7 @@ def test_held_items_over_the_limit_are_all_published(run, tmp_path):
 
     path = tmp_path / 'cache/pending_items.json'
     while json.loads(path.read_text()):
-        for lang, titles in run([], max_items=4).items():
+        for lang, titles in run([], max_items=4, feed_items=4).items():
             assert len(titles) <= 4
             published[lang].update(titles)
     assert {f'[ko] Title {n}' for n in names} <= published['ko']
@@ -224,7 +231,64 @@ def test_held_items_are_merged_with_cached_items(run):
 
     feeds = run([])
     assert sorted(feeds['ja']) == ['[ja] Title a', '[ja] Title b', '[ja] Title c']
-    assert len(run(['a'], max_items=2)['ko']) == 2
+    assert len(run(['a'], feed_items=2)['ko']) == 2
+
+
+def test_feeds_keep_recent_items(run):
+    """New items do not replace the items that readers may not have read yet."""
+    run(['a', 'b'])
+    run(['c'])
+    feeds = run(['d'], feed_items=3)
+    assert feeds['ko'][:2] == ['[ko] Title d', '[ko] Title c']
+    for titles in feeds.values():
+        assert len(titles) == 3
+    assert set(run(['d'])['en']) == {'Title a', 'Title b', 'Title c', 'Title d'}
+
+
+def test_feed_size_is_separate_from_the_processing_limit(run):
+    """Two runs with many new items lose nothing, and a run still processes max_items."""
+    first = [f'a{n}' for n in range(25)]
+    second = [f'b{n}' for n in range(25)]
+    run(first)
+    feeds = run(second)  # no feed_items in the config
+    assert feeds['en'] == [f'Title {n}' for n in second + first]
+    assert feeds['ko'] == [f'[ko] Title {n}' for n in second + first]
+
+    feeds = run([f'c{n}' for n in range(35)], feed_items=60)
+    assert len(run.scraped) == 30
+    assert all(len(titles) == 60 for titles in feeds.values())
+
+
+def test_default_feed_size(run):
+    """Without feed_items in the config, a feed has at most 100 items."""
+    for i in range(4):
+        feeds = run([f'{i}-{n}' for n in range(30)])
+    assert all(len(titles) == 100 for titles in feeds.values())
+
+
+def test_top_items_of_a_run_stay_when_the_feed_is_full(run):
+    """The last items of the source feed leave first, also in a run without new items."""
+    run('abcd')
+    assert run('ef', max_items=4, feed_items=4)['en'] == [f'Title {n}' for n in 'efab']
+    assert run([], max_items=4, feed_items=4)['en'] == [f'Title {n}' for n in 'efab']
+
+
+def test_items_cached_by_earlier_versions_stay_in_the_feeds(run, tmp_path):
+    """Cached items without run_at are sorted by processed_at, after the newer runs."""
+    run('ab')
+    path = tmp_path / 'cache/processed_items.json'
+    cache = json.loads(path.read_text())
+    for item in cache.values():
+        item.pop('run_at', None)
+    path.write_text(json.dumps(cache))
+    run('cd')
+    assert run('e')['en'] == [f'Title {n}' for n in 'ecdba']
+
+
+def test_empty_source_feed_keeps_the_feeds(run):
+    """The deployment replaces every file, so an empty source must not delete the feeds."""
+    run(['a'])
+    assert run([]) == {'ko': ['[ko] Title a'], 'en': ['Title a'], 'ja': ['[ja] Title a']}
 
 
 def _select_llm(tmp_path):
@@ -310,7 +374,7 @@ def test_llm_rejects_every_request(run, llm, tmp_path, capsys):
     assert llm.summaries == 3
     assert llm.translations == 5  # item a: 2 texts x 2 languages, then the title of item b
     # Google translated item a, which did not reset the count, and nothing after the stop
-    assert feeds['ko'] == ['[ko] Title a']
+    assert feeds['ko'] == ['[ko] Title a', 'openai(Title seed)']
     assert run.requests == 4
     assert _pending(tmp_path) == {f'https://example.com/{n}' for n in 'bcde'}
     output = capsys.readouterr().out
@@ -340,8 +404,10 @@ def test_rejected_items_do_not_block_later_items(run, llm, tmp_path, capsys):
     capsys.readouterr()
 
     feeds = run('f')
-    assert feeds['ko'] == ['openai(Title f)', '[ko] Title c', 'openai(Title d)', 'openai(Title e)']
-    assert feeds['ja'] == ['openai(Title f)', '[ja] Title c', 'openai(Title d)', 'openai(Title e)']
+    assert feeds['ko'] == ['openai(Title f)', '[ko] Title c', 'openai(Title d)',
+                           'openai(Title e)', '[ko] Title b']
+    assert feeds['ja'] == ['openai(Title f)', '[ja] Title c', 'openai(Title d)',
+                           'openai(Title e)', '[ja] Title b']
     assert not _pending(tmp_path)
     assert '::warning' not in capsys.readouterr().out
 
