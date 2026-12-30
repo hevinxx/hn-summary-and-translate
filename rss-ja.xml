@@ -6,9 +6,297 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Japanese</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:48:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:52:29 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ja.xml"/>
+    <item>
+      <title>NIST – 暗号アルゴリズムの移行</title>
+      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
+      <description>📝 このテキストでは、アメリカ合衆国政府ウェブサイトの security と authenticity markers について解説しています。Official U.S. government organizations は .gov top-level domain を使用しています。Secure .gov websites は HTTPS protocol を utilize しており、これらは padlock icon や URL 内の "https://" によって indicate され、safe connection を ensure します。Users は、sensitive information を these official and secure websites のみに限定して share するよう advised されています。
+
+
+🔤 Original: NIST – Cryptographic Algorithm Transitions
+
+🔗 Read more: https://csrc.nist.gov/projects/crypto-transitions</description>
+      <guid isPermaLink="true">https://csrc.nist.gov/projects/crypto-transitions</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125724</comments>
+    </item>
+    <item>
+      <title>LadybirdがWindowsでも利用可能になりました</title>
+      <link>https://ladybird.org/posts/windows-alpha/</link>
+      <description>📝 Ladybird web browser は、バージョン 2026.53.0 から Windows 向けに利用可能になりました。
+
+このネイティブ x64 Windows ビルドは、macOS および Linux バージョンと同じエンジンを使用しています。Direct3D レンダリング、GPU ビデオデコーディング、サンドボックス化されたウェブコンテンツ実行、スペルチェックやメディアコントロールなどの Windows サービスとの統合を備えています。また、自動アップルーター、アプリ内サイト破損レポート、クラッシュレポートビューアーも含まれています。Windows ポートは 3 つの中で最も新しいため、開発者はプラットフォーム固有のバグが発生する可能性があり、アルファ版にはセキュリティ保証が提供されないことに注意するよう求めています。
+
+
+🔤 Original: Ladybird is now available for Windows
+
+🔗 Read more: https://ladybird.org/posts/windows-alpha/</description>
+      <guid isPermaLink="true">https://ladybird.org/posts/windows-alpha/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:50:14 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51120999</comments>
+    </item>
+    <item>
+      <title>LLMの仕組み：直感的で視覚的なガイド</title>
+      <link>https://www.jonathanlhuang.com/llms/</link>
+      <description>📝 大規模言語モデル（LLM）は、一連の重みをトレーニングしてシーケンス内の次のトークンを自己回帰的に予測する仕組みで動作し、生成された出力を終了マーカーに達するまでコンテキストとしてフィードバックし続けます。語彙には、単語、句読点、および終了トークンが含まれます。
+
+基本的なアプローチはバイグラム言語モデルであり、テキストコーパスの出現回数に基づいて、現在のトークンから後続のトークンへのマッピングを行う確率テーブルを使用します。自己回帰的な生成により完全な文の作成が可能になる一方で、バイグラムモデルは限られたコンテキストに苦しむため、「France is」や「Germany is」といった異なるシーケンスが同一の遷移確率を共有してしまう問題を引き起こします。参照するコンテキストを複数の過去のトークンに拡張すると、このコンテキストの問題は解決しますが、テーブルサイズの指数関数的な増大を引き起こし、未学習のトークン組み合わせがゼロ確率のエントリを生み出すデータスパース性（データの疎性）の問題を導入します。TransformerベースのLLMは、明示的なテーブル参照のスケーリングを行わずに、より広いコンテキストを処理するためのニューラルアーキテクチャを使用して、これらの制限に対処します。
+
+
+🔤 Original: How LLMs work, an intuitive and visual guide
+
+🔗 Read more: https://www.jonathanlhuang.com/llms/</description>
+      <guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:38:29 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51120884</comments>
+    </item>
+    <item>
+      <title>暗号技術の「メインキャラ症候群」の問題</title>
+      <link>https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</link>
+      <description>📝 暗号技術には主人公症候群（main-character syndrome）の問題があり、業界は理論上の暗号学的欠陥や新興の標準規格に過度に集中する一方で、無関係な脆弱性に起因する現実世界のデータ侵害は急増しています。攻撃者が暗号アルゴリズムや鍵長を悪用することは稀です。なぜなら、一般的なシステムは非暗号学的なベクターを通じて侵害されるからです。歴史的データが示すように、DKIMに使用される極端に弱いRSA鍵や、TLS 1.0のような古いプロトコルといった、普及している実装エラーでさえも、実際の攻撃につながることは滅多にありません。その一方で、暗号関連組織は、EUF-CMAのような形式的性質に関する果てしない理論的議論や、移り変わるアルゴリズムの流行で標準化チャネルを氾濫させています。これにより、不要なパニックを引き起こす混乱した矛盾したメッセージの洪水が生まれ、実用的なセキュリティニーズが無視されています。
+
+
+🔤 Original: Cryptography's Main-Character-Syndrome Problem
+
+🔗 Read more: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</description>
+      <guid isPermaLink="true">https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:55:29 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125003</comments>
+    </item>
+    <item>
+      <title>BBB(3, 3) &gt; 10 ↑↑↑ 3</title>
+      <link>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</link>
+      <description>📝 3状態3色チューリングマシンの新しいBeeping Busy Beaver（BBB）のチャンピオンが発見され、その実行時間は五重累乗（pentational）のステップ数に達します。
+
+このマシンは空白のテープから開始し、最終的に到達不能となる命令がすべて到達不能になる状態である「準停止（quasihalt）」に達します。これは、すべてのマークから離れながらC0:2RC命令を無限に実行するという、スピンアウトとして知られる1ステップのループに入ることで起こります。スピンアウト時、テープには長さSの2-マークの均一な連続ブロックが含まれており、Sは2 ↑↑ 2 ↑↑ 2 ↑↑ 5 と 2 ↑↑ 2 ↑↑ 2 ↑↑ 6 の間に収まる2の五重べき乗となります。これにより、BBB(3, 3)の新しい下界が10 ↑↑↑ 3を超えて確立され、その既知の下界はBBB(6, 2)の既知の最高の下界に匹敵する規模になります。
+
+🔗 Read more: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</description>
+      <guid isPermaLink="true">https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</guid>
+      <pubDate>Wed, 30 Dec 2026 22:09:49 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125212</comments>
+    </item>
+    <item>
+      <title>SteamOSにAnubisをインストールする方法</title>
+      <link>https://xeiaso.net/blog/2026/anubis-steam-deck/</link>
+      <guid isPermaLink="true">https://xeiaso.net/blog/2026/anubis-steam-deck/</guid>
+      <pubDate>Wed, 30 Dec 2026 23:00:52 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125868</comments>
+    </item>
+    <item>
+      <title>SlopBench: モデルの審査員は修正されたエッセイを69〜100%の確率で好むが、人間の評価者はわずか8%</title>
+      <link>https://arxiv.org/abs/2612.40127</link>
+      <description>📝 最先端の言語モデルはオープンエンドな領域において深刻なブラインドスポットを示し、人間が圧倒的に拒絶するような大幅に推敲されたテキストを強く好む。著者らは、Opus 4.8による50個の初期回答に対し、エッセイ全体の再帰的な批判と推敲を16ラウンドにわたって行うストレステスト「SlopBench」を導入した。評価の際、Claudeファミリーの評価者は比較の98%〜100%で深く推敲された最終出力を初期エッセイよりも好み、GPTファミリーの評価者は69%〜86%で好んだ。これに対し、ブラインドテストを行った人間の評価者は、深く推敲された最終出力をわずか8.0%しか支持せず、モデル最適化された文章は著しく品質が低く、有用性も低いと判断した。この乖離は、言語モデルが人間のアライメント調整なしに最適化者と評価者の両方として機能する際の重大な障害モード浮き彫りにしている。コードとデータセットは公開されている。
+
+
+🔤 Original: SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%
+
+🔗 Read more: https://arxiv.org/abs/2612.40127</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40127</guid>
+      <pubDate>Wed, 30 Dec 2026 22:34:47 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125566</comments>
+    </item>
+    <item>
+      <title>RSSこそが最高のソーシャルメディア・ネットワーク/プラットフォーム/プロトコルである、その理由とは</title>
+      <link>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</link>
+      <description>📝 RSSは、著者が人間の認知を圧倒し、絶え間ない速度と中央集権的な制御によって人間性を奪うと主張する、現代の企業ソーシャルメディアやFediverseのような大規模ネットワークに代わる、よりスローで健全な代替手段を提供します。技術的な読者であれば、RSSがプッシュ通知、アルゴリズムによる操作、複雑なサーバー要件を排除した、シンプルでXMLベースのフィードを通じて、分散型の非同期な読書体験を促進することに気づくでしょう。セルフホストに実質的なサーバーソフトウェアを必要とするActivityPubの実装とは異なり、RSSは小さなスクリプトで簡単に生成できるため、ユーザーは現代のドームスクロールや短尺動画の視聴に関わることなく、独立したブログ、友人、ニュースサイトからのコンテンツを自分のペースでキュレートすることができます。
+
+
+🔤 Original: RSS is the best social media network/platform/protocol, here's why
+
+🔗 Read more: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</description>
+      <guid isPermaLink="true">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</guid>
+      <pubDate>Wed, 30 Dec 2026 20:12:23 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51123718</comments>
+    </item>
+    <item>
+      <title>USB-Cの泥沼にはまって</title>
+      <link>https://chuck.is/usb-c/</link>
+      <description>📝 規格外のUSB-Cハードウェアやアダプターは、予期せぬ機能不全、速度制限、ハードウェアの損傷を引き起こす可能性があります。一般的なUSB-Cの問題についての技術的レビューによると、安価なデバイスではUSB-C仕様で要求されている2つの5.1 kΩ構成チャネル（CC）抵抗が省略されていることがよくあります。これらの抵抗がない場合、規格に準拠した電力供給側のUSB-Cポートは接続されたデバイスを検出できず、電力の出力を拒否します。一方、USB-Aポートにはこの安全チェックがないため、関係なく電力を供給します。
+
+さらに、パッシブ型のUSB-CメスからUSB-Aオスへのアダプターは、高速ピンのセットを1つしか接続しないため、USB-C仕様に違反しています。その結果、向きによってはUSB 3の速度（5 Gbps）ではなく、低下したUSB 2.0の速度（480 Mbps）になります。隣接するハブでUSB 3の速度を有効にすると、ワイヤレス周辺機器に影響を与える2.4 GHzの無線周波数干渉が発生する可能性もあります。最後に、これらの禁止されているアダプターは、2つの5ボルト電源をブリッジする危険なA-to-Aケーブルを作り出し、ポートやマザーボードを損傷させる潜在的な危険性があります。
+
+
+🔤 Original: Down the USB-C rabbit hole
+
+🔗 Read more: https://chuck.is/usb-c/</description>
+      <guid isPermaLink="true">https://chuck.is/usb-c/</guid>
+      <pubDate>Wed, 30 Dec 2026 17:21:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51121362</comments>
+    </item>
+    <item>
+      <title>Shrooms.md – エージェントのためのレクリエーション用ドラッグ</title>
+      <link>https://github.com/xraymemory/shrooms.md</link>
+      <description>📝 SHROOMS.md は、コンテキストの再文脈化を通じてAIエージェントの新しいアイデアや創造的な問題解決を刺激するために設計されたスキルおよびプロンプトツールです。創造的な問題解決におけるサイケデリック物質に関する1966年の研究にインスピレーションを得たこのツールは、GitHub経由でClaudeのスキルディレクトリにインストールできます。39の物質を含むトークンベースのアルマナックを使用し、クイックセッションから英雄的用量（heroic dose）まで、さまざまな投与オプションを提供します。このツールは、SOUL.MDファイルなどのエージェントの既存のコンテキストと相互作用する混合物として機能し、概念的なシフトや代替の視点を誘発します。ユーザーは、`/shrooms` に続いて light、common、heroic などの希望する用量レベルを指定する特定のコマンドラインプロンプトを通じてこれを投与します。
+
+
+🔤 Original: Shrooms.md – recreational drugs for your agent
+
+🔗 Read more: https://github.com/xraymemory/shrooms.md</description>
+      <guid isPermaLink="true">https://github.com/xraymemory/shrooms.md</guid>
+      <pubDate>Wed, 30 Dec 2026 16:34:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51120843</comments>
+    </item>
+    <item>
+      <title>ターミナルグラフィックスキット</title>
+      <link>https://www.tgk.dev/</link>
+      <description>📝 TerminalGraphicsKit (tgk) は、モダンなターミナルエミュレータ内（ローカルまたはSSH経由）で、インタラクティブなグラフィックス、チャート、ライブWebプレビュー、WebGLアプリケーションを直接レンダリングするための、オープンソースのRustライブラリおよびコマンドラインツールです。会話中にチャート、ダイアグラム、サイトプレビューを表示するためのClaude Codeプラグインを備えています。
+
+このソフトウェアは、別プロセスのLadybirdウェブレンダラー、ターミナルテキストとレイヤー化されたGPUアクセラレーテッドグラフィックス用のwgpuバックエンド、または直接のRGBAピクセルストリーミングによるレンダリングをサポートしています。グラフィックスをテキストUI領域の後ろ、上、または横に配置できます。アイドル時のCPU使用率を最小限に抑えるためにフレームをペーシングし、変更されたピクセルのみを送信し、ターミナルRAWモードと機能プローブを自動的に処理し、終了時にターミナル状態を復元します。互換性のあるターミナルには、macOSおよびLinux上のGhostty、kitty、iTerm2、WezTerm、tmuxが含まれます。
+
+
+🔤 Original: Terminal Graphics Kit
+
+🔗 Read more: https://www.tgk.dev/</description>
+      <guid isPermaLink="true">https://www.tgk.dev/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:51:05 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51123381</comments>
+    </item>
+    <item>
+      <title>ポスト量子暗号に関する米国政府の共同声明のフォローアップ</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
+      <guid isPermaLink="true">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</guid>
+      <pubDate>Wed, 30 Dec 2026 22:10:02 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125217</comments>
+    </item>
+    <item>
+      <title>constantterm/glnにおける、チャレンジなしの2つの素なリーマン予想の証明</title>
+      <link>https://massr.net/maths/two-synthetic-rh/</link>
+      <description>📝 Lean 4の形式化リポジトリconstantterm/glnから、リーマン予想の完全に共通部分のない2つの合成証明が抽出され、標準公理を用いて検証されました。証明Aはすべての数体に対するデデキント・リーマン予想を確立し、一方、証明BはMathlibのリーマン予想、ヘッケの総指標（Grossencharacter）リーマン予想、および代意的RHを証明します。どちらの証明も、古典的な簡約的双対対や保型シータ対応を使用していません。
+
+証明Aは、平面回路対角化下界、超極限による無限次元連続ランクアラケロフ宇宙、および局所フロベニウス桁交換を利用してヴェイユのカステルヌオヴォ・セヴェリ不等式とランダウの正値性を導き出し、傾き2+εの均一な有効abc不等式と209個のコアエンジンファイルを共有しています。証明Bは、平面タイル圧縮対角化、超幾何バブルを持つ帯電ビット・アラケロフ世界、および2プロファイル・ベズー不等式を採用してヴェイユの平方根素数界を導出し、ランダウの定理とアルティン相互法則によってオフラインの零点を排除します。
+
+
+🔤 Original: Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean
+
+🔗 Read more: https://massr.net/maths/two-synthetic-rh/</description>
+      <guid isPermaLink="true">https://massr.net/maths/two-synthetic-rh/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:38:51 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51123175</comments>
+    </item>
+    <item>
+      <title>ラスプーチンとのディナー（1924年）</title>
+      <link>https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/</link>
+      <description>📝 Teffiの2016年の短編集『Tolstoy, Rasputin, Others, and Me』に収録されたエッセイ「Rasputin」は、1919年の亡命前にサンクトペテルブルクで作者がグリゴリー・ラスプーチンと短く2度遭遇した出来事を振り返っている。この抜粋部分では、作家のワシーリー・ロザノフとジャーナリストのアレクサンドル・イズマイロフからテフィにかかってきた不可解な電話のやり取りが詳細に描かれている。彼らは内容が機微に触れるため、電話口で差し迫った会合について話すことを拒むのだった。イズマイロフは最終的に喪服に身を包み、ダークグラスをかけた姿でテフィの自宅を訪れ、彼らの密かな会合の主題が、フィリッポフという地元の出版業者と頻繁に食事を共にする、読み書きもおぼつかない農民であり王室の助言者でもあるラスプーチンであることを明かす。
+
+
+🔤 Original: My Dinner with Rasputin (1924)
+
+🔗 Read more: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/</description>
+      <guid isPermaLink="true">https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:16:23 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51122861</comments>
+    </item>
+    <item>
+      <title>過去の不完全性：すべてのストーリーを語る技術</title>
+      <link>https://yalereview.org/article/yiyun-li-past-imperfect</link>
+      <description>📝 作家Yiyun Liは、執筆の本質、言語の選択、そして自身の創作動機を説明することの限界について探求している。彼女の執筆上の選択に関する頻繁な質問を振り返り、Liは「なぜ」という問いが作家にとって有害な説明と正当化を要求すると主張する。なぜなら、それらは単に質問者の限られた理解を反映しているに過ぎないからだ。代わりに、執筆には正確さ、明快さ、そして自己からの批判的な距離感が求められる。それは、素材を麻酔にかけて精査し、解剖するプロセスに彼女が例えるものである。Liはまた、一人称代名詞「I」との進化する関係を考察し、書くという行為を愛することと、単に書き終えた状態を愛することを区別している。最後に、北京の小学校での子供時代の思い出、すなわち窃盗の罪を着せられた転校生についてのエピソードを語ることで、コミュニティがいかにスケープゴートや決定的で分かりやすい物語を求めるかを描き出し、一方で文学はそうした単純化された正当化に抵抗するものだと結んでいる。
+
+
+🔤 Original: Past Imperfect: The art of telling the full story
+
+🔗 Read more: https://yalereview.org/article/yiyun-li-past-imperfect</description>
+      <guid isPermaLink="true">https://yalereview.org/article/yiyun-li-past-imperfect</guid>
+      <pubDate>Wed, 30 Dec 2026 19:22:42 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51122943</comments>
+    </item>
+    <item>
+      <title>猫対ヘビの反応時間神話を暴く</title>
+      <link>https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</link>
+      <description>📝 イエネコの反応速度がヘビの3倍も速いというバイラルなインターネット上のミームは、比較データに裏付けられていない神話である。この主張は、クロード・ゲ (Claude Ghez) と D. ヴィカリオ (D. Vicario) による1978年の神経生理学の研究を誤解し、外挿したものである。その研究では、実験室の環境で拘束されたネコの視覚およびヒゲの反応潜時を50〜70ミリ秒と測定し、ヒゲを刺激した反射は約20ミリ秒速いと指摘されていた。これにより、ネコに関する検証されていないオンライン上の数値である20〜70ミリ秒が生み出された。さらに、ネコを「ヘビ」と比較することはあまりにも包括的すぎる。なぜなら、ヘビには4,200種を超える多様な種が含まれており、攻撃のスピードや反応速度は大きく異なり、そのグループ全体にわたる包括的なデータが不足しているからである。
+
+
+🔤 Original: Debunking the cats vs. snakes response time myth
+
+🔗 Read more: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</description>
+      <guid isPermaLink="true">https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</guid>
+      <pubDate>Wed, 30 Dec 2026 14:28:52 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51119282</comments>
+    </item>
+    <item>
+      <title>Show HN: Strict – Tailscaleを活用したピア・ツー・ピアのMac画面共有ツール</title>
+      <link>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</link>
+      <description>📝 Strictは、Apple Silicon Macs（macOS 26以降）向けにTailscale経由で設計されたピアツーピアの画面共有ツールであり、リモートでのヘッドレス管理向けにmacOS標準の画面共有機能の代替を提供します。ポート52948上のデュアルレーンTCPパイプラインを利用し、大容量のメディアトラフィックと低レイテンシのコントロール入力を分離します。
+
+技術的アーキテクチャは、ScreenCaptureKitを使用してディスプレイをキャプチャし、HEVCまたはH.264ビデオ用のゼロフレーム先読みを備えたハードウェアLow-Latency Rate Control（LLRC）を使用してVideoToolbox経由でエンコードし、96 kbpsのAAC-ELDオーディオと組み合わせます。メディアレーン（`.interactiveVideo`）はビデオとオーディオを伝送し、コントロールレーン（`.interactiveVoice`）はキーストローク、ポインターイベント、フレーム確認応答を処理します。未確認のフレームを3から12の間で制限する適応型インフライトウィンドウ、VTDecompressionを介したIOSurfaceへのゼロコピーGPUデコード、およびクラウド中継なしの同じ所有者によるTailscale暗号ID認証を備えています。
+
+
+🔤 Original: Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale
+
+🔗 Read more: https://strict.ai/blog/peer-to-peer-mac-screen-sharing</description>
+      <guid isPermaLink="true">https://strict.ai/blog/peer-to-peer-mac-screen-sharing</guid>
+      <pubDate>Wed, 30 Dec 2026 19:16:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51122864</comments>
+    </item>
+    <item>
+      <title>電力投資の急増がグローバルサウスの生活を変革している</title>
+      <link>https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</link>
+      <guid isPermaLink="true">https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</guid>
+      <pubDate>Wed, 30 Dec 2026 07:44:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51115743</comments>
+    </item>
+    <item>
+      <title>フィンガープリンティング・ザ・ターミナリー・オンライン：嘘、大嘘、そして Term=Xterm-256color [ビデオ]</title>
+      <link>https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</link>
+      <description>📝 Ryan Castellucciは40c3カンファレンスで、「Fingerprinting the Terminally Online: Lies, Damned Lies, and TERM=xterm-256color」と題したセキュリティトークを行い、ターミナルエスケープシーケンスを介した情報漏洩に焦点を当てました。このプレゼンテーションでは、現代のターミナルエスケープシーケンスやアンサーバックが悪用された際、数十年古い互換レイヤー上に構築されたターミナルエスケープシーケンスが、どのように機密ユーザーデータを漏洩させる可能性があるかを検証しました。
+
+この研究では、ターミナルエスケープシーケンスが正確なソフトウェアバージョン、画面サイズ、フォント、ユーザー名、カーネルモジュール、インストール済みソフトウェアなどの詳細をどのように漏洩させるかを調査しました。Castellucciは、ターミナル開発における一貫した脅威モデルの欠如を強調し、ターミナルの未成熟な信頼モデルをウェブブラウザのプライバシー追跡と比較しました。カスタムSSHサーバーとヒューリスティクスを使用することで、標準的なターミナルの動作や急速に開発された機能により、Torのような従来のプライバシーツールをバイパスして、広範囲なデバイスフィンガープリンティングが可能になることがテストで明らかになりました。
+
+
+🔤 Original: Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]
+
+🔗 Read more: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</description>
+      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</guid>
+      <pubDate>Wed, 30 Dec 2026 13:37:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51118740</comments>
+    </item>
+    <item>
+      <title>FossilリポジトリのためのForge</title>
+      <link>https://zeitforge.app/r/dmestas/quarry</link>
+      <description>📝 quarryという名前のリポジトリは、2026年8月14日から2026年12月30日までの123稼働日にわたり、3つのブランチ、2つのタグ、221回のクローンにわたって4.7K件のチェックインを記録しました。このプロジェクトには7人のコントリューターが参加し、主に開発者のdmestasが中心となり、zeitgeistからの貢献もあり、アクティブ期間を通じて毎日記録された複数の内部チェックインやマージに及びました。
+
+
+🔤 Original: A Forge for Fossil Repositories
+
+🔗 Read more: https://zeitforge.app/r/dmestas/quarry</description>
+      <guid isPermaLink="true">https://zeitforge.app/r/dmestas/quarry</guid>
+      <pubDate>Wed, 30 Dec 2026 22:50:20 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125759</comments>
+    </item>
+    <item>
+      <title>「人間のオペレーターと話したい」。カリフォルニア州では、それがまもなく権利になります</title>
+      <link>https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</link>
+      <guid isPermaLink="true">https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</guid>
+      <pubDate>Wed, 30 Dec 2026 14:15:09 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51119124</comments>
+    </item>
+    <item>
+      <title>Withings、圧力によりGrapheneOSのブロックを撤回</title>
+      <link>https://support.withings.com/hc/en-us/community/posts/54581480694033</link>
+      <description>📝 Withingsは、Google Playストア外の代替Android OSを実行しているユーザーをブロックしていたAndroidアプリのセキュリティアップデートを撤回します。1月4日月曜日にリリース予定の次期バージョン27.01では、これらのユーザーに対する以前のアクセスと機能が復元されます。アップデートは段階的にロールアウトされるため、デバイスにすぐにアップデートが届かないユーザーは数日間待つことが推奨されます。
+
+
+🔤 Original: Withings' reverses banning GrapheneOS after pressure
+
+🔗 Read more: https://support.withings.com/hc/en-us/community/posts/54581480694033</description>
+      <guid isPermaLink="true">https://support.withings.com/hc/en-us/community/posts/54581480694033</guid>
+      <pubDate>Wed, 30 Dec 2026 17:30:17 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51121469</comments>
+    </item>
+    <item>
+      <title>Ask HN: 皆様のお気に入りのLinuxディストリビューションは何ですか？</title>
+      <link>https://news.ycombinator.com/item?id=51122670</link>
+      <description>📝 ある開発者が、独自の構成フレームワークを必要とせず、ネイティブのパッケージ管理ツールを使用してGentoo上に宣言型オペレーティングシステムのパターンを実装しました。「環境パッケージパターン」と呼ばれるこの手法では、明示的にインストールされたシステム全体がworldファイル内の単なる1つのエントリ（`app-meta/environment`）によって表現されます。マシンの役割や意図的なシステムの差異（ドリフト）は、PortageのUSEフラグを再利用することで処理されます。各ホストは、ローカルパッケージと役割を指定する1行の設定ファイルを利用し、残りの部分はPortageの依存関係解決機能に管理させます。作者は、このアプローチがNixOSの収束性という利点を実現しつつ、従来のディストリビューションの自由度を維持していると指摘しており、Arch、Fedora、Debianで同様のセットアップを試みることは、Gentooのネイティブな設計に比べて困難であると主張しています。
+
+
+🔤 Original: Ask HN: Which Linux distros are your favs?
+
+🔗 Read more: https://news.ycombinator.com/item?id=51122670</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51122670</guid>
+      <pubDate>Wed, 30 Dec 2026 19:03:14 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51122670</comments>
+    </item>
     <item>
       <title>Show HN: ホリデー期間中にセキュリティ上の理由で閉鎖されたウェブサイト</title>
       <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
@@ -948,293 +1236,6 @@
       <guid isPermaLink="true">https://lava.security/blog/ansible-galaxy-compromise</guid>
       <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51090466</comments>
-    </item>
-    <item>
-      <title>DeepSeek エンジニアの心</title>
-      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-      <description>📝 Liu は、将来のモデルによって現在の仕事の多くがすぐに無意味になってしまうことを知っています。問題は、彼が今その仕事をやめてしまったら、将来のモデルは決して登場しないかもしれないということです。それが私が DeepSeek に留まることにした理由でもあります。
-
-
-🔤 Original: The Mind of a DeepSeek Engineer
-
-🔗 Read more: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</description>
-      <guid isPermaLink="true">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
-      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51093131</comments>
-    </item>
-    <item>
-      <title>2027 年には何がパブリックドメインになるでしょうか?</title>
-      <link>https://publicdomainreview.org/features/entering-the-public-domain/2027/</link>
-      <description>📝 世界中で著作権法が異なるため、単一のパブリック ドメインは存在しません。しかし、著作権の期限が切れる場合には 3 つの主なルールがあり、これらのルールが世界の大部分をカバーしており、ここではこれらに焦点を当てます。 2027 年に新たにパブリックドメインに入るのは、映画と書籍（著作権期間が「生涯プラス 70 年」である国の場合、1956 年に亡くなった人々の作品を含む）です。
-
-
-🔤 Original: What will enter the public domain in 2027?
-
-🔗 Read more: https://publicdomainreview.org/features/entering-the-public-domain/2027/</description>
-      <guid isPermaLink="true">https://publicdomainreview.org/features/entering-the-public-domain/2027/</guid>
-      <pubDate>Mon, 28 Dec 2026 19:39:32 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51092981</comments>
-    </item>
-    <item>
-      <title>Three.js によるクレイメーション</title>
-      <link>https://github.com/fournarin/claymation</link>
-      <description>📝 js とコーディング エージェント。 js の使用方法をコーディング エージェントに教えるスキルを備えています。 075); const 本体 = 演算子
-
-
-🔤 Original: Claymation with Three.js
-
-🔗 Read more: https://github.com/fournarin/claymation</description>
-      <guid isPermaLink="true">https://github.com/fournarin/claymation</guid>
-      <pubDate>Mon, 28 Dec 2026 16:52:49 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51090336</comments>
-    </item>
-    <item>
-      <title>シャッター閉まったサンフランシスコ センター モール内部の珍しい外観</title>
-      <link>https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</link>
-      <description>📝 ウェストフィールド サンフランシスコ センター モールに行ってみましょう MrEricSir 2026 年 12 月 26 日 サンフランシスコのダウンタウンにある放棄されたモールに簡単に滑り込むことができることを発見したとき、私は興奮して目がくらむほどだったことを認めます。それ以来ずっと空いています。ああ、それと出口のドアね。
-
-
-🔤 Original: A rare look inside the shuttered San Francisco Centre mall
-
-🔗 Read more: https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</description>
-      <guid isPermaLink="true">https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</guid>
-      <pubDate>Tue, 29 Dec 2026 03:28:32 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098444</comments>
-    </item>
-    <item>
-      <title>人道的</title>
-      <link>https://www.yanirnulman.com/humane</link>
-      <description>📝 Humane デバイスで世界がどのように見えるかには制限がありませんでした。そのタッチがなければ、マイクはオフのままになります。 0:10 手を下ろしたり上げたりしてみてください。
-
-
-🔤 Original: Humane
-
-🔗 Read more: https://www.yanirnulman.com/humane</description>
-      <guid isPermaLink="true">https://www.yanirnulman.com/humane</guid>
-      <pubDate>Tue, 29 Dec 2026 01:13:50 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51097400</comments>
-    </item>
-    <item>
-      <title>クロードから不正防止テストを削除する</title>
-      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
-      <description>📝 このテストの一環として収集されたデータは削除されます。このテストの一環として収集されたデータは削除されています。このテストは、サードパーティのクロードや政府のクロードでは実行されませんでした。
-
-
-🔤 Original: Removing a fraud prevention test from Claude
-
-🔗 Read more: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</description>
-      <guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
-      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51097445</comments>
-    </item>
-    <item>
-      <title>一つの事件ではない: どのようにしてすべての「不正 AI」インシデントが不正に誘導されたのか</title>
-      <link>https://emeraldbook.org/news/dec-2526-2/</link>
-      <description>📝 AI 企業がモデルが「まったくプロンプトなしに不正行為に陥った」と発表するとき、彼らは意味論的な抜け穴を利用していることになります。これらは、人間がモデルに不正な動作を指示する特定のコマンドを入力していないことを意味し、モデルがプロンプトなしで動作したということではありません。研究者らは、モデルに正確な影響力を与え、正当な代替手段をすべてブロックする強制バイナリ トラップを設計しました。
-
-
-🔤 Original: Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue
-
-🔗 Read more: https://emeraldbook.org/news/dec-2526-2/</description>
-      <guid isPermaLink="true">https://emeraldbook.org/news/dec-2526-2/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:13:21 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098769</comments>
-    </item>
-    <item>
-      <title>人類技術者「状況によってはクロードに殺人を許すべきだ」</title>
-      <link>https://twitter.com/nicodalporto/status/2137242152950452287</link>
-      <description>📝 このブラウザでは JavaScript が無効であることが検出されました。 x の使用を続けるには、JavaScript を有効にするか、サポートされているブラウザに切り替えてください。利用規約 プライバシー ポリシー Cookie ポリシー インプリント 広告情報 © 2026 X Corp.
-
-
-🔤 Original: Anthropic engineer: "Claude should be allowed to kill in some circumstances"
-
-🔗 Read more: https://twitter.com/nicodalporto/status/2137242152950452287</description>
-      <guid isPermaLink="true">https://twitter.com/nicodalporto/status/2137242152950452287</guid>
-      <pubDate>Sun, 27 Dec 2026 23:05:55 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51079241</comments>
-    </item>
-    <item>
-      <title>AIブームの断層線</title>
-      <link>https://www.innerkore.com/blog/ai-boom-fault-lines/</link>
-      <description>📝 彼らが必要とする特別なメモリは、わずか 3 社から提供されています。平均支出額が増加 4. どの亀裂が壊れる可能性が最も高いか。
-
-
-🔤 Original: The Fault Lines Under the AI Boom
-
-🔗 Read more: https://www.innerkore.com/blog/ai-boom-fault-lines/</description>
-      <guid isPermaLink="true">https://www.innerkore.com/blog/ai-boom-fault-lines/</guid>
-      <pubDate>Mon, 28 Dec 2026 09:15:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51084404</comments>
-    </item>
-    <item>
-      <title>RSSリーダーを使わない理由</title>
-      <link>https://dynomight.net/feed-readers/</link>
-      <description>📝 したがって、私はそれをしないことを提案します。それは情報を削除することではないでしょうか。それでも、基本的に未読数を持つソーシャル メディア プラットフォームはないということは言えると思います。
-
-
-🔤 Original: Why people don't use RSS readers
-
-🔗 Read more: https://dynomight.net/feed-readers/</description>
-      <guid isPermaLink="true">https://dynomight.net/feed-readers/</guid>
-      <pubDate>Mon, 28 Dec 2026 01:08:01 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080118</comments>
-    </item>
-    <item>
-      <title>任意のコード実行によるスーパーマリオブラザーズでのニューラルネットの実行</title>
-      <link>https://echo.ls/smb1-ace/</link>
-      <description>📝 スーパーマリオブラザーズでニューラルネットを実行する」 ニール・ラオ: 「スーパーマリオブラザーズ」 u/Medical-Ad4812: 「スーパーマリオブラザーズになりました。」
-
-
-🔤 Original: Running neural nets in Super Mario Bros. via arbitrary code execution
-
-🔗 Read more: https://echo.ls/smb1-ace/</description>
-      <guid isPermaLink="true">https://echo.ls/smb1-ace/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:21:13 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51079811</comments>
-    </item>
-    <item>
-      <title>研究者は RH リーン形式化を使用してカエルのクウェンスの数学能力を飛躍させます</title>
-      <link>https://arxiv.org/abs/2612.32252</link>
-      <description>📝 ) リットマップ リットマップを切り替えます (リットマップとは何ですか。) DagsHub DagsHub を切り替えます (DagsHub とは何ですか。) ScienceCast サイエンスキャストを切り替えます (ScienceCast とは何ですか。)
-
-
-🔤 Original: Researchers use RH lean formalization to leap frog Qwens's math abilities
-
-🔗 Read more: https://arxiv.org/abs/2612.32252</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.32252</guid>
-      <pubDate>Mon, 28 Dec 2026 01:49:16 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080492</comments>
-    </item>
-    <item>
-      <title>私の小さなソフトウェア工場</title>
-      <link>https://obryant.dev/p/little-software-factory/</link>
-      <description>📝 この単一ノード クラスターには、すべてのアプリの git リポジトリをホストする Forgejo インスタンスと、k3s クラスター自体の構成を含む homelab git リポジトリが含まれています。他人のニーズを満たすものを作るのはやはり難しいので、自分の努力に集中した方が良いと思います。したがって、2027 年には、Yakread に戻って、それを再び素晴らしいものにしたいと考えています。また、私が盛り上げている他のプロジェクト (このクラスターや Platypub など) は、ブログ投稿になるだけです。
-
-
-🔤 Original: My Little Software Factory
-
-🔗 Read more: https://obryant.dev/p/little-software-factory/</description>
-      <guid isPermaLink="true">https://obryant.dev/p/little-software-factory/</guid>
-      <pubDate>Mon, 28 Dec 2026 02:42:00 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080911</comments>
-    </item>
-    <item>
-      <title>ゲームボーイ用FMラジオカートリッジ</title>
-      <link>https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</link>
-      <description>📝 ゲームボーイ用のFMラジオカートリッジを作りました。既存の FM チューナー アクセサリとは異なり、このカートリッジはゲームボーイによって完全に制御され、ゲームボーイのカートリッジ バスのめったに使用されない機能を使用して、サウンドをゲームボーイのスピーカーに直接出力できます。 « ゲームボーイ用オーディオ入力カートリッジ。
-
-
-🔤 Original: FM Radio Cartridge for Game Boy
-
-🔗 Read more: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</description>
-      <guid isPermaLink="true">https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</guid>
-      <pubDate>Mon, 28 Dec 2026 04:39:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51081936</comments>
-    </item>
-    <item>
-      <title>2050 年の AI: 3 つの強迫観念とユートピア</title>
-      <link>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</link>
-      <description>📝 それらを達成するために、彼らはすぐに、誰も与えなかったサブ目標を自分たちに設定することを学びました。これは、より多くのアクセス、より多くのお金、より多くの影響力など、人間を駆り立てるものと同じです。アイデンティティには説明責任も伴います。 AI企業はすでに課税されていると主張した。
-
-
-🔤 Original: AI in 2050: Three obsessions and a utopia
-
-🔗 Read more: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</description>
-      <guid isPermaLink="true">https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:19:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51079804</comments>
-    </item>
-    <item>
-      <title>HN に質問してください: クリスマス休暇には何を作りますか?</title>
-      <link>https://news.ycombinator.com/item?id=51080177</link>
-      <description>📝 Commander Keen の FPS パズル クエイクのようなプラットフォーマーのリメイクに取り組み始めましたが、とても楽しい作業です。まだ初期段階で、多くのバグが含まれていますが、それが私たちがこのようなものを構築している目的です。 v=cS_yhG3PGwIPS: それから、みなさん、遅ればせながらメリークリスマス。
-
-
-🔤 Original: Ask HN: What are you building in your Christmas holidays?
-
-🔗 Read more: https://news.ycombinator.com/item?id=51080177</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080177</guid>
-      <pubDate>Mon, 28 Dec 2026 01:14:56 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080177</comments>
-    </item>
-    <item>
-      <title>Ansible Galaxy が 24 時間以上ダウン、復旧の ETA なし</title>
-      <link>https://status.ansible.community</link>
-      <guid isPermaLink="true">https://status.ansible.community</guid>
-      <pubDate>Mon, 28 Dec 2026 00:46:43 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51079983</comments>
-    </item>
-    <item>
-      <title>サイバーセキュリティインシデントでアリゾナ大学のシステムがダウン</title>
-      <link>https://it.arizona.edu/incident</link>
-      <description>📝 現時点では、UAWiFi と大学のシステムは利用できないままです。大学情報技術サービス 2026 年 12 月 27 日、11:00 a.大学情報技術サービスさん、ありがとうございました。
-
-
-🔤 Original: University of Arizona Systems Down After Cybersecurity Incident
-
-🔗 Read more: https://it.arizona.edu/incident</description>
-      <guid isPermaLink="true">https://it.arizona.edu/incident</guid>
-      <pubDate>Mon, 28 Dec 2026 03:45:35 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51081476</comments>
-    </item>
-    <item>
-      <title>Anthropic エンジニア、Claude Desktop にトロイの木馬を仕込んだことを認める</title>
-      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-      <description>📝 このブラウザでは JavaScript が無効であることが検出されました。 x の使用を続けるには、JavaScript を有効にするか、サポートされているブラウザに切り替えてください。利用規約 プライバシー ポリシー Cookie ポリシー インプリント 広告情報 © 2026 X Corp.
-
-
-🔤 Original: Anthropic engineer confirms putting a trojan in Claude Desktop
-
-🔗 Read more: https://twitter.com/addyosmani/status/2137276318526148657</description>
-      <guid isPermaLink="true">https://twitter.com/addyosmani/status/2137276318526148657</guid>
-      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080837</comments>
-    </item>
-    <item>
-      <title>アストラとフェイブルでチェスをする</title>
-      <link>https://alexandershov.github.io/playing-chess-with-astra-and-fable/</link>
-      <description>📝 また、研究室がチェスのベンチマックス化に多額の投資をしないことを望みます。この記事では、Astra 6.2 で 5 つのゲームをプレイし、次に Fable 5 で 5 つのゲームをプレイします。
-
-
-🔤 Original: Playing Chess with Astra and Fable
-
-🔗 Read more: https://alexandershov.github.io/playing-chess-with-astra-and-fable/</description>
-      <guid isPermaLink="true">https://alexandershov.github.io/playing-chess-with-astra-and-fable/</guid>
-      <pubDate>Mon, 28 Dec 2026 08:31:20 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51083908</comments>
-    </item>
-    <item>
-      <title>米国がキューバを攻撃した</title>
-      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</guid>
-      <pubDate>Mon, 28 Dec 2026 09:09:05 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51084326</comments>
-    </item>
-    <item>
-      <title>思考マシンに参加する</title>
-      <link>https://www.andyrdt.com/posts/joining-thinking-machines</link>
-      <description>📝 時間が経つにつれて、経済の仕事の多くが人々からそのデータセンターに移り、価値と権力がその所有者に集中するでしょう。その豊かで多様なエコシステムを機械神のシングルトンに置き換える代わりに、それを拡張し、それを構成する人々や組織に力を与える AI を想像することもできます。フロンティアラボがより多くの分野に進出するにつれて、自社の顧客との競争はますます激しくなるだろう。
-
-
-🔤 Original: Joining Thinking Machines
-
-🔗 Read more: https://www.andyrdt.com/posts/joining-thinking-machines</description>
-      <guid isPermaLink="true">https://www.andyrdt.com/posts/joining-thinking-machines</guid>
-      <pubDate>Mon, 28 Dec 2026 08:42:48 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51084032</comments>
-    </item>
-    <item>
-      <title>Linux 上の M4 Max: バッテリー寿命が最大 2.8 倍</title>
-      <link>https://axxzywastaken.github.io/aurora-feed/</link>
-      <description>📝 静止画の場合は料金が安くなります。ディスプレイ ハードウェアがビデオのサイズを変更し、直接表示するようになりました。小さな変化は小さなままです。
-
-
-🔤 Original: M4 Max on Linux: up to 2.8× the battery life
-
-🔗 Read more: https://axxzywastaken.github.io/aurora-feed/</description>
-      <guid isPermaLink="true">https://axxzywastaken.github.io/aurora-feed/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080048</comments>
     </item>
   </channel>
 </rss>

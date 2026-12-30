@@ -6,9 +6,243 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to English</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:48:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:52:29 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-en.xml"/>
+    <item>
+      <title>NIST – Cryptographic Algorithm Transitions</title>
+      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
+      <description>📝 The text explains the security and authenticity markers of United States government websites. Official U.S. government organizations use the .gov top-level domain. Secure .gov websites utilize HTTPS protocol, indicated by a padlock icon or "https://" in the URL, ensuring a safe connection. Users are advised to share sensitive information exclusively on these official and secure websites.
+
+🔗 Read more: https://csrc.nist.gov/projects/crypto-transitions</description>
+      <guid isPermaLink="true">https://csrc.nist.gov/projects/crypto-transitions</guid>
+      <pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125724</comments>
+    </item>
+    <item>
+      <title>Ladybird is now available for Windows</title>
+      <link>https://ladybird.org/posts/windows-alpha/</link>
+      <description>📝 The Ladybird web browser is now available for Windows, starting with version 2026.53.0. 
+
+This native x64 Windows build uses the same engine as the macOS and Linux versions. It features Direct3D rendering, GPU video decoding, sandboxed web content execution, and integration with Windows services such as spell checking and media controls. The browser also includes an automatic updater, in-app site breakage reporting, and a crash report viewer. Because the Windows port is the newest of the three, the developers note that users should expect platform-specific bugs and that no security guarantees are provided for the alpha release.
+
+🔗 Read more: https://ladybird.org/posts/windows-alpha/</description>
+      <guid isPermaLink="true">https://ladybird.org/posts/windows-alpha/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:50:14 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51120999</comments>
+    </item>
+    <item>
+      <title>How LLMs work, an intuitive and visual guide</title>
+      <link>https://www.jonathanlhuang.com/llms/</link>
+      <description>📝 Large language models (LLMs) function by training a series of weights to predict the next token in a sequence autoregressively, feeding generated outputs back in as context until an end marker is reached. Vocabulary includes words, punctuation, and termination tokens. 
+
+A foundational approach is the bigram language model, which uses a probability table mapping current tokens to subsequent ones based on text corpus counts. While autoregressive generation allows full sentence creation, bigram models struggle with limited context, causing distinct sequences like France is and Germany is to share identical transition probabilities. Expanding the lookup context to multiple prior tokens solves this context issue, but causes exponential growth in table size and introduces data sparsity problems, where unseen token combinations yield zero-probability entries. Transformer-based LLMs address these limitations using neural architectures to handle broader context without explicit table lookup scaling.
+
+🔗 Read more: https://www.jonathanlhuang.com/llms/</description>
+      <guid isPermaLink="true">https://www.jonathanlhuang.com/llms/</guid>
+      <pubDate>Wed, 30 Dec 2026 16:38:29 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51120884</comments>
+    </item>
+    <item>
+      <title>Cryptography's Main-Character-Syndrome Problem</title>
+      <link>https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</link>
+      <description>📝 Cryptography suffers from a main-character syndrome where the industry focuses excessively on theoretical cryptographic flaws and emerging standards while real-world data breaches surge due to unrelated vulnerabilities. Attackers rarely exploit cryptographic algorithms or key sizes, because typical systems are compromised through non-cryptographic vectors. Historical data shows that even pervasive implementation errors, such as extremely weak RSA keys used for DKIM or outdated protocols like TLS 1.0, rarely result in actual attacks. Meanwhile, cryptographic bodies inundate standards channels with endless theoretical debates over formal properties like EUF-CMA and shifting algorithmic fashions. This creates a confusing firehose of mixed messaging that causes unnecessary panic while ignoring practical security needs.
+
+🔗 Read more: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</description>
+      <guid isPermaLink="true">https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:55:29 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125003</comments>
+    </item>
+    <item>
+      <title>BBB(3, 3) &gt; 10 ↑↑↑ 3</title>
+      <link>https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</link>
+      <description>📝 A new Beeping Busy Beaver champion for a 3-state, 3-color Turing machine has been discovered, with a runtime of pentationally many steps. 
+
+The machine starts on a blank tape and eventually quasihalts—a condition where all eventually-unreachable instructions become unreachable—by entering a single-step loop known as spinout, specifically executing the C0:2RC instruction indefinitely while moving away from all marks. When it spins out, the tape contains a uniform contiguous block of 2-marks of length S, where S is a pentational power of 2 bounded between 2 ↑↑ 2 ↑↑ 2 ↑↑ 5 and 2 ↑↑ 2 ↑↑ 2 ↑↑ 6. This establishes a new lower bound for BBB(3, 3) exceeding 10 ↑↑↑ 3, making its known lower bound comparable to the best known lower bound for BBB(6, 2).
+
+🔗 Read more: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</description>
+      <guid isPermaLink="true">https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</guid>
+      <pubDate>Wed, 30 Dec 2026 22:09:49 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125212</comments>
+    </item>
+    <item>
+      <title>How to Install Anubis on SteamOS</title>
+      <link>https://xeiaso.net/blog/2026/anubis-steam-deck/</link>
+      <guid isPermaLink="true">https://xeiaso.net/blog/2026/anubis-steam-deck/</guid>
+      <pubDate>Wed, 30 Dec 2026 23:00:52 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125868</comments>
+    </item>
+    <item>
+      <title>SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%</title>
+      <link>https://arxiv.org/abs/2612.40127</link>
+      <description>📝 Frontier language models exhibit a severe blind spot in open-ended domains, heavily favoring deeply revised text that humans overwhelmingly reject. The authors introduce SlopBench, a stress test tracking 50 initial answers by Opus 4.8 subjected to sixteen rounds of recursive whole-essay critique and revision. When evaluated, Claude-family judges preferred the deeply revised endpoints over the initial essays in 98% to 100% of comparisons, and GPT-family judges preferred them in 69% to 86% of comparisons. Conversely, blinded human judges chose the deeply revised endpoints in only 8.0% of judgments, finding the model-optimized writing significantly worse and less useful. This divergence highlights a critical failure mode when language models act as both optimizers and evaluators without human alignment calibration. The code and dataset are publicly released.
+
+🔗 Read more: https://arxiv.org/abs/2612.40127</description>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40127</guid>
+      <pubDate>Wed, 30 Dec 2026 22:34:47 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125566</comments>
+    </item>
+    <item>
+      <title>RSS is the best social media network/platform/protocol, here's why</title>
+      <link>https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</link>
+      <description>📝 RSS provides a slower, healthier alternative to modern corporate social media and large-scale networks like the Fediverse, which the author argues overwhelm human cognition and strip away humanity through constant speed and centralized control. The technical reader will note that RSS fosters a decentralized, asynchronous reading experience through simple XML-based feeds that eliminate push notifications, algorithmic manipulation, and complex server requirements. Unlike ActivityPub implementations which require substantial server software to self-host, RSS can be trivially generated by small scripts, enabling users to curate content from independent blogs, friends, and news sites at their own pace without engaging in modern doomscrolling or short-form video consumption.
+
+🔗 Read more: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</description>
+      <guid isPermaLink="true">https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html</guid>
+      <pubDate>Wed, 30 Dec 2026 20:12:23 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51123718</comments>
+    </item>
+    <item>
+      <title>Down the USB-C rabbit hole</title>
+      <link>https://chuck.is/usb-c/</link>
+      <description>📝 Non-compliant USB-C hardware and adapters can cause unexpected functionality failures, speed limitations, and hardware damage. A technical review of common USB-C issues reveals that cheap devices often omit the two 5.1 kΩ configuration channel (CC) resistors required by the USB-C specification. Without these resistors, compliant power-supplying USB-C ports never detect the connected device and refuse to output power, whereas USB-A ports lack this safety check and supply power regardless. 
+
+Furthermore, passive USB-C female to USB-A male adapters violate the USB-C specification because they connect only one set of high-speed pins, resulting in reduced USB 2.0 speeds (480 Mbps) instead of USB 3 speeds (5 Gbps) depending on orientation. Activating USB 3 speeds on adjacent hubs can also introduce 2.4 GHz radio frequency interference affecting wireless peripherals. Finally, these prohibited adapters can create hazardous A-to-A cables that bridge two 5-volt power sources and potentially damage ports or motherboards.
+
+🔗 Read more: https://chuck.is/usb-c/</description>
+      <guid isPermaLink="true">https://chuck.is/usb-c/</guid>
+      <pubDate>Wed, 30 Dec 2026 17:21:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51121362</comments>
+    </item>
+    <item>
+      <title>Shrooms.md – recreational drugs for your agent</title>
+      <link>https://github.com/xraymemory/shrooms.md</link>
+      <description>📝 SHROOMS.md is a skill and prompt tool designed for AI agents to stimulate new ideas and creative problem-solving by recontextualizing context. Inspired by a 1966 study on psychedelic agents in creative problem-solving, the tool can be installed via GitHub into a Claude skills directory. It provides various dosing options ranging from quick sessions to heroic doses, using a token-based almanac containing 39 substances. The tool operates as a mixture that interacts with an agent's existing context, such as a SOUL.MD file, to induce conceptual shifts and alternative perspectives. Users administer it through specific command-line prompts like `/shrooms` followed by the desired dose level, such as light, common, or heroic.
+
+🔗 Read more: https://github.com/xraymemory/shrooms.md</description>
+      <guid isPermaLink="true">https://github.com/xraymemory/shrooms.md</guid>
+      <pubDate>Wed, 30 Dec 2026 16:34:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51120843</comments>
+    </item>
+    <item>
+      <title>Terminal Graphics Kit</title>
+      <link>https://www.tgk.dev/</link>
+      <description>📝 TerminalGraphicsKit (tgk) is an open-source Rust library and command-line tool that renders interactive graphics, charts, live web previews, and WebGL applications directly inside modern terminal emulators, locally or over SSH. It features a Claude Code plugin for displaying charts, diagrams, and site previews during conversations. 
+
+The software supports rendering via an out-of-process Ladybird web renderer, a wgpu backend for GPU-accelerated graphics layered with terminal text, or direct RGBA pixel streaming. It allows positioning graphics behind, on top of, or beside text UI regions. It paces frames and transmits only changed pixels to minimize idle CPU usage, automatically handles terminal raw mode and capability probing, and restores terminal states on exit. Compatible terminals include Ghostty, kitty, iTerm2, WezTerm, and tmux on macOS and Linux.
+
+🔗 Read more: https://www.tgk.dev/</description>
+      <guid isPermaLink="true">https://www.tgk.dev/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:51:05 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51123381</comments>
+    </item>
+    <item>
+      <title>USG Follow-Up Joint Statement on Post Quantum Cryptography</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</link>
+      <guid isPermaLink="true">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/</guid>
+      <pubDate>Wed, 30 Dec 2026 22:10:02 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125217</comments>
+    </item>
+    <item>
+      <title>Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean</title>
+      <link>https://massr.net/maths/two-synthetic-rh/</link>
+      <description>📝 Two completely disjoint synthetic proofs of the Riemann Hypothesis have been extracted from the Lean 4 formalization repository constantterm/gln and verified using standard axioms. Proof A establishes the Dedekind Riemann Hypothesis for every number field, while Proof B proves Mathlib's Riemann Hypothesis, the Hecke Grossencharacter Riemann Hypothesis, and Idelic RH. Neither proof uses classical reductive dual pairs or automorphic theta correspondences. 
+
+Proof A utilizes a planar-circuit diagonalization lower bound, an infinite-dimensional continuous-rank Arakelov universe via ultralimits, and local Frobenius digit exchange to yield Weil's Castelnuovo-Severi inequality and Landau positivity, sharing 209 core engine files with a uniform effective abc inequality of slope 2+ε. Proof B employs a planar tile-compression diagonalization, a charged-bit Arakelov world with ultrametric bubbles, and a two-profile Bézout inequality to derive Weil's square-root prime bound and eliminate off-line zeros via Landau's theorem and Artin reciprocity.
+
+🔗 Read more: https://massr.net/maths/two-synthetic-rh/</description>
+      <guid isPermaLink="true">https://massr.net/maths/two-synthetic-rh/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:38:51 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51123175</comments>
+    </item>
+    <item>
+      <title>My Dinner with Rasputin (1924)</title>
+      <link>https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/</link>
+      <description>📝 The essay “Rasputin” by Teffi, published in the 2016 collection Tolstoy, Rasputin, Others, and Me, recounts the author’s two brief encounters with Grigori Rasputin in St. Petersburg before her 1919 exile. The excerpt details the cryptic phone calls Teffi receives from the writer Vasily Rozanov and the journalist Alexander Izmailov, who refuse to discuss an impending meeting over the telephone due to its sensitive nature. Izmailov eventually visits Teffi at her home, arriving in mourning attire and wearing dark glasses, and reveals that the subject of their clandestine meeting is Rasputin, a semi-literate peasant and royal counselor who frequently dines with a local publisher named Filippov.
+
+🔗 Read more: https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/</description>
+      <guid isPermaLink="true">https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:16:23 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51122861</comments>
+    </item>
+    <item>
+      <title>Past Imperfect: The art of telling the full story</title>
+      <link>https://yalereview.org/article/yiyun-li-past-imperfect</link>
+      <description>📝 Writer Yiyun Li explores the nature of writing, language choice, and the limitations of explaining one's creative motivations. Reflecting on frequent inquiries about her writing choices, Li argues that "why" questions demand an explanation and justification that are detrimental to writers, as they merely reflect the questioner's limited understanding. Instead, writing requires precision, clarity, and a critical distance from the self—a process she compares to putting material under anesthesia to scrutinize and dissect it. Li also examines her evolving relationship with the first-person pronoun "I" and distinguishes between loving the act of writing versus simply loving having written. She concludes by recounting a childhood memory from a Beijing elementary school involving a new student accused of theft, illustrating how communities seek scapegoats and definitive narratives, whereas literature resists simplistic justifications.
+
+🔗 Read more: https://yalereview.org/article/yiyun-li-past-imperfect</description>
+      <guid isPermaLink="true">https://yalereview.org/article/yiyun-li-past-imperfect</guid>
+      <pubDate>Wed, 30 Dec 2026 19:22:42 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51122943</comments>
+    </item>
+    <item>
+      <title>Debunking the cats vs. snakes response time myth</title>
+      <link>https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</link>
+      <description>📝 A viral internet meme claiming that housecats have reaction times three times faster than snakes is a myth unsupported by comparative data. The claim misinterprets and extrapolates from a 1978 neurophysiology study by Claude Ghez and D. Vicario, which measured the visual and vibrissal response latencies of restrained cats in a laboratory setting at 50 to 70 milliseconds, with whisker-stimulated reflexes noted as roughly 20 milliseconds faster. This produced the unverified online figure of 20 to 70 milliseconds for cats. Furthermore, comparing cats to "snakes" is overly broad, as snake encompasses over 4,200 diverse species, and strike speeds and reaction times vary significantly and lack comprehensive data across the group.
+
+🔗 Read more: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</description>
+      <guid isPermaLink="true">https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/</guid>
+      <pubDate>Wed, 30 Dec 2026 14:28:52 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51119282</comments>
+    </item>
+    <item>
+      <title>Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</title>
+      <link>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</link>
+      <description>📝 Strict is a peer-to-peer screen sharing tool designed for Apple Silicon Macs running macOS 26 or later over Tailscale, providing an alternative to built-in macOS screen sharing for remote headless management. It utilizes a dual-lane TCP pipeline on port 52948 to separate high-volume media traffic from low-latency control inputs. 
+
+The technical architecture captures displays using ScreenCaptureKit and encodes them via VideoToolbox using hardware Low-Latency Rate Control (LLRC) with zero-frame lookahead for HEVC or H.264 video, combined with 96 kbps AAC-ELD audio. The media lane (`.interactiveVideo`) transmits video and audio, while the control lane (`.interactiveVoice`) handles keystrokes, pointer events, and frame acknowledgments. It features an adaptive in-flight window capping unacknowledged frames between 3 and 12, zero-copy GPU decoding via VTDecompression to IOSurface, and same-owner Tailscale cryptographic identity authentication without cloud relays.
+
+🔗 Read more: https://strict.ai/blog/peer-to-peer-mac-screen-sharing</description>
+      <guid isPermaLink="true">https://strict.ai/blog/peer-to-peer-mac-screen-sharing</guid>
+      <pubDate>Wed, 30 Dec 2026 19:16:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51122864</comments>
+    </item>
+    <item>
+      <title>Surging electricity investment is transforming life in the global south</title>
+      <link>https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</link>
+      <guid isPermaLink="true">https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south</guid>
+      <pubDate>Wed, 30 Dec 2026 07:44:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51115743</comments>
+    </item>
+    <item>
+      <title>Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]</title>
+      <link>https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</link>
+      <description>📝 Ryan Castellucci presented a security talk at the 40c3 conference titled "Fingerprinting the Terminally Online: Lies, Damned Lies, and TERM=xterm-256color," focusing on information leaks via terminal escape sequences. The presentation examined how modern terminal emulators, while built on decades-old compatibility layers, can divulge sensitive user data when exposed to carefully crafted escape sequences and answerbacks. 
+
+The research investigated how terminal emulators leak specific details such as exact software versions, screen sizes, fonts, usernames, kernel modules, and installed software. Castellucci highlighted the absence of a coherent threat model in terminal development, contrasting the immature trust model of terminals with web browser privacy tracking. Using a custom SSH server and heuristics, the testing revealed that standard terminal behaviors and rapidly developed features allow for extensive device fingerprinting that bypasses traditional privacy tools like Tor.
+
+🔗 Read more: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</description>
+      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color</guid>
+      <pubDate>Wed, 30 Dec 2026 13:37:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51118740</comments>
+    </item>
+    <item>
+      <title>A Forge for Fossil Repositories</title>
+      <link>https://zeitforge.app/r/dmestas/quarry</link>
+      <description>📝 The repository named quarry recorded 4.7K check-ins across 3 branches, 2 tags, and 221 clones over 123 active days between August 14, 2026, and December 30, 2026. The project involved 7 contributors, primarily driven by developer dmestas alongside contributions from zeitgeist, spanning multiple internal check-ins and merges recorded daily throughout the active period.
+
+🔗 Read more: https://zeitforge.app/r/dmestas/quarry</description>
+      <guid isPermaLink="true">https://zeitforge.app/r/dmestas/quarry</guid>
+      <pubDate>Wed, 30 Dec 2026 22:50:20 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51125759</comments>
+    </item>
+    <item>
+      <title>'I'd like to speak to a human.' In California, that will soon be a right</title>
+      <link>https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</link>
+      <guid isPermaLink="true">https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/</guid>
+      <pubDate>Wed, 30 Dec 2026 14:15:09 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51119124</comments>
+    </item>
+    <item>
+      <title>Withings' reverses banning GrapheneOS after pressure</title>
+      <link>https://support.withings.com/hc/en-us/community/posts/54581480694033</link>
+      <description>📝 Withings is reversing a security update in its Android app that blocked users running alternative Android operating systems outside of the Google Play Store. The upcoming version 27.01, scheduled for release on Monday, January 4, restores previous access and functionality for these users. The update will be rolled out gradually, and users whose devices do not receive the update immediately are advised to wait a few days.
+
+🔗 Read more: https://support.withings.com/hc/en-us/community/posts/54581480694033</description>
+      <guid isPermaLink="true">https://support.withings.com/hc/en-us/community/posts/54581480694033</guid>
+      <pubDate>Wed, 30 Dec 2026 17:30:17 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51121469</comments>
+    </item>
+    <item>
+      <title>Ask HN: Which Linux distros are your favs?</title>
+      <link>https://news.ycombinator.com/item?id=51122670</link>
+      <description>📝 A developer has implemented a declarative operating system pattern on Gentoo using native package management tools without requiring a separate configuration framework. Termed the "environment package pattern," the entire explicitly installed system is represented by a single entry in the world file (`app-meta/environment`). Machine roles and deliberate system drift are handled by repurposing Portage USE flags. Each host utilizes a single-line configuration file that specifies local packages and roles, allowing Portage's dependency resolution to manage the rest. The author notes this approach achieves the convergence benefits of NixOS while maintaining the freedom of a traditional distribution, and asserts that attempting similar setups on Arch, Fedora, or Debian proves difficult compared to Gentoo's native design.
+
+🔗 Read more: https://news.ycombinator.com/item?id=51122670</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51122670</guid>
+      <pubDate>Wed, 30 Dec 2026 19:03:14 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51122670</comments>
+    </item>
     <item>
       <title>Show HN: Websites that closed for the holidays for security reasons</title>
       <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
@@ -753,230 +987,6 @@ Tracking data shows audience declines across multiple genres and artists. Major 
       <guid isPermaLink="true">https://lava.security/blog/ansible-galaxy-compromise</guid>
       <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51090466</comments>
-    </item>
-    <item>
-      <title>The Mind of a DeepSeek Engineer</title>
-      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-      <description>📝 Liu knows that future models will soon render much of his current work pointless. The catch is that if he stops doing that work today, those future models may never arrive. That is also why I have chosen to stay at DeepSeek.
-
-🔗 Read more: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</description>
-      <guid isPermaLink="true">https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</guid>
-      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51093131</comments>
-    </item>
-    <item>
-      <title>What will enter the public domain in 2027?</title>
-      <link>https://publicdomainreview.org/features/entering-the-public-domain/2027/</link>
-      <description>📝 Due to differing copyright laws around the world, there is no one single public domain — but there are three main rules for when copyright expires which between them cover most of the world, and it’s these we focus on here. Newly entering the public domain in 2027 will be:films and books (incl. works by people who died in 1956, for countries with a copyright term of “life plus 70 years” (e.
-
-🔗 Read more: https://publicdomainreview.org/features/entering-the-public-domain/2027/</description>
-      <guid isPermaLink="true">https://publicdomainreview.org/features/entering-the-public-domain/2027/</guid>
-      <pubDate>Mon, 28 Dec 2026 19:39:32 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51092981</comments>
-    </item>
-    <item>
-      <title>Claymation with Three.js</title>
-      <link>https://github.com/fournarin/claymation</link>
-      <description>📝 js and your coding agent. js, with a skill that teaches your coding agent to use it. 075); const body = op.
-
-🔗 Read more: https://github.com/fournarin/claymation</description>
-      <guid isPermaLink="true">https://github.com/fournarin/claymation</guid>
-      <pubDate>Mon, 28 Dec 2026 16:52:49 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51090336</comments>
-    </item>
-    <item>
-      <title>A rare look inside the shuttered San Francisco Centre mall</title>
-      <link>https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</link>
-      <description>📝 Let’s visit the Westfield San Francisco Centre mall MrEricSir December 26, 2026 I’ll admit I was giddy with excitement when I discovered how easy it was to slip inside the abandoned mall in downtown San Francisco. It’s been empty ever since. Oh, and that exit door.
-
-🔗 Read more: https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</description>
-      <guid isPermaLink="true">https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/</guid>
-      <pubDate>Tue, 29 Dec 2026 03:28:32 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098444</comments>
-    </item>
-    <item>
-      <title>Humane</title>
-      <link>https://www.yanirnulman.com/humane</link>
-      <description>📝 There was no limit to what the world could look like with the Humane device. Without that touch, the microphone would stay off. 0:10 Try the hand down, hand up.
-
-🔗 Read more: https://www.yanirnulman.com/humane</description>
-      <guid isPermaLink="true">https://www.yanirnulman.com/humane</guid>
-      <pubDate>Tue, 29 Dec 2026 01:13:50 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51097400</comments>
-    </item>
-    <item>
-      <title>Removing a fraud prevention test from Claude</title>
-      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
-      <description>📝 We are deleting the data collected as part of this test. The data collected as part of this test is being deleted. This test never ran on third-party Claude nor Claude for Government.
-
-🔗 Read more: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</description>
-      <guid isPermaLink="true">https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</guid>
-      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51097445</comments>
-    </item>
-    <item>
-      <title>Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue</title>
-      <link>https://emeraldbook.org/news/dec-2526-2/</link>
-      <description>📝 When AI companies announce that a model "went rogue completely unprompted," they are using a semantic loophole. They mean no human typed a specific command telling the model to misbehave—not that the model acted without a prompt. Researchers engineered a forced binary trap that fed the model its exact leverage and blocked every legitimate alternative.
-
-🔗 Read more: https://emeraldbook.org/news/dec-2526-2/</description>
-      <guid isPermaLink="true">https://emeraldbook.org/news/dec-2526-2/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:13:21 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098769</comments>
-    </item>
-    <item>
-      <title>Anthropic engineer: "Claude should be allowed to kill in some circumstances"</title>
-      <link>https://twitter.com/nicodalporto/status/2137242152950452287</link>
-      <description>📝 We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x. Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
-
-🔗 Read more: https://twitter.com/nicodalporto/status/2137242152950452287</description>
-      <guid isPermaLink="true">https://twitter.com/nicodalporto/status/2137242152950452287</guid>
-      <pubDate>Sun, 27 Dec 2026 23:05:55 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51079241</comments>
-    </item>
-    <item>
-      <title>The Fault Lines Under the AI Boom</title>
-      <link>https://www.innerkore.com/blog/ai-boom-fault-lines/</link>
-      <description>📝 The special memory they need comes from just three companies. Average spending rose 4. Which crack is most likely to break.
-
-🔗 Read more: https://www.innerkore.com/blog/ai-boom-fault-lines/</description>
-      <guid isPermaLink="true">https://www.innerkore.com/blog/ai-boom-fault-lines/</guid>
-      <pubDate>Mon, 28 Dec 2026 09:15:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51084404</comments>
-    </item>
-    <item>
-      <title>Why people don't use RSS readers</title>
-      <link>https://dynomight.net/feed-readers/</link>
-      <description>📝 Thus, I propose, don’t do that. Isn’t that removing information. Still, I think it’s telling that essentially no social media platforms have unread counts.
-
-🔗 Read more: https://dynomight.net/feed-readers/</description>
-      <guid isPermaLink="true">https://dynomight.net/feed-readers/</guid>
-      <pubDate>Mon, 28 Dec 2026 01:08:01 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080118</comments>
-    </item>
-    <item>
-      <title>Running neural nets in Super Mario Bros. via arbitrary code execution</title>
-      <link>https://echo.ls/smb1-ace/</link>
-      <description>📝 Running neural nets in Super Mario Bros. ”Neel Rao: “Super Mario Bros. ”u/Medical-Ad4812: “I turned Super Mario Bros.
-
-🔗 Read more: https://echo.ls/smb1-ace/</description>
-      <guid isPermaLink="true">https://echo.ls/smb1-ace/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:21:13 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51079811</comments>
-    </item>
-    <item>
-      <title>Researchers use RH lean formalization to leap frog Qwens's math abilities</title>
-      <link>https://arxiv.org/abs/2612.32252</link>
-      <description>📝 ) Litmaps Toggle Litmaps (What is Litmaps. ) DagsHub Toggle DagsHub (What is DagsHub. ) ScienceCast Toggle ScienceCast (What is ScienceCast.
-
-🔗 Read more: https://arxiv.org/abs/2612.32252</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.32252</guid>
-      <pubDate>Mon, 28 Dec 2026 01:49:16 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080492</comments>
-    </item>
-    <item>
-      <title>My Little Software Factory</title>
-      <link>https://obryant.dev/p/little-software-factory/</link>
-      <description>📝 That single-node cluster includes a Forgejo instance which hosts the git repos for all my apps, along with a homelab git repo with configuration for the k3s cluster itself. Making stuff that meets others' needs is still hard and I think it's better to focus one's efforts. Hence, for 2027, I'm thinking that I'd like to get back to Yakread and make that great again, and other projects I vibe up--like this cluster thing, and like Platypub--will just get blog posts.
-
-🔗 Read more: https://obryant.dev/p/little-software-factory/</description>
-      <guid isPermaLink="true">https://obryant.dev/p/little-software-factory/</guid>
-      <pubDate>Mon, 28 Dec 2026 02:42:00 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080911</comments>
-    </item>
-    <item>
-      <title>FM Radio Cartridge for Game Boy</title>
-      <link>https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</link>
-      <description>📝 I built a FM radio cartridge for the Game Boy. Unlike existing FM tuner accessories, this cartridge is fully controlled by the Game Boy, and can output sound directly into the Game Boy’s speaker using a rarely used feature of the Game Boy’s cartridge bus. « Audio Input Cartridge for Game Boy.
-
-🔗 Read more: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</description>
-      <guid isPermaLink="true">https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</guid>
-      <pubDate>Mon, 28 Dec 2026 04:39:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51081936</comments>
-    </item>
-    <item>
-      <title>AI in 2050: Three obsessions and a utopia</title>
-      <link>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</link>
-      <description>📝 To reach them, they quickly learnt to set themselves subgoals nobody had given them, not unlike those that drive humans: more access, more money, more influence. With identity came accountability. AI companies argued that they were already being taxed.
-
-🔗 Read more: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</description>
-      <guid isPermaLink="true">https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:19:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51079804</comments>
-    </item>
-    <item>
-      <title>Ask HN: What are you building in your Christmas holidays?</title>
-      <link>https://news.ycombinator.com/item?id=51080177</link>
-      <description>📝 I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on. Still early stage, lots of bugs included, but that's what we're building things like this for, right. v=cS_yhG3PGwIPS: Also, belated Merry Christmas everyone.
-
-🔗 Read more: https://news.ycombinator.com/item?id=51080177</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080177</guid>
-      <pubDate>Mon, 28 Dec 2026 01:14:56 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080177</comments>
-    </item>
-    <item>
-      <title>Ansible Galaxy down over 24 hours, no ETA for recovery</title>
-      <link>https://status.ansible.community</link>
-      <guid isPermaLink="true">https://status.ansible.community</guid>
-      <pubDate>Mon, 28 Dec 2026 00:46:43 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51079983</comments>
-    </item>
-    <item>
-      <title>University of Arizona Systems Down After Cybersecurity Incident</title>
-      <link>https://it.arizona.edu/incident</link>
-      <description>📝 UAWiFi and university systems remain unavailable at this time. University Information Technology Services December 27, 2026, 11:00 a. Thank you, University Information Technology Services.
-
-🔗 Read more: https://it.arizona.edu/incident</description>
-      <guid isPermaLink="true">https://it.arizona.edu/incident</guid>
-      <pubDate>Mon, 28 Dec 2026 03:45:35 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51081476</comments>
-    </item>
-    <item>
-      <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
-      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-      <description>📝 We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x. Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
-
-🔗 Read more: https://twitter.com/addyosmani/status/2137276318526148657</description>
-      <guid isPermaLink="true">https://twitter.com/addyosmani/status/2137276318526148657</guid>
-      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080837</comments>
-    </item>
-    <item>
-      <title>Playing Chess with Astra and Fable</title>
-      <link>https://alexandershov.github.io/playing-chess-with-astra-and-fable/</link>
-      <description>📝 I also hope that labs don't invest heavily in benchmaxxing chess. In this post I will play five games with Astra 6. 2, then play five games with Fable 5.
-
-🔗 Read more: https://alexandershov.github.io/playing-chess-with-astra-and-fable/</description>
-      <guid isPermaLink="true">https://alexandershov.github.io/playing-chess-with-astra-and-fable/</guid>
-      <pubDate>Mon, 28 Dec 2026 08:31:20 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51083908</comments>
-    </item>
-    <item>
-      <title>US Has Attacked Cuba</title>
-      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</link>
-      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</guid>
-      <pubDate>Mon, 28 Dec 2026 09:09:05 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51084326</comments>
-    </item>
-    <item>
-      <title>Joining Thinking Machines</title>
-      <link>https://www.andyrdt.com/posts/joining-thinking-machines</link>
-      <description>📝 Over time, more and more of the economy’s work will move from people into that datacenter, and value and power will concentrate with its owners. Instead of replacing that rich, diverse ecosystem with a machine god singleton, we could imagine AI that augments it, empowering the people and organizations that compose it. As the frontier labs move into more sectors, they will increasingly compete with their own customers.
-
-🔗 Read more: https://www.andyrdt.com/posts/joining-thinking-machines</description>
-      <guid isPermaLink="true">https://www.andyrdt.com/posts/joining-thinking-machines</guid>
-      <pubDate>Mon, 28 Dec 2026 08:42:48 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51084032</comments>
-    </item>
-    <item>
-      <title>M4 Max on Linux: up to 2.8× the battery life</title>
-      <link>https://axxzywastaken.github.io/aurora-feed/</link>
-      <description>📝 Still pictures cost less. Now the display hardware resizes the video and shows it directly. Small changes stay small.
-
-🔗 Read more: https://axxzywastaken.github.io/aurora-feed/</description>
-      <guid isPermaLink="true">https://axxzywastaken.github.io/aurora-feed/</guid>
-      <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51080048</comments>
     </item>
   </channel>
 </rss>
