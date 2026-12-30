@@ -34,6 +34,9 @@ from src.utils import (
 
 logger = logging.getLogger(__name__)
 
+# Used when config.yaml has no output.feed_items
+DEFAULT_FEED_ITEMS = 100
+
 
 class HNRSSTranslator:
     """Main orchestrator for the HN RSS translation pipeline."""
@@ -273,7 +276,7 @@ class HNRSSTranslator:
 
     def _select_items_to_process(self, new_items: List[Dict], pending_items: List[Dict]) -> List[Dict]:
         """
-        Limit a run to max_items, which also limits every feed to max_items.
+        Limit the items processed in a run to max_items.
 
         Held items get at least half of the slots, oldest first, so a steady flow
         of new items cannot delay them until they expire. New items over the limit
@@ -315,6 +318,7 @@ class HNRSSTranslator:
             List of processed items
         """
         processed_items = []
+        run_at = datetime.now().isoformat()
 
         for i, item in enumerate(items, 1):
             try:
@@ -405,6 +409,7 @@ class HNRSSTranslator:
                     'summary': summary,
                     'translations': translations,
                     'original_title': item['title'],
+                    'run_at': run_at,
                     'processed_at': datetime.now().isoformat()
                 }
 
@@ -464,7 +469,8 @@ class HNRSSTranslator:
         Get recent items from cache for RSS generation.
 
         Returns:
-            List of cached processed items, sorted by processed_at (newest first)
+            List of up to output.feed_items cached items: newest run first, and in
+            processing order (new items in source feed order, then held items) within a run
         """
         cached_items = []
 
@@ -472,22 +478,25 @@ class HNRSSTranslator:
             if isinstance(value, dict) and 'translations' in value:
                 cached_items.append(value)
 
-        # Sort by processed_at (newest first)
+        # The items of a run share run_at, and the sort is stable, so they keep the
+        # insertion order of the cache. Items cached by earlier versions have no run_at.
         cached_items.sort(
-            key=lambda x: x.get('processed_at', ''),
+            key=lambda x: x.get('run_at') or x.get('processed_at', ''),
             reverse=True
         )
 
-        # Limit to max_items from config
-        max_items = self.config['filtering']['max_items']
-        return cached_items[:max_items]
+        return cached_items[:self._feed_items_limit()]
+
+    def _feed_items_limit(self) -> int:
+        """Return the maximum number of items in each feed."""
+        return self.config['output'].get('feed_items', DEFAULT_FEED_ITEMS)
 
     def _organize_items_by_language(self, items: List[Dict]) -> Dict[str, List[Dict]]:
         """
         Organize items by language for feed generation.
 
-        Every feed is filled with recent cached items up to max_items, so a reader
-        that does not poll between two runs does not miss items.
+        Every feed is filled with recent cached items up to output.feed_items, so a
+        reader that skips some runs still gets their items while they fit in the feed.
 
         Args:
             items: List of items processed in this run
@@ -497,7 +506,7 @@ class HNRSSTranslator:
         """
         items_by_language = {}
         cached_items = self._get_cached_items()
-        max_items = self.config['filtering']['max_items']
+        feed_items_limit = self._feed_items_limit()
 
         for lang_config in self.config['translation']['target_languages']:
             lang_code = lang_config['code']
@@ -506,7 +515,7 @@ class HNRSSTranslator:
             seen_guids = set()
 
             for item in items + cached_items:
-                if len(lang_items) >= max_items:
+                if len(lang_items) >= feed_items_limit:
                     break
                 if lang_code in item.get('translations', {}) and item['guid'] not in seen_guids:
                     seen_guids.add(item['guid'])

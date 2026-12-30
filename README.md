@@ -78,13 +78,14 @@ translation:
       feed_name: "rss-ko.xml"
 
 filtering:
-  max_items: 30  # Items processed per run, and items in each feed
+  max_items: 30  # Items processed per run (limits GitHub Actions runtime)
   max_age_hours: 24
   skip_jobs: false  # Filter out job postings
 
 output:
   base_url: "https://USERNAME.github.io/hn-summary-and-translate"
-  keep_days: 7
+  feed_items: 100  # Items in each feed: new items, then recent cached items. Keep it at or above max_items
+  keep_days: 7  # Older items leave the cache and the feeds
   generate_index: true
 ```
 
