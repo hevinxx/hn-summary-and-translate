@@ -85,6 +85,8 @@ This repository and its forks are public. When you change provider code:
 - Read keys only with `get_api_key()`. Never add a key field to `config.yaml`
 - Never log or raise a response body, request headers, or a chained `requests` exception
 - Keep `allow_redirects=False`, and keep each key bound to its provider's fixed host in `PROVIDERS`
+- Count a 400 or 403 as a problem with one text until 3 different texts are rejected without a success in between. Other 4xx errors except 429 stop the run's requests at once
+- Pass the shared `TimeBudget` to every `LLMClient`, so LLM requests stop before the workflow's 30-minute limit
 - For a new provider, add its variable to `KEY_ENV_VARS`, `PROVIDERS`, `.env.example`, `README.md`, and the "Run RSS translator" step only
 
 ### Model Caching Strategy
@@ -148,7 +150,7 @@ The workflow in `.github/workflows/update-rss.yml` handles:
 
 Key environment variables set by the workflow:
 - `GITHUB_TOKEN`: Auto-provided for Pages deployment
-- Do not set `TRANSFORMERS_CACHE` to a path with `~`: `~` is not expanded and model loading fails. The default `~/.cache/huggingface` is what the workflow caches
+- Do not set `TRANSFORMERS_CACHE` to a path with `~`: `~` is not expanded and model loading fails. The workflow caches `~/.cache/huggingface/hub/models--*`, inside the default directory
 
 ## Testing Strategy
 

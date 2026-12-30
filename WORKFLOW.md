@@ -357,7 +357,7 @@ jobs:
     - name: Cache Hugging Face models
       uses: actions/cache@v3
       with:
-        path: ~/.cache/huggingface
+        path: ~/.cache/huggingface/hub/models--*
         key: ${{ runner.os }}-huggingface-bart-${{ hashFiles('requirements.txt') }}
         restore-keys: |
           ${{ runner.os }}-huggingface-bart-
