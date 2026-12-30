@@ -60,7 +60,9 @@ class HNRSSTranslator:
         )
         self.model_cache = ModelCache(cache_dir='cache')
         self.rate_limiter = RateLimiter(calls_per_second=2.0)
-        self.llm_budget = TimeBudget()
+        self.llm_budget = TimeBudget(
+            requests_per_minute=(self.config.get('llm') or {}).get('requests_per_minute')
+        )
 
         # Initialize components (lazy loading)
         self.fetcher = None

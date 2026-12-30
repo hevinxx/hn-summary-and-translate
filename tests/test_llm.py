@@ -239,10 +239,34 @@ def test_key_in_config_is_rejected(config):
 
 
 def test_repository_config_is_valid():
-    """The default configuration works without a key."""
+    """The published configuration has supported providers and no key."""
     config = load_config(str(ROOT / 'config.yaml'))
-    assert config['summarization']['provider'] == 'local'
-    assert config['translation']['provider'] == 'google'
+    for section in ('summarization', 'translation'):
+        LLMClient(config[section]['provider'], config[section]['model'])
+
+
+def test_requests_per_minute_is_shared(monkeypatch):
+    """Summaries and translations together keep the interval, retries included."""
+    clock = [1000.0]
+    sent = []
+    monkeypatch.setattr('src.llm.time.monotonic', lambda: clock[0])
+    monkeypatch.setattr('src.llm.time.sleep', lambda s: clock.__setitem__(0, clock[0] + s))
+    results = [chat('a'), response(status=429, headers={'Retry-After': '1'}), chat('b'), chat('c')]
+    monkeypatch.setattr('src.llm.requests.post',
+                        lambda *_, **__: sent.append(clock[0]) or results.pop(0))
+    budget = TimeBudget(seconds=14, requests_per_minute=15)
+    first, second = (LLMClient('gemini', 'm', budget=budget) for _ in range(2))
+    first.complete('s', 't')
+    second.complete('s', 't')
+    first.complete('s', 't')
+    assert [t - sent[0] for t in sent] == [0, 4, 8, 12]
+    assert budget.spent == 12
+    with pytest.raises(LLMError, match='time limit') as error:
+        second.complete('s', 't')
+    assert error.value.stops_run
+
+    with pytest.raises(ValueError):
+        TimeBudget(requests_per_minute=0)
 
 
 def test_logs_are_redacted():
