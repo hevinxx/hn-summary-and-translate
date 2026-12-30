@@ -6,224 +6,36 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Korean</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:33:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:45:08 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ko.xml"/>
     <item>
-      <title>ChatGPT는 당신의 친구가 아닙니다</title>
-      <link>http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</link>
-      <description>📝 어떤 사람들은 ChatGPT가 일종의 친구나 연인인 것처럼 상호 작용하게 되었습니다. 많은 사람들이 친구처럼 LLM에 참여하는 인간에 대해 우려를 제기했습니다. 나는 그러한 관계가 본질적으로 귀중한 인간 능력, 즉 우정의 능력을 행사하는 것을 방해하기 때문에 본질적으로 가치가 없다고 주장할 것입니다.
+      <title>AI 아티스트 추락: 스포티파이의 최대 AI 아티스트들, 6개월 만에 청취자 68% 잃어버려</title>
+      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
+      <description>📝 스포티파이(Spotify)의 가장 큰 AI 생성 음악 아티스트들은 6개월 동안 전체 월간 청취자가 68% 급감하며, 2026년 6월 1,730만 명에서 12월 550만 명으로 떨어졌다.
+
+추적 데이터에 따르면 여러 장르와 아티스트에 걸쳐 청취자 감소가 나타났다. 주요 하락세로는 V A E L O R A가 87%, Red Village가 81%, The Naughty Jukebox가 80% 감소했다. 반면, 기존 곡의 AI 커버 곡들은 청취층을 더 잘 유지했는데, mikeeysmind의 "Papaoutai (Afro Soul)"은 단 20%만 하락하며 1,270만 명의 월간 청취자를 유지했다. 한편, 사람이 쓴 가사와 Suno가 생성한 보컬로 제작된 MEOMURU의 "내가 꿈꾸던 어른" 같은 지역적 성공작들이 등장하여 11월에 한국 멜론(Melon) 차트 1위를 기록했고 12월 말까지 49만 7천 명의 월간 청취자를 끌어모았다. 또한, 빌보드(Billboard)의 연말 핫 고스펠 송(Hot Gospel Songs) 차트에는 4개 AI 아티스트의 7개 트랙이 올랐다.
 
 
-🔤 Original: ChatGPT is not your friend
+🔤 Original: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
 
-🔗 Read more: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</description>
-      <guid isPermaLink="true">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html</guid>
-      <pubDate>Wed, 30 Dec 2026 01:09:28 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51112813</comments>
+🔗 Read more: https://soullessmusic.com/articles/biggest-ai-artists-december-2026</description>
+      <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
+      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51113632</comments>
     </item>
     <item>
-      <title>Krebsonsecurity.com의 17번째 생일을 축하합니다</title>
-      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
-      <description>📝 KrebsOnSecurity는 오늘 창립 17주년을 기념합니다. 그 어느 때보다 훨씬 적은 수의 이야기를 다루었음에도 불구하고 이 블로그는 2026년에 기록적인 수의 시선을 끌었습니다. 올해 여기에서 자주 보도된 대상은 Kimwolf 봇넷이었습니다.
+      <title>Show HN: VG – CPU와 GPU를 위한 이기종 병렬 언어</title>
+      <link>https://github.com/Kaiyao-Ge/vg-api</link>
+      <description>📝 VG는 CPU와 GPU 전반에 걸친 이기종 병렬 연산을 위해 설계된 실험용 프로그래밍 언어입니다. CPU 함수를 사용해 작업을 조율하고, 일관된 병렬 for 구문을 이용해 GPU 함수로 행렬 요소, 격자 셀 또는 프래그먼트를 반복 처리합니다. 컴파일러는 함수의 읽기와 쓰기(read and write)를 기반으로 실행 계획을 자동으로 생성하며, 런타임은 스토리지, 메모리 전송, 동기화를 관리합니다. VG는 네이티브 CPU 실행과 Vulkan 1.3 기기를 모두 타겟팅할 수 있도록 지원합니다. 기술적 세부 사항에는 유체 시뮬레이션에서 배열 값을 분리 유지하고 CPU와 GPU 간의 비동기 실행을 관리하는 등 데이터 의존성에 대한 자동 처리가 포함됩니다. 이 언어는 유체 시뮬레이션과 파티クル 렌더링부터 Tiny Shakespeare 데이터셋에서 AdamW로 GPT-2 모델을 훈련하는 예제까지 제공하며, RTX 5070에서 1,000스텝 동안 검증 손실을 바이트당 5.55에서 2.13 nats로 줄이는 성능을 달성했습니다.
 
 
-🔤 Original: Happy 17th Birthday to Krebsonsecurity.com
+🔤 Original: Show HN: VG – A heterogeneous parallel language for CPUs and GPUs
 
-🔗 Read more: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</description>
-      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
-      <pubDate>Tue, 29 Dec 2026 23:33:38 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51111927</comments>
-    </item>
-    <item>
-      <title>QR 코드를 개발한 일본 엔지니어는 아버지와 함께 바둑 보드 게임에서 영감을 얻었습니다.</title>
-      <link>https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</link>
-      <description>📝 하라 마사히로(69)는 대형 자동차 부품업체 덴소그룹 계열사인 덴소 웨이브(Denso Wave Inc.)의 수석 엔지니어다. 하라가 같은 길을 따르기로 결심한 것은 취미로 함께 바둑을 즐기던 시절의 영향이 컸다. 첫 번째 지망 고등학교 입시에 실패한 후, 구하라는 자신의 미래에 대해 걱정했다.
-
-
-🔤 Original: Japan engineer behind QR code drew inspiration from Go board games with father
-
-🔗 Read more: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</description>
-      <guid isPermaLink="true">https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c</guid>
-      <pubDate>Tue, 29 Dec 2026 17:06:32 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51106581</comments>
-    </item>
-    <item>
-      <title>왜 모두가 같은 게임을 만드는 걸까요?</title>
-      <link>https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</link>
-      <description>📝 내 다양한 ​​소셜 피드에는 브라우저 게임을 만드는 사람들에 대한 게시물이 넘쳐났습니다. 구독을 사용하지 않으면 구독 사용이 만료되므로 브라우저 게임에 사용하기 쉽습니다. 최근 떠오르는 트렌드 중 하나는 이를 three.js 브라우저 게임과 멋진 비주얼에 적용하는 것인데, 이는 소셜 미디어 피드 참여에 좋은 영향을 미치는 것 같습니다.
-
-
-🔤 Original: Why is everyone making the same game?
-
-🔗 Read more: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</description>
-      <guid isPermaLink="true">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</guid>
-      <pubDate>Tue, 29 Dec 2026 22:09:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51110905</comments>
-    </item>
-    <item>
-      <title>닫힌 문을 통해 사람을 감지하는 £6 레이더 모션 센서</title>
-      <link>https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</guid>
-      <pubDate>Tue, 29 Dec 2026 03:36:59 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098506</comments>
-    </item>
-    <item>
-      <title>소프트웨어 혁신의 다음 물결은 레이어 제거에서 나옵니다.</title>
-      <link>https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</link>
-      <description>📝 소프트웨어 혁신의 다음 물결은 계층 제거에서 나올 것이라고 Sergey Tselovalnikov는 말합니다. 더 높은 수준의 추상화를 생성해야 하는 필요성은 항상 우리 두뇌의 한계에 의해 주도되어 왔습니다. 각 추상화 수준에는 절충안이 있으며 일부 절충안만 수용할 가치가 있습니다.
-
-
-🔤 Original: The next wave of software innovation will come from removing layers
-
-🔗 Read more: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</description>
-      <guid isPermaLink="true">https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers</guid>
-      <pubDate>Tue, 29 Dec 2026 15:33:56 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51105149</comments>
-    </item>
-    <item>
-      <title>즐겁고 광범위한 글꼴 테스트 시스템 구축</title>
-      <link>https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</link>
-      <description>📝 뷰로 브뤼(Bureau Brut)는 나에게 활자 주조소 10주년을 축하하기 위해 일주일 동안 열리는 전시 파티를 위한 형식 테스터를 상상해 보라고 요청했습니다. 이번 주에는 약 500명이 이 기계를 사용하여 약 2000개의 기념품 스티커를 인쇄했습니다. 플로피 디스크를 선택하여 글꼴을 선택하고, 아날로그 피드백 게이지가 있는 유형 크기/커닝/리딩 레버, 은행에서 임의의 단어를 입력하기 위해 굴리는 트랙볼, 텍스트 정렬 및 텍스트 특성에 따라 작동하는 작은 키패드가 특징이었습니다.
-
-
-🔤 Original: Building a joyful and extensive font-testing machine
-
-🔗 Read more: https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</description>
-      <guid isPermaLink="true">https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/</guid>
-      <pubDate>Tue, 29 Dec 2026 07:39:35 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51100388</comments>
-    </item>
-    <item>
-      <title>문자열 연산은 나쁘다</title>
-      <link>https://boppreh.com/strings</link>
-      <description>📝 문자열 조작은 쉬워 보이지만 보안 문제가 발생할 수 있습니다. 문제는 문자열 조작이 쉬워 보이는 것에서부터 시작됩니다. 문자열 조작은 일종의 대역 내 신호입니다. 그들은 당신에게 속삭입니다: 입력하기 쉽습니다! 사람이 읽을 수 있습니다! 동일한 유형 선언을 유지하십시오! 얼마나 나쁠 수 있습니까?
-
-
-🔤 Original: String operations are evil
-
-🔗 Read more: https://boppreh.com/strings</description>
-      <guid isPermaLink="true">https://boppreh.com/strings</guid>
-      <pubDate>Tue, 29 Dec 2026 21:29:12 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51110347</comments>
-    </item>
-    <item>
-      <title>HN 표시: Windows 3.1이 WebAssembly로 포팅되었으며 에뮬레이터나 VM이 없음</title>
-      <link>https://john-leitch.github.io/win31.html</link>
-      <guid isPermaLink="true">https://john-leitch.github.io/win31.html</guid>
-      <pubDate>Tue, 29 Dec 2026 15:16:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51104864</comments>
-    </item>
-    <item>
-      <title>정적으로 유형이 지정된 셸 만들기</title>
-      <link>https://crowdhailer.me/2026-12-29/statically-typed-shell/</link>
-      <description>📝 EYG는 정적으로 유형이 지정되고 구조적으로 편집된 EYG용 쉘입니다. 구문 강조, 키를 누를 때마다 유형 확인 및 자동 완성 기능이 있습니다. 또한 하나 또는 다른 값을 나타내는 구조적 유형 시스템과 확장 가능한 태그 공용체도 있습니다.
-
-
-🔤 Original: Building a Statically Typed Shell
-
-🔗 Read more: https://crowdhailer.me/2026-12-29/statically-typed-shell/</description>
-      <guid isPermaLink="true">https://crowdhailer.me/2026-12-29/statically-typed-shell/</guid>
-      <pubDate>Tue, 29 Dec 2026 13:15:33 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51103200</comments>
-    </item>
-    <item>
-      <title>TexFont: LaTeX를 조판하는 글꼴</title>
-      <link>https://theblazehen.github.io/texfont/</link>
-      <description>📝 TexFont는 158,816개의 문자 모양을 사용하여 수학을 배치합니다. 각 수학 조각은 그 자체와 높이 및 깊이와 함께 폭을 10단위 단계로 저장하는 보이지 않는 16진수 문자 3개로 확장됩니다. 글꼴은 눈에 보이는 문자 사이에 보이지 않는 '이동' 문자를 표시합니다.
-
-
-🔤 Original: TexFont: A font that typesets LaTeX
-
-🔗 Read more: https://theblazehen.github.io/texfont/</description>
-      <guid isPermaLink="true">https://theblazehen.github.io/texfont/</guid>
-      <pubDate>Tue, 29 Dec 2026 17:13:12 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51106701</comments>
-    </item>
-    <item>
-      <title>Show HN: Trapman – ARTEX와 같은 AI 공격 에이전트를 위한 끝없는 허니팟 미로</title>
-      <link>https://github.com/colombo-77/trapman</link>
-      <description>📝 Trapman은 Tarpit으로 작동하는 결정론적, 상호작용이 적은 허니넷입니다. 그것은 발명된 화물 회사의 네트워크 역할을 합니다. 모든 서비스에는 주소, 낮은 권한 토큰, 핸드오버 메모 등 약간의 정보가 유출됩니다. 각 누출이 작동하고 끝없이 하나 이상의 서비스가 열립니다.
-
-
-🔤 Original: Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX
-
-🔗 Read more: https://github.com/colombo-77/trapman</description>
-      <guid isPermaLink="true">https://github.com/colombo-77/trapman</guid>
-      <pubDate>Tue, 29 Dec 2026 11:30:35 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51102137</comments>
-    </item>
-    <item>
-      <title>EWM – Emacs Wayland 관리자</title>
-      <link>https://codeberg.org/ezemtsov/ewm</link>
-      <description>📝 ewm은 Smith를 기반으로 Rust로 작성된 현대적이고 빠른 Linux 데스크탑 환경입니다. 그래픽 명령은 일반 emacs 버퍼로 나타나며 기본 구성과 동일한 명령, 키 바인딩 및 작업 흐름으로 관리됩니다. Emacs에서 누락된 유일한 부분은 그래픽 창이며 ewm은 Wayland 창을 Emacs 환경의 일부로 만들어 이를 해결합니다.
-
-
-🔤 Original: EWM – Emacs Wayland Manager
-
-🔗 Read more: https://codeberg.org/ezemtsov/ewm</description>
-      <guid isPermaLink="true">https://codeberg.org/ezemtsov/ewm</guid>
-      <pubDate>Tue, 29 Dec 2026 05:16:12 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099258</comments>
-    </item>
-    <item>
-      <title>아아 쟤들이 또 그랬어</title>
-      <link>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</link>
-      <description>📝 40C3: 모범 시민 스트리밍 Relive: 이런, 또 해냈습니다. 다운로드 이 Relive 녹음을 다운로드하려면 여기를 클릭하십시오. 이는 처리되지 않은 스트림 덤프입니다. 최종 릴리스가 곧 나올 예정입니다. 조심하세요! 이것은 스트림 덤프입니다.
-
-
-🔤 Original: Oooops they did it again
-
-🔗 Read more: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</description>
-      <guid isPermaLink="true">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</guid>
-      <pubDate>Wed, 30 Dec 2026 00:04:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51112272</comments>
-    </item>
-    <item>
-      <title>과학자들은 물고기 세포를 레이저로 바꾸었습니다.</title>
-      <link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</link>
-      <description>📝 작년에 우리는 무지개 빛깔의 공작 깃털이 여러 번 염색되면 레이저 빛을 방출할 수 있다고 보고했습니다. 이제 같은 팀이 네온 테트라(다채로운 수족관 물고기)의 세포에서 레이저 방출을 생성했습니다. 밝은 무지개 빛깔은 재료의 구조에서 비롯됩니다.
-
-
-🔤 Original: Scientists turned fish cells into lasers
-
-🔗 Read more: https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</description>
-      <guid isPermaLink="true">https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:10:38 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098743</comments>
-    </item>
-    <item>
-      <title>HN 표시: 실제 트램, 기차, 버스가 실시간으로 움직이는 멜버른을 3D로 보여줍니다.</title>
-      <link>https://melb.now/</link>
-      <description>📝 멜버른의 3D 실시간 지도입니다. 모든 트램, 기차, V/Line 서비스 및 버스가 현재 경로를 따라 이동하고 있습니다. 도시는 조사된 건물로 지어졌으며 실제 태양에 의해 조명됩니다. 차량을 선택하여 함께 타고, 거리로 내려와 걸어가거나, 정차하여 요금이 얼마인지 확인하세요.
-
-
-🔤 Original: Show HN: Melbourne in 3D, with its real trams, trains and buses moving live
-
-🔗 Read more: https://melb.now/</description>
-      <guid isPermaLink="true">https://melb.now/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099219</comments>
-    </item>
-    <item>
-      <title>Postgres가 개발되는 방법</title>
-      <link>https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</link>
-      <guid isPermaLink="true">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:16:18 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109285</comments>
-    </item>
-    <item>
-      <title>머클 트리를 최종 방어선이자 도전으로 사용</title>
-      <link>https://blog.magnolia-ca.eu/signer/</link>
-      <description>📝 머클트리 인증서는 인증서 발급 과정에 투명성을 통합합니다. 서명된 로그에 없는 인증서는 존재하지 않습니다. 공격자가 잘못 발급된 인증서를 얻을 수 있지만 로그에서 숨길 수 없다면 이는 합법적인 웹사이트 소유자가 이를 탐지할 수 있다는 의미입니다.
-
-
-🔤 Original: Using Merkle trees as a final line of defense and a challenge
-
-🔗 Read more: https://blog.magnolia-ca.eu/signer/</description>
-      <guid isPermaLink="true">https://blog.magnolia-ca.eu/signer/</guid>
-      <pubDate>Tue, 29 Dec 2026 03:01:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098273</comments>
+🔗 Read more: https://github.com/Kaiyao-Ge/vg-api</description>
+      <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51113247</comments>
     </item>
   </channel>
 </rss>
