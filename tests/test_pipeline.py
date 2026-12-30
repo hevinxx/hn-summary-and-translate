@@ -252,6 +252,118 @@ def test_llm_providers(run, tmp_path, monkeypatch):
     assert run.requests == 0
 
 
+class FakeLLM:
+    """Answers the HTTP requests of both LLM providers and simulates the time they take."""
+
+    def __init__(self, tmp_path, monkeypatch):
+        monkeypatch.setenv('GITHUB_ACTIONS', 'true')
+        monkeypatch.setenv('ANTHROPIC_API_KEY', 'anthropic-key-123')
+        monkeypatch.setenv('OPENAI_API_KEY', 'openai-key-123')
+        _select_llm(tmp_path)
+        self.now = 0
+        self.seconds = 0  # Duration of a request
+        self.reject = lambda provider, text: None  # Returns an HTTP status or an exception
+        self.summaries = self.translations = 0
+        monkeypatch.setattr('src.llm.time', Mock(monotonic=lambda: self.now, sleep=self.sleep))
+        monkeypatch.setattr('src.llm.requests.post', self.post)
+
+    def sleep(self, seconds):
+        """Advance the clock."""
+        self.now += seconds
+
+    def post(self, url, json, **_):  # pylint: disable=redefined-outer-name
+        """Count the request and return a response."""
+        self.sleep(self.seconds)
+        provider = 'anthropic' if 'anthropic' in url else 'openai'
+        if provider == 'anthropic':
+            self.summaries += 1
+        else:
+            self.translations += 1
+        text = json['messages'][-1]['content']
+        failure = self.reject(provider, text)
+        if isinstance(failure, Exception):
+            raise failure
+        if failure:
+            return Mock(status_code=failure, headers={}, text='response body')
+        answer = f'{provider}({text})'
+        return Mock(status_code=200, json=lambda: {
+            'stop_reason': 'end_turn', 'content': [{'type': 'text', 'text': answer}],
+            'choices': [{'finish_reason': 'stop', 'message': {'content': answer}}]})
+
+
+@pytest.fixture
+def llm(run, tmp_path, monkeypatch):  # pylint: disable=unused-argument
+    """Select LLM providers for both steps and fake their HTTP responses."""
+    return FakeLLM(tmp_path, monkeypatch)
+
+
+def _pending(tmp_path):
+    return set(json.loads((tmp_path / 'cache/pending_items.json').read_text()))
+
+
+def test_llm_rejects_every_request(run, llm, tmp_path, capsys):
+    """An invalid key that returns 400 stops the requests and shows warnings."""
+    run(['seed'])
+    llm.summaries = llm.translations = 0
+    llm.reject = lambda *_: 400
+    feeds = run('abcde')
+    assert llm.summaries == 3
+    assert llm.translations == 5  # item a: 2 texts x 2 languages, then the title of item b
+    assert feeds['ko'] == ['openai(Title seed)']
+    assert len(_pending(tmp_path)) == 5
+    output = capsys.readouterr().out
+    assert '::warning title=Summarization failed::anthropic returned HTTP 400' in output
+    assert '::warning title=Translation failed::' in output
+    assert 'openai returned HTTP 400' in output
+    assert 'response body' not in output
+
+
+@pytest.mark.parametrize('status', [400, 403])
+def test_llm_rejects_one_item(run, llm, tmp_path, capsys, status):
+    """An item rejected in every language does not stop the others."""
+    llm.reject = lambda _, text: status if text.endswith('b') else None
+    feeds = run('abcd')
+    assert feeds['ko'] == feeds['ja'] == [f'openai(Title {n})' for n in 'acd']
+    assert (llm.summaries, llm.translations) == (4, 16)
+    assert _pending(tmp_path) == {'https://example.com/b'}
+    assert '::warning' not in capsys.readouterr().out
+
+
+def test_llm_stops_at_the_time_budget(run, llm, tmp_path, capsys):
+    """Summaries and translations share 15 minutes; held items are not summarized again."""
+    llm.seconds = 60
+    feeds = run('abcde')
+    # 5 requests of 1 minute per item
+    assert feeds['ko'] == feeds['ja'] == [f'openai(Title {n})' for n in 'abc']
+    assert (llm.summaries, llm.translations) == (3, 12)
+    assert len(_pending(tmp_path)) == 2
+    output = capsys.readouterr().out
+    assert '::warning title=Summarization failed::anthropic reached the time limit' in output
+    assert '::warning title=Translation stopped::openai reached the time limit' in output
+
+    feeds = run('')
+    assert feeds['ko'][:2] == ['openai(Title d)', 'openai(Title e)']
+    assert (llm.summaries, llm.translations) == (3, 20)
+    assert not _pending(tmp_path)
+
+
+def test_slow_summaries_leave_time_for_translation(run, llm, tmp_path):
+    """An outage of the summarization provider does not stop translation."""
+
+    def reject(provider, _):
+        if provider == 'openai':
+            return None
+        llm.sleep(60)
+        return requests.ReadTimeout('timed out')
+
+    llm.seconds = 1
+    llm.reject = reject
+    feeds = run('abcde')
+    assert feeds['ko'] == feeds['ja'] == [f'openai(Title {n})' for n in 'abcde']
+    assert not _pending(tmp_path)
+    assert llm.now < 15 * 60
+
+
 def test_missing_key_uses_free_providers(run, tmp_path, monkeypatch, capsys):
     """A fork without the secret still publishes, and the run shows a warning."""
     monkeypatch.setenv('GITHUB_ACTIONS', 'true')

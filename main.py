@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 # Import our modules
 from src.credentials import MissingKeyError, remove_files_with_secrets
 from src.fetcher import RSSFetcher
-from src.llm import PROVIDERS as LLM_PROVIDERS, LLMClient, LLMSummarizer
+from src.llm import PROVIDERS as LLM_PROVIDERS, LLMClient, LLMSummarizer, TimeBudget
 from src.scraper import batch_scrape
 from src.summarizer import Summarizer, LightweightSummarizer
 from src.translator import TranslatorWithCache
@@ -60,6 +60,7 @@ class HNRSSTranslator:
         )
         self.model_cache = ModelCache(cache_dir='cache')
         self.rate_limiter = RateLimiter(calls_per_second=2.0)
+        self.llm_budget = TimeBudget()
 
         # Initialize components (lazy loading)
         self.fetcher = None
@@ -99,7 +100,8 @@ class HNRSSTranslator:
                 target_languages=target_languages,
                 provider=translation['provider'],
                 model=translation.get('model'),
-                base_url=translation.get('base_url')
+                base_url=translation.get('base_url'),
+                budget=self.llm_budget
             )
         except MissingKeyError as e:
             self._warn('API key missing', f"{e}; translating with the free provider 'google'")
@@ -122,7 +124,10 @@ class HNRSSTranslator:
         if provider not in LLM_PROVIDERS:
             raise ValueError(f"Summarization provider {provider} not supported")
         try:
-            client = LLMClient(provider, settings.get('model'), settings.get('base_url'))
+            # Half of the time stays available for translation, so a slow or failing
+            # summarization provider cannot stop it. Summaries are 1 of 3 or more requests.
+            client = LLMClient(provider, settings.get('model'), settings.get('base_url'),
+                               self.llm_budget, budget_share=0.5)
         except MissingKeyError as e:
             self._warn('API key missing', f"{e}; summarizing with the free local model")
             return self._create_local_summarizer()
@@ -423,7 +428,7 @@ class HNRSSTranslator:
         return processed_items
 
     def _report_translation_failures(self):
-        """Warn when every translation request failed; the affected items are held."""
+        """Warn when every request failed or an LLM error stopped them; affected items are held."""
         attempts = self.translator.attempt_count
         failures = self.translator.failure_count
         if attempts == 0:
@@ -432,11 +437,16 @@ class HNRSSTranslator:
         skipped = self.translator.skipped_count
         logger.info(f"Translation requests: {attempts - failures}/{attempts} succeeded, "
                     f"{skipped} skipped after the provider blocked requests")
+        reason = self.translator.stop_error
         if failures == attempts:
             message = (f"All {attempts} translation requests failed "
                        f"({skipped} more skipped after the provider blocked requests); "
                        "new items are held until translation succeeds")
-            self._warn('Translation failed', message)
+            self._warn('Translation failed', f"{message}. Reason: {reason}" if reason else message)
+        elif reason:
+            self._warn('Translation stopped',
+                       f"{reason}; skipped {skipped} translation requests, "
+                       "the affected items are held for the next run")
 
     def _get_cached_items(self) -> List[Dict]:
         """

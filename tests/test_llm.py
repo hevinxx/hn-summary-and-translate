@@ -20,7 +20,7 @@ from src.credentials import (
     remove_files_with_secrets
 )
 from src.llm import (
-    PROVIDERS, LLMClient, LLMError, LLMSummarizer, UnusableOutputError
+    PROVIDERS, LLMClient, LLMError, LLMSummarizer, TimeBudget, UnusableOutputError
 )
 from src.translator import MultiTranslator
 from src.utils import load_config
@@ -84,7 +84,8 @@ def test_unusable_output_is_an_error(post, result):
 
 
 @pytest.mark.parametrize('status,calls,stops', [
-    (400, 1, False), (401, 1, True), (404, 1, True), (307, 1, True), (429, 4, False), (503, 4, False),
+    (400, 1, False), (403, 1, False), (401, 1, True), (402, 1, True), (404, 1, True),
+    (307, 1, True), (429, 4, False), (503, 4, False),
 ])
 @patch('src.llm.requests.post')
 def test_http_errors(post, status, calls, stops):
@@ -113,6 +114,56 @@ def test_retries_are_bounded(post):
     with pytest.raises(LLMError) as error:
         LLMClient('openai', 'm').complete('system', 'text')
     assert error.value.stops_run
+
+
+@patch('src.llm.requests.post')
+def test_rejected_texts_stop_the_run(post):
+    """Only 3 different texts rejected since the last success stop the requests."""
+    client = LLMClient('openai', 'm')
+
+    def stops(text, status):
+        post.return_value = response(status=status)
+        with pytest.raises(LLMError) as error:
+            client.complete('system', text)
+        assert KEY not in str(error.value)
+        return error.value.stops_run
+
+    assert not any(stops(text, 403) for text in ['title', 'summary'] * 3)
+    post.return_value = chat('answer')
+    client.complete('system', 'accepted')
+    assert [stops(text, status) for text, status in [('a', 400), ('b', 403), ('c', 400)]] == [
+        False, False, True]
+
+
+@patch('src.llm.requests.post')
+def test_time_budget(post, monkeypatch):
+    """Clients share the budget, and a retry that does not fit in it is not awaited."""
+    clock = Mock()
+    clock.monotonic.return_value = 0
+
+    def wait(seconds):
+        clock.monotonic.return_value += seconds
+
+    def fail(*_, **__):
+        wait(40)
+        return response(status=503)
+
+    clock.sleep.side_effect = wait
+    monkeypatch.setattr('src.llm.time', clock)
+    post.side_effect = fail
+    budget = TimeBudget(100)
+    # 40 + 5 + 40 seconds, and the wait of 10 seconds still fits; the third request exceeds 100
+    with pytest.raises(LLMError, match='HTTP 503.*time limit') as error:
+        LLMClient('openai', 'm', budget=budget).complete('system', 'text')
+    assert error.value.stops_run
+    assert post.call_count == 3
+    assert [call.args[0] for call in clock.sleep.call_args_list] == [5, 10]
+    assert budget.spent == 135
+
+    with pytest.raises(LLMError, match='time limit') as error:
+        LLMClient('gemini', 'm', budget=budget).complete('system', 'text')
+    assert error.value.stops_run
+    assert post.call_count == 3
 
 
 def test_redirect_does_not_forward_the_key(monkeypatch):

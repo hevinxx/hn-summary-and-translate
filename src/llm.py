@@ -63,6 +63,20 @@ def _check_base_url(base_url: Optional[str]) -> str:
     return base_url.rstrip('/')
 
 
+class TimeBudget:
+    """
+    Seconds that all clients of a run may spend on requests and retry waits.
+
+    The workflow is cancelled after 30 minutes, which would lose every result.
+    """
+
+    DEFAULT_SECONDS = 15 * 60
+
+    def __init__(self, seconds: float = DEFAULT_SECONDS):
+        self.seconds = seconds
+        self.spent = 0.0
+
+
 class LLMClient:
     """Sends one prompt at a time to the configured provider."""
 
@@ -71,8 +85,12 @@ class LLMClient:
     MAX_RETRIES = 3           # Per request
     MAX_RETRIES_PER_RUN = 10  # Bounds the added runtime during a long outage
     MAX_WAIT = 60             # Seconds; a longer Retry-After means an exhausted quota
+    # Different texts rejected with 400 or 403 since the last success. One item sends
+    # at most 2 texts per client (title and summary), so one item cannot reach 3.
+    MAX_REJECTED_TEXTS = 3
 
-    def __init__(self, provider: str, model: str, base_url: str = None):
+    def __init__(self, provider: str, model: str, base_url: str = None,
+                 budget: TimeBudget = None, budget_share: float = 1.0):
         """
         Initialize the client.
 
@@ -80,6 +98,8 @@ class LLMClient:
             provider: A name in PROVIDERS
             model: Model ID as documented by the provider
             base_url: Server URL, for provider 'custom' only
+            budget: Time budget shared with the other clients of the run
+            budget_share: Part of the budget that this client may use
         """
         if not model:
             raise ValueError(f"Provider '{provider}' requires a model")
@@ -91,6 +111,10 @@ class LLMClient:
         self.model = model
         self.base_url = settings.base_url or _check_base_url(base_url)
         self.retry_count = 0
+        self.budget = budget or TimeBudget()
+        self.max_seconds = self.budget.seconds * budget_share
+        self.seconds_spent = 0.0
+        self._rejected_texts = set()
         self._key = get_api_key(settings.key_env)
         if not self._key and urlsplit(self.base_url).hostname not in LOCAL_HOSTS:
             raise MissingKeyError(f"{settings.key_env} is not set")
@@ -134,11 +158,23 @@ class LLMClient:
             return {'x-api-key': self._key, 'anthropic-version': '2026-10-21'}
         return {'Authorization': f'Bearer {self._key}'} if self._key else {}
 
+    def _spend(self, seconds: float):
+        self.seconds_spent += seconds
+        self.budget.spent += seconds
+
+    def _budget_allows(self, wait: float = 0.0) -> bool:
+        """Return True if a request can still be sent after waiting."""
+        return (self.seconds_spent + wait < self.max_seconds
+                and self.budget.spent + wait < self.budget.seconds)
+
     def _post(self, path: str, body: Dict) -> Dict:
         """POST with retries for 429, 5xx, timeouts and connection errors."""
+        if not self._budget_allows():
+            raise LLMError(f"{self.provider} reached the time limit for LLM requests", stops_run=True)
         attempt = 0
         while True:
             retry_after = None
+            started = time.monotonic()
             try:
                 response = requests.post(
                     self.base_url + path,
@@ -154,25 +190,36 @@ class LLMClient:
             else:
                 status = response.status_code
                 if status == 200:
+                    self._rejected_texts.clear()
                     try:
                         return response.json()
                     except ValueError:
                         raise LLMError(f"{self.provider} returned invalid JSON") from None
                 error = f"{self.provider} returned HTTP {status} for model {self.model}"
+                if status in (400, 403):
+                    # One text can cause these (moderation), but so can an invalid key
+                    # (Gemini) or a spending limit (Anthropic)
+                    self._rejected_texts.add(body['messages'][-1]['content'])
+                    raise LLMError(
+                        error, stops_run=len(self._rejected_texts) >= self.MAX_REJECTED_TEXTS)
                 if status != 429 and status < 500:
-                    # 400 can be caused by one text; the others affect every request
-                    raise LLMError(error, stops_run=status != 400)
+                    raise LLMError(error, stops_run=True)  # Affects every request
                 retry_after = response.headers.get('Retry-After')
+            finally:
+                self._spend(time.monotonic() - started)
 
             delay = self._retry_delay(attempt, retry_after)
             if self.retry_count >= self.MAX_RETRIES_PER_RUN or delay > self.MAX_WAIT:
                 raise LLMError(error, stops_run=True)
             if attempt >= self.MAX_RETRIES:
                 raise LLMError(error)
+            if not self._budget_allows(delay):
+                raise LLMError(f"{error}; reached the time limit for LLM requests", stops_run=True)
             attempt += 1
             self.retry_count += 1
             logger.warning(f"{error}, retrying in {delay:.0f}s")
             time.sleep(delay)
+            self._spend(delay)
 
     @staticmethod
     def _retry_delay(attempt: int, retry_after: Optional[str]) -> float:

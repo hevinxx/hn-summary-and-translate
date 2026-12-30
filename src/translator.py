@@ -13,7 +13,7 @@ from deep_translator.exceptions import (
     TooManyRequests
 )
 
-from src.llm import PROVIDERS as LLM_PROVIDERS, LLMClient, LLMError, LLMTranslator
+from src.llm import PROVIDERS as LLM_PROVIDERS, LLMClient, LLMError, LLMTranslator, TimeBudget
 
 logger = logging.getLogger(__name__)
 
@@ -80,7 +80,8 @@ class MultiTranslator:
                  provider: str = 'google',
                  source_language: str = 'en',
                  model: str = None,
-                 base_url: str = None):
+                 base_url: str = None,
+                 budget: TimeBudget = None):
         """
         Initialize multi-language translator.
 
@@ -90,10 +91,12 @@ class MultiTranslator:
             source_language: Source language code
             model: Model ID, for LLM providers only
             base_url: Server URL, for the 'custom' LLM provider only
+            budget: Time budget shared with the summarizer, for LLM providers only
         """
         self.provider = provider
         self.model = model
         self.base_url = base_url
+        self.budget = budget
         self.source_language = source_language
         self.target_languages = self._normalize_language_codes(target_languages)
         self.translators = {}
@@ -102,6 +105,7 @@ class MultiTranslator:
         self.retry_count = 0
         # Set by the first 429 or LLM account error; later requests are skipped, not sent
         self.rate_limited = False
+        self.stop_error = None  # The LLM error that set rate_limited
         self.skipped_count = 0
         self._initialize_translators()
 
@@ -117,7 +121,7 @@ class MultiTranslator:
     def _initialize_translators(self):
         """Initialize translator instances for each language."""
         if self.provider in LLM_PROVIDERS:
-            client = LLMClient(self.provider, self.model, self.base_url)
+            client = LLMClient(self.provider, self.model, self.base_url, self.budget)
             for lang in self.target_languages:
                 self.translators[lang] = LLMTranslator(
                     client, self.source_language, lang,
@@ -166,7 +170,7 @@ class MultiTranslator:
     @staticmethod
     def _is_rate_limit(error: Exception) -> bool:
         """Return True for HTTP 429, which each provider raises differently."""
-        if isinstance(error, LLMError):  # also an invalid key, no credit or an unknown model
+        if isinstance(error, LLMError):  # also an invalid key, no credit or no time left
             return error.stops_run
         if isinstance(error, requests.HTTPError):  # google
             return error.response is not None and error.response.status_code == 429
@@ -251,6 +255,8 @@ class MultiTranslator:
             logger.error(f"Translation error for {target_lang}: {e}")
             if self._is_rate_limit(e):
                 self.rate_limited = True
+                if isinstance(e, LLMError):
+                    self.stop_error = str(e)
                 logger.warning("Provider blocks further requests, skipping the remaining translation requests")
             return text
 
