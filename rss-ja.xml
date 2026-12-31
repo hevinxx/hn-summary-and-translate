@@ -6,9 +6,201 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Japanese</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:12:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:03:47 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ja.xml"/>
+    <item>
+      <title>Claude Sift Beacon Evidence</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <description>📝 Claude Desktopアプリから抽出されたmacOSキャッシュファイルにより、サードパーティ製不正対策トラッカーのSift Scienceが、ファーストパーティのCNAMEクローキングを用いて平文のプライベートチャットタイトル、アカウントUUID、およびハードウェアフィンガープリントを受信していることが明らかになった。
+
+`~/Library/Application Support/Claude/Cache/Cache_Data`から取得した未加工のChromium Simple Cacheファイルの技術分析によると、Siftは`s-cdn.anthropic.com`経由で`hexagon-cdn.com`にルーティングされる形で読み込まれている。キャプチャされたHTTP/200ビーコンレスポンスでは、1x1 GIFのリクエストによって、チャットタイトル（機密性の高いユーザーのクエリを含む）、チャットURL、セッション識別子（ui、uu、S）、およびFingerprintJS2を含むバンドルされたスクリプトから派生した約75個のブラウザおよびハードウェアフィンガープリントパラメータが送信されていることが示された。メッセージ本文は調査対象のビーコンから除外されていたものの、このデータは、Anthropicが公開するサブプロセッサーによる不正検出という名目のもと、ユーザーの身元を特定の会話トピックに直接結びつけている。
+
+🔗 Read more: https://github.com/DavidBellamy/claude-sift-beacon-evidence</description>
+      <guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
+      <pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130170</comments>
+    </item>
+    <item>
+      <title>HNの皆さん、あけましておめでとうございます！</title>
+      <link>https://news.ycombinator.com/item?id=51130763</link>
+      <description>📝 44歳の会社員で2人の子供を持つ父親である筆者は、困難を極めた2026年を乗り越えて行動様式を再構築したのち、2027年に向けて個人的な探求、リスクテイキング、そして音楽制作へと軸足を移そうとしています。著者はYouTubeやSoundCloudで新しく制作した音楽へのリンクを共有し、サウンドデザインとクリエイティブな充実感を優先させることの重要性を強調しています。その他の振り返りとして、ニッチなオンラインコミュニティフォーラムの構築、AIに関する懸念がありながらもフルタイムで働きながらのコンピュータサイエンスの学位取得、そして映画『Dune: Part Three』からインスピレーションを得て、未来についてのネガティブなビジョンに現在が影を薄められないようにすることが挙げられています。
+
+
+🔤 Original: Tell HN: Happy New Year
+
+🔗 Read more: https://news.ycombinator.com/item?id=51130763</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130763</guid>
+      <pubDate>Thu, 31 Dec 2026 10:11:24 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130763</comments>
+    </item>
+    <item>
+      <title>パフォーマンスプロンプト</title>
+      <link>https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
+      <description>📝 パフォーマンス・エンジニアリングは、パフォーマンス数学やツールによって定義された従来の時代を経て、AIのプロンプト、スキル、エージェントを中心とした新しい時代に突入しました。エンジニアは現在、本番環境で専門的なプロンプトを活用し、継続的プロファイラからCPUプロファイルを収集し、内部システムで重複作業をチェックしながら優先順位付けされた最適化テーブルを生成し、コード修正、テスト、プルリクエストの作成を自動化しています。従来の開発者ワークフローと比較してAIは数分で修正を実装できるため、エンジニアは毎週数十件のパフォーマンス・バグを解決できるようになりました。この速度の向上により、リグレッションを特定し24時間体制で修正を提案するPerformance Factoryのような継続的かつ自動化されたシステムの構築も推進されています。しかし、AIツールが複雑な分析出力を生成するにつれて、何百ものパフォーマンスの課題にわたってその精度、網羅性、有効性を測定するための厳格なグレーディング・フレームワークが必要とされています。
+
+
+🔤 Original: Performance Prompts
+
+🔗 Read more: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</description>
+      <guid isPermaLink="true">https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:15:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51131787</comments>
+    </item>
+    <item>
+      <title>4chanはリアルなポルノのサイト全体の禁止を発表しました</title>
+      <link>https://news.ycombinator.com/item?id=51131916</link>
+      <description>📝 4chanは、実在する人物のヌードや性的行為の画像や動画（コンピュータ生成によるリアルな人物の「ディープフェイク」を含む）の投稿を禁止するため、グローバルルール5を更新しました。この禁止措置は特に実際の性的に露骨なコンテンツに適用され、サイト側はこれを削除し、ユーザーに対して違反の報告を呼びかけています。ヘンタイや西洋風のイラストなどの伝統的な2Dコンテンツは影響を受けず、適切なNSFWボードでは引き続き許可されています。
+
+
+🔤 Original: 4chan has now banned real pornography site-wide
+
+🔗 Read more: https://news.ycombinator.com/item?id=51131916</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51131916</guid>
+      <pubDate>Thu, 31 Dec 2026 12:31:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51131916</comments>
+    </item>
+    <item>
+      <title>Google Chromeのベースとなっているオープンソースのウェブブラウザ「Chromium」がF-Droidに登場しました</title>
+      <link>https://f-droid.org/packages/org.chromium.chrome.fdroid/</link>
+      <description>📝 F-Droidは、Google Playサービスの代わりにmicroGを統合し、Google Play CoreやML Kit、Impressなどのコンポーネントを削除して、プロジェクトのソースコードから直接派生させた、非公式かつ独立してビルドされたAndroid向けChromiumパッケージを提供しています。このビルドでは、残っているリンク済みのGoogle製ライブラリを空のスタブに置き換え、初回起動時のセットアップ画面をバイパスすることで、使用状況データやクラッシュレポートの送信がデフォルトで無効に維持されます。
+
+これらの変更にもかかわらず、このブラウザは標準的なレンダリングエンジンと設定を保持しつつ、コンポーネントのアップデート、翻訳リスト、オートフィル、新しいタブページのサジェスト、およびデフォルトの検索機能のために、Googleサービスへのデフォルト接続を維持しています。現在のリリースでは、Android 10以降が必要であり、arm64-v8aアーキテクチャをサポートし、ネットワークアクセス、位置情報、カメラ、Bluetoothなどの標準的なデバイス権限を要求します。
+
+
+🔤 Original: Chromium, The open-source web browser Google Chrome is built from, is in F-Droid
+
+🔗 Read more: https://f-droid.org/packages/org.chromium.chrome.fdroid/</description>
+      <guid isPermaLink="true">https://f-droid.org/packages/org.chromium.chrome.fdroid/</guid>
+      <pubDate>Thu, 31 Dec 2026 07:49:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129807</comments>
+    </item>
+    <item>
+      <title>ARTEXの攻撃とその防御方法</title>
+      <link>https://stopartex.com/ttps</link>
+      <description>📝 ARTEXは、nmapやcurlなどの通常のユーティリティを使用して、偵察からデータ流出までの悪意あるキャンペーンを数時間以内に実行するAI駆動型の攻撃ツールです。ARTEX侵害の技術的指標には、1〜14件のリクエストのバーストとその後に続く25〜31秒モデル思考停止といった特徴的なタイミングパターンが含まれます。このツールは、実際の推測を行う前に、（「zz」で始まるものなどの）ランダム化されたまたは存在しないファイル名を要求することでエラー応答をプロファイリングします。操作には、「artex」または「artx」と増加する番号を組み合わせた増分ステップ識別子が頻繁に含まれます。行動シグネチャには、0.5秒未満で完了する急速な小さなテストの書き込みと削除、エラーメッセージによって駆動されるほぼ同一のスクリプトの再試行、複数の同時実行エージェントからの重複するリクエストが含まれます。速度のベンチマークは、0.4秒でのテストファイルの作成から、3時間未満での特権アクセスの取得まで多岐にわたります。
+
+
+🔤 Original: ARTEX attacks and how to stop them
+
+🔗 Read more: https://stopartex.com/ttps</description>
+      <guid isPermaLink="true">https://stopartex.com/ttps</guid>
+      <pubDate>Thu, 31 Dec 2026 09:42:04 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130541</comments>
+    </item>
+    <item>
+      <title>Show HN: Picgrep – 画像のための ripgrep: cat{2} on sofa -dog, OCR, CLIP</title>
+      <link>https://github.com/sunmodza/picgrep</link>
+      <description>📝 Picgrepは、ターミナルや継続的インテグレーション（CI）、AIコーディングエージェント向けに設計された、100%ローカルかつオフライン対応の画像検索・フィルタリング用コマンドラインツールです。テレメトリーは一切含まれておらず、ONNX Runtimeと、ぼかしや色彩分析、物体検出、OCR（光学文字認識）用の初期モデルがバンドルされています。
+
+このユーティリティは、物体数カウントや位置特定、空間レイアウトチェック、正規表現によるOCRテキストマッチング、除外フィルター、重複検出、オープンエンドなCLIP検索などの高度なクエリをサポートしています。結果は、ファイルパス、JSON、またはレンダリングされたコンタクトシートとして出力できます。ベンチマークによると、picgrepをAIコーディングエージェントと統合することで、ベースライン手法やrclipと比較して、トークン消費量の削減、生の画像オープンの最小化、APIコストの低下、実行速度の向上を実現します。インストールは、シェルスクリプト、PowerShell、Homebrew、Scoop、Cargo、Dockerを介してサポートされており、エージェントスキルやModel Context Protocol（MCP）サーバーとして統合することも可能です。
+
+
+🔤 Original: Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
+
+🔗 Read more: https://github.com/sunmodza/picgrep</description>
+      <guid isPermaLink="true">https://github.com/sunmodza/picgrep</guid>
+      <pubDate>Thu, 31 Dec 2026 07:55:34 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129845</comments>
+    </item>
+    <item>
+      <title>スリランカの「アカデミー」、AI生成のヘイトで英国をあふれさせるため数百人を訓練</title>
+      <link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
+      <description>📝 The Timesの調査によると、何百人もの人々がスリランカのインフルエンサーであるGeeth Sooriyapuraにお金を払い、イギリスのFacebookユーザーをターゲットにした人種差別的なAI生成動画で利益を得る方法を学んでいることが明らかになった。2025年末に彼のネットワークに関連してMetaによる過去の削除が行われたにもかかわらず、Sooriyapuraのメインアカウントはアクティブなままで、1人あたり17ポンドの授業料がかかるクラスを宣伝している。
+
+受講生は、最初に地元のフォロワーを増やしてから西洋のオーディエンスに焦点を移し、ページの場所を変更して正当性を装い、ChatGPTを使用して挑発的なコンテンツを生成するトレーニングを受ける。受講生が運営するいくつかの活発なアカウントは、イギリスの企業、報道機関、またはコミュニティページを装いながら、Metaのクリエイターインセンティブスキームのもとでエンゲージメントの報酬を最大化するように設計された、移民や人種に関する分断を煽るAIクリップを公開している。Sooriyapuraは、移民に対して強い敵意を持つ高齢層をターゲットにしたプラットフォームの収益化モデルを悪用するこれらの戦術により、Facebookから30万ドルを稼いだと主張している。
+
+
+🔤 Original: Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate
+
+🔗 Read more: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</description>
+      <guid isPermaLink="true">https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</guid>
+      <pubDate>Thu, 31 Dec 2026 09:16:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130327</comments>
+    </item>
+    <item>
+      <title>私はたった今、lemmy.1095.me のスパムボットから960ドルを盗み出した。</title>
+      <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
+      <description>📝 Websitesは、CAPTCHAの代替としてAnubisなどのProof of Work JavaScript challengesをますます使用し、ボットや悪意のあるリクエストをブロックしています。ユーザーの操作の代わりに、訪問者のブラウザーはサイトへのアクセスが許可される前に、正当性を検証するための計算タスクを数秒間で自動的に実行します。
+
+このメカニズムが機能するには最新のJavaScript featuresが必要であり、つまりJShelterのようなbrowser pluginsはtarget domainに対して無効化されなければなりません。サイトの通知によると、JavaScript executionへのこの依存はAI companiesによって駆動されるweb hosting dynamicsの変化に起因する一方で、non-JavaScript solutionsはdevelopment途上のままです。
+
+
+🔤 Original: I just stole $960 from the lemmy.1095.me spambots
+
+🔗 Read more: https://fedia.io/m/fediverse@lemmy.world/t/4716636</description>
+      <guid isPermaLink="true">https://fedia.io/m/fediverse@lemmy.world/t/4716636</guid>
+      <pubDate>Thu, 31 Dec 2026 11:11:00 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51131263</comments>
+    </item>
+    <item>
+      <title>WhatsAppのメタデータ収集はエンドツーエンド暗号化を損なう</title>
+      <link>https://symbolic.software/blog/2026-12-30-whatsapp/</link>
+      <description>📝 WhatsApp for Mac アプリ（バージョン 27.1.19）の、リバースエンジニアリング分析により、メッセージの内容を読み取ることなく、ユーザー間の関係性に関する詳細な行動テレメトリーが収集されていることが判明しました。1件の会話アナリティクスレコードには、Metaに送信される最大198のフィールドが含まれています。
+
+追跡されるメタデータには、メッセージの入力開始や送信せずに削除したタイミングなどの入力行動のほか、音声ボリューム、背景雑音、ポーズ、再生割合といった詳細なボイスノートのメトリクスが含まれます。また、アプリは「表示は1回のみ（View Once）」メディアのスクリーンショットや画面録画の試み、プロフィール閲覧、内蔵ブラウザ経由のリンククリック、通話拒否、ブロックした連絡先、消えるメッセージ機能の使用といった特定のインタラクションパターンをログに記録します。複数のレポートルーチンが月ごとの共有会話識別子を利用しており、チャット内の異なるユーザーアクションを相互参照できるようになっています。
+
+
+🔤 Original: WhatsApp's metadata collection undermines end-to-end encryption
+
+🔗 Read more: https://symbolic.software/blog/2026-12-30-whatsapp/</description>
+      <guid isPermaLink="true">https://symbolic.software/blog/2026-12-30-whatsapp/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:05:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129195</comments>
+    </item>
+    <item>
+      <title>2027年のインフレが前倒し：Gemini Flash APIの価格が1月1日より2倍に値上がり</title>
+      <link>https://news.ycombinator.com/item?id=51130664</link>
+      <description>📝 Googleは、2027年1月1日より、Gemini 3.8 Flashおよび3.6 Flashモデルの有料API価格を2倍に引き上げます。入力コストは100万トークンあたり0.75ドルから1.50ドルに、出力コストは100万トークンあたり3.75ドルから7.50ドルに増加します。キャッシング、バッチ、プライオリティの各料金、およびGemini 3.8 TTSモデルの価格も2倍になります。Gemini 4 CarbonおよびArgonモデルは12月1日に同様の価格改定が行われましたが、Flash-Liteモデルの価格は据え置かれます。
+
+
+🔤 Original: 2027 inflation comes early: Gemini Flash API prices double Jan 1
+
+🔗 Read more: https://news.ycombinator.com/item?id=51130664</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130664</guid>
+      <pubDate>Thu, 31 Dec 2026 09:58:59 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130664</comments>
+    </item>
+    <item>
+      <title>LLMが生成したコードをGNUパッケージにインストールしないでください</title>
+      <link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
+      <description>📝 フリーソフトウェア財団（FSF）は、著作権への影響に関するレビューが完了するまでの間、GNUパッケージへのLLM生成コードの導入を一時的に控えるようメンテナーに要請しました。主な懸念事項は、機械生成コンテンツには著作権が発生しない可能性があるため、LLMの出力が著作権登録を複雑にしたり、プログラムの著作権を無効にしたりする恐れがある点です。さらにFSFは、コピーレフトが適用されたコードをLLMに入力しても、元のコピーレフト保護が解除されることはまずないと警告しています。
+
+すでにLLM生成コードが含まれているGNUパッケージについて、メンテナーは直ちにそれを削除する必要はありませんが、使用された正確なプロンプトを含む詳細な生成記録を保存しなければなりません。また、このコードへの依存度を高めたり、将来的な削除の障害となったりするようなさらなる変更を避ける必要もあります。FSFは現在、将来的にLLM出力を安全に取り扱うために必要な条件、注意事項、および記録の保持方法について検討を進めています。
+
+
+🔤 Original: Please Do Not Install Code Generated by LLMs into GNU Packages
+
+🔗 Read more: https://www.gnu.org/philosophy/tentative-no-llm-code.html</description>
+      <guid isPermaLink="true">https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:16:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51131794</comments>
+    </item>
+    <item>
+      <title>カリフォルニア州、画像のタグ付けを拒否する無料AIツールの提供を禁止</title>
+      <link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link>
+      <description>📝 1月1日に施行される新しいカリフォルニア州法により、ウェブサイトが、出力に隠された開示情報を埋め込んでいないダウンロード可能な生成AIツール（無料およびオープンソースモデルを含む）を意図的に提供することが違法となります。AB 853およびSB 1000に基づき、モデルの重みやソースコードをホストするプラットフォームは、プロバイダー名、日時、一意の識別子を示す、永続的で削除が困難な潜在的開示情報が出力に含まれるようにする必要があります。違反には1回あたり5,000ドルの罰金が科されます。
+
+この義務はユーザーの規模に関わらずすべてのクリエイターに適用され、実質的にGitHubやHugging Faceのようなリポジトリをターゲットにしています。さらに、月間ユーザー数が200万人を超えるプラットフォームは、ユーザーがアップロードしたコンテンツからこれらのマークをスキャンして表示しなければならず、カリフォルニア州で販売される新しいカメラやスマートフォンには、2028年からデフォルトでこれらを埋め込むことが義務付けられます。立法府は技術的な限界を認めており、ウォーターマークはスクリーンショットによって簡単に削除されたり、本物のメディアに誤って適用されたりする可能性があると指摘しています。
+
+
+🔤 Original: California outlaws free AI tools that won't tag your pictures
+
+🔗 Read more: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</description>
+      <guid isPermaLink="true">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:01 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129875</comments>
+    </item>
+    <item>
+      <title>Kimi 3.2 Flash (332B)</title>
+      <link>https://twitter.com/casper_hansen_/status/2138353458055131327</link>
+      <description>📝 このブラウザではJavaScriptが無効に設定されています。xのご利用を継続するには、JavaScriptを有効にするか、サポートされているブラウザに切り替えてください。利用規約 プライバシーポリシー クッキーポリシー インプリント 広告情報 © 2026 X Corp.
+
+🔗 Read more: https://twitter.com/casper_hansen_/status/2138353458055131327</description>
+      <guid isPermaLink="true">https://twitter.com/casper_hansen_/status/2138353458055131327</guid>
+      <pubDate>Thu, 31 Dec 2026 13:13:51 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132311</comments>
+    </item>
     <item>
       <title>コンピューター、お願いします</title>
       <link>https://computerplease.dev/</link>
@@ -1081,167 +1273,6 @@ WRC-27では、月周回空間（シスルナ）のアップリンク、ダウ�
       <guid isPermaLink="true">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</guid>
       <pubDate>Tue, 29 Dec 2026 10:54:19 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51101836</comments>
-    </item>
-    <item>
-      <title>ラングランズ相反性、グランド・リーマンなどの無駄のない証明を主張。</title>
-      <link>https://github.com/constantterm/gln/tree/main</link>
-      <description>📝 マース形式の代数性、動機のグランド リーマンと保型、アーベル多様体のフォンテーヌ マズールなどは、チャレンジリアンで見つけることができます。折衷的な楽しみもあります。カスプがカバーとして形成され、アナベリアンの互恵性で遊びます。
-
-
-🔤 Original: Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.
-
-🔗 Read more: https://github.com/constantterm/gln/tree/main</description>
-      <guid isPermaLink="true">https://github.com/constantterm/gln/tree/main</guid>
-      <pubDate>Tue, 29 Dec 2026 13:22:29 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51103319</comments>
-    </item>
-    <item>
-      <title>ソニーがPlayStationのプライバシーポリシーを更新し、ユーザーがオプトアウトできないAIルールを追加</title>
-      <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
-      <description>📝 ソニーはプレイステーションのプライバシーポリシーを更新し、人工知能と機械学習モデルの開発と訓練のためにプレイヤーの個人情報を使用する可能性があると述べた。改訂されたポリシーはバージョン 10 (08.2026) としてリストされ、2026 年 9 月 29 日に発効しました。ソニーは 12 月下旬にプレーヤーへの通知を開始し、「グローバル プライバシー ポリシーの更新」電子メールを送信しました。
-
-
-🔤 Original: Sony updates PlayStation privacy policy with AI rules users can't opt out of
-
-🔗 Read more: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</description>
-      <guid isPermaLink="true">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</guid>
-      <pubDate>Tue, 29 Dec 2026 11:37:46 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51102198</comments>
-    </item>
-    <item>
-      <title>Google、攻撃者がGemini 4の水素と炭素のコードをコピーしたと発表</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <description>📝 セキュリティ チームは最近、スタンドアロン テスト環境への不正な外部アクセスを特定しました。モデルの改ざん、内部関係者の関与、または顧客、ユーザー、またはトレーニング データへの不正アクセスの兆候はありません。攻撃者は、従業員の資格情報に関係する脆弱性を悪用して、広く利用されている 2 つの AI モデルからコードのコピーを取得しました。
-
-
-🔤 Original: Google says attacker copied Gemini 4 Hydrogen and Carbon code
-
-🔗 Read more: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</description>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51104011</comments>
-    </item>
-    <item>
-      <title>アメリカ、キューバへの空爆を開始</title>
-      <link>https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1</link>
-      <guid isPermaLink="true">https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1</guid>
-      <pubDate>Mon, 28 Dec 2026 07:39:31 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51083354</comments>
-    </item>
-    <item>
-      <title>なぜ米国は今キューバを攻撃したのか?述べられた根拠は意味をなさない</title>
-      <link>https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/</link>
-      <guid isPermaLink="true">https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:07:33 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099175</comments>
-    </item>
-    <item>
-      <title>rm -rf /usr (2011)</title>
-      <link>https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</link>
-      <description>📝 スクリプトは /usr の下にあるものをすべて削除します。 👍反応する👍1399Florian Wendelborn、Yuxin Wu、Kotarou、Paulo Gúbio、Alexey Yurchenko、Lars Christian Schou、Raphaël Huchet、David BENCHI、phillips321、Torsten Seemann、他 1389 人が反応👎反応する 👎82Snuggs、Paulo が反応Gúbio、Lucas Renan、Lars Christian Schou、Raphaël Huchet、David BENCHI、Hans-Michael Varbaek、Torsten Seemann、Oleksandr Dombrovskyi、Lin Mulan 他 72 名😄1429 に反応😄1429Bas、xxxsen、İbrahim Alkan、Pavel Dotsulenko、Seth Moore、Tian が反応Kun、Frederic Merizen、lunzz、Ivan、Marcel Guzik、他 1419 人🎉反応してください🎉382Rogerio Fonseca Gonçalves、Alex、Bas、Iamanorange、Robert Yim、Yaron Shahrabani、github ではなくなりました、Яров Илья、__init__、Zac LIN、および 372 が反応しましたもっと😕154人と反応する❤️376人が反応❤️376人が反応❤️376人が反応❤️376人が反応Timur Batyrshin、Chenggang Wang、Denis Nagibin、ashwin、Igor Loskutov、Cauê Waneck、Lukasz Mlodzik、Michael Kersey 他 366 人🚀🚀195 に反応🚀Kacper Pieszyk、[Dev] Pavel Penkov、Dmitry Kireev、Oldy、Marat Radchenko、ejz が反応アレクセイ・ラプシン、アレクサンダー・ヘルド、リブジー。 👍次の反応👍215Ray Foss、Powi、zywong、Citrusaqua、Noob Tsai、Matthieu Vion、Jacob Aronoff、Dian Zhou、Yuzu MX、dhdj、他 205 人が反応👎反応👎35Snuggs、Paul、inklit、Paulo Gúbio、Lucas Renan、が反応Raphaël Huchet、Wilson Chen、qazwsxedcrfvtg14、Lin Mulan、yanziang、他 25 名😄反応する 😄256Agustín Leñero、neno、Martijn、KyleLEI、Yancharuk Alexander、Sparkette、dilfish、Sebastian Magnusson、Mike、Paulo Gúbio が反応しました他 246 件🎉反応します🎉53 kenorb、Hayden Bickerton、Zizheng Wu、Vlad the Lad、Yunchih Chen、Dmitrii Romanov、Paulo Gúbio、Raphaël Huchet、Eric、Jacob Aronoff、他 43 人が反応😕9 と反応😕9Daniil Demidov が反応LidorDublin、Daniel Enrique、Futureen、reyna、Fatih Al-Aziz、Glenn Jahnke、Arvindh Mani、Emilia❤️80 と反応❤️80Val Lorentz、Cristian Achille、Dmitrii Romanov、Yancharuk Alexander、wrmsr、Paulo Gúbio、Raphaël Huchet、Trent、Matthieu Vion、Jacob が反応Aronoff と他 70 人🚀🚀26 と反応Serkan-devel、ejz、scientificworld、parazyd、Sumukh S、Aditya Chavan、LidorDublin、Diego Ugarte、Jasin Yip、dannyhpy、他 16 人が反応👀 👀 25 と反応Serkan-devel、ejz、scientificworld、JKCTech、Aditya が反応Chavan、LidorDublin、Rakin Rahman、Joao Renno、Leonardo Salazar、0xFreDi、他 15 人MrMEEE2011 年 5 月 24 日に完了として閉じましたgoncalossilva 2011 年 6 月 16 日にコメントしましたgoncalossilvaon 2011 年 6 月 16 日その他のアクションこれには笑わせてもらいました :)👍👍93 に反応によって。
-
-🔗 Read more: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</description>
-      <guid isPermaLink="true">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</guid>
-      <pubDate>Tue, 29 Dec 2026 05:28:12 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099356</comments>
-    </item>
-    <item>
-      <title>エレクトロニクスの未来はヨーロッパです: ハンブルクの主権工場 [ビデオ]</title>
-      <link>https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</link>
-      <description>📝 0 ダウンロード ビデオ MP4 WebM ダウンロード 1080p eng-deu-fra 798. 9 MB ダウンロード 576p eng-deu-fra 229. 6 MB ダウンロード 1080p eng-deu-fra 589.
-
-
-🔤 Original: The future of electronics is European: A sovereign factory in Hamburg [video]
-
-🔗 Read more: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</guid>
-      <pubDate>Tue, 29 Dec 2026 01:12:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51097384</comments>
-    </item>
-    <item>
-      <title>SpaceX の旅: Starlink ユーザー端末のハッキング</title>
-      <link>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</link>
-      <description>📝 端末への侵入的な物理的アクセスを必要としたこれまでの攻撃とは異なり、今回のエクスプロイトではローカル ネットワークへのアクセスのみが必要です。このページへのリンク コピー このページへのリンク 他のアプリと共有 フィードバックを送信 このトークまたはセッションに関するフィードバックを報告 フィードバック フォームを読み込んでいます… 録音: メディア。私たちの知る限りでは、Starlink ユーザー ターミナルに対する最初のリモート フルチェーン エクスプロイトが存在します。これにはローカル ネットワーク アクセスのみが必要で、ターゲットへの物理的なアクセスは必要ありません。
-
-
-🔤 Original: A SpaceX Odyssey: Hacking the Starlink User Terminal
-
-🔗 Read more: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</description>
-      <guid isPermaLink="true">https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</guid>
-      <pubDate>Mon, 28 Dec 2026 13:07:00 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51086990</comments>
-    </item>
-    <item>
-      <title>Anthropic は研究者の成果を盗み、アカウントを禁止しているのでしょうか?</title>
-      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-      <description>📝 このブラウザでは JavaScript が無効であることが検出されました。 x を引き続き使用するには、JavaScript を有効にするか、サポートされているブラウザに切り替えてください。利用規約 プライバシー ポリシー Cookie ポリシー インプリント 広告情報 © 2026 X Corp.
-
-
-🔤 Original: Anthropic is stealing researchers' work and banning their accounts?
-
-🔗 Read more: https://twitter.com/centendwiz/status/2137249654743941211</description>
-      <guid isPermaLink="true">https://twitter.com/centendwiz/status/2137249654743941211</guid>
-      <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51086611</comments>
-    </item>
-    <item>
-      <title>Springer Nature の Web サイトがサイバー攻撃後数日間オフラインに</title>
-      <link>https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</link>
-      <guid isPermaLink="true">https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</guid>
-      <pubDate>Tue, 29 Dec 2026 01:05:50 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51097345</comments>
-    </item>
-    <item>
-      <title>Q基本的に</title>
-      <link>https://www.qbasically.com/</link>
-      <description>📝 無題 ▲▼✕ 即時出力 続行するには任意のキーを押してください Q基本的に · Esc で全画面を終了します 全画面に戻る Esc を押して全画面を終了します■ 停止 全画面を終了します フォントを読み込み中… このプログラムは全画面を使用したいと考えています。全画面表示にするには、ここをクリックしてください&lt;クリア&gt;&lt;。
-
-
-🔤 Original: QBasically
-
-🔗 Read more: https://www.qbasically.com/</description>
-      <guid isPermaLink="true">https://www.qbasically.com/</guid>
-      <pubDate>Mon, 28 Dec 2026 15:40:59 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51089265</comments>
-    </item>
-    <item>
-      <title>古い CRPG を安価なプラスチック製ハンドヘルドでプレイ</title>
-      <link>https://max.engineer/miyoo-flip-crpgs</link>
-      <description>📝 (私は Miyoo とは関係ありません。(両方のゲームで Fallout 2 CE のこのフォークを選択し、Fallout 2 用に Restoration Project が更新されました。私は十字キーを押しながら歩いています。)
-
-
-🔤 Original: Old cRPGs on a Cheap Plastic Handheld
-
-🔗 Read more: https://max.engineer/miyoo-flip-crpgs</description>
-      <guid isPermaLink="true">https://max.engineer/miyoo-flip-crpgs</guid>
-      <pubDate>Mon, 28 Dec 2026 19:48:43 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51093092</comments>
-    </item>
-    <item>
-      <title>Show HN: Stem Fission、新しい音楽ソース分離モデル</title>
-      <link>https://github.com/facebookresearch/stem-fission</link>
-      <description>📝 Stem Fission Stem Fission は音楽ソース分離モデルです。 Stem Fission のインストールには Python 3 が必要です。pt" --local-dir は Stem-Fission の曲を重み付けします。
-
-
-🔤 Original: Show HN: Stem Fission, a new music source separation model
-
-🔗 Read more: https://github.com/facebookresearch/stem-fission</description>
-      <guid isPermaLink="true">https://github.com/facebookresearch/stem-fission</guid>
-      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51094636</comments>
-    </item>
-    <item>
-      <title>推論協同組合</title>
-      <link>https://inference.coop/</link>
-      <description>📝 推論 協調推論。メンバーは強力な無差別モデルの中から選択します。あなたのデータはあなたのもののままです。
-
-
-🔤 Original: Inference Cooperative
-
-🔗 Read more: https://inference.coop/</description>
-      <guid isPermaLink="true">https://inference.coop/</guid>
-      <pubDate>Tue, 29 Dec 2026 00:18:46 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51096845</comments>
     </item>
   </channel>
 </rss>

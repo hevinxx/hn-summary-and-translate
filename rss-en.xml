@@ -6,9 +6,165 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to English</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:12:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:03:47 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-en.xml"/>
+    <item>
+      <title>Claude Sift Beacon Evidence</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <description>📝 Extracted macOS cache files from the Claude Desktop app reveal that third-party fraud tracker Sift Science receives plaintext private chat titles, account UUIDs, and hardware fingerprints via first-party CNAME cloaking. 
+
+Technical analysis of raw Chromium Simple Cache files from `~/Library/Application Support/Claude/Cache/Cache_Data` shows that Sift is loaded through `s-cdn.anthropic.com` routing to `hexagon-cdn.com`. A captured HTTP/200 beacon response demonstrated that a 1x1 GIF request transmitted chat titles (including sensitive user queries), chat URLs, session identifiers (ui, uu, S), and approximately 75 browser and hardware fingerprint parameters derived from a bundled script containing FingerprintJS2. While message bodies were excluded from the inspected beacon, the data ties user identities directly to specific conversation topics under the guise of Anthropic's listed subprocessor fraud detection.
+
+🔗 Read more: https://github.com/DavidBellamy/claude-sift-beacon-evidence</description>
+      <guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
+      <pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130170</comments>
+    </item>
+    <item>
+      <title>Tell HN: Happy New Year</title>
+      <link>https://news.ycombinator.com/item?id=51130763</link>
+      <description>📝 A 44-year-old corporate worker and father of two is shifting focus toward personal exploration, risk-taking, and music production for 2027 after spending late 2026 rewiring behaviors and overcoming a difficult year. The author shares links to newly created music on YouTube and SoundCloud and emphasizes prioritizing sound design and creative fulfillment. Additional reflections include building a niche online community forum, pursuing a computer science degree while working full-time despite AI concerns, and drawing inspiration from the film Dune: Part Three to avoid letting negative visions of the future overshadow the present.
+
+🔗 Read more: https://news.ycombinator.com/item?id=51130763</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130763</guid>
+      <pubDate>Thu, 31 Dec 2026 10:11:24 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130763</comments>
+    </item>
+    <item>
+      <title>Performance Prompts</title>
+      <link>https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</link>
+      <description>📝 Performance engineering has entered a new era centered on AI prompts, skills, and agents, following previous eras defined by performance math and tools. Engineers now utilize specialized prompts in production to collect CPU profiles from continuous profilers, generate prioritized optimization tables while checking internal systems for duplicate work, and automate the creation of code fixes, testing, and pull requests. Because AI can implement fixes in minutes compared to traditional developer workflows, engineers can resolve dozens of performance bugs weekly. This increased velocity has also driven the creation of continuous, automated systems like Performance Factory to identify regressions and propose fixes 24 hours a day. However, as AI tools generate complex analytical outputs, rigorous grading frameworks are required to measure their accuracy, thoroughness, and effectiveness across hundreds of performance puzzles.
+
+🔗 Read more: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</description>
+      <guid isPermaLink="true">https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:15:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51131787</comments>
+    </item>
+    <item>
+      <title>4chan has now banned real pornography site-wide</title>
+      <link>https://news.ycombinator.com/item?id=51131916</link>
+      <description>📝 4chan has updated Global Rule 5 to prohibit posting images or videos of identifiable people depicted in the nude or engaging in sexual acts, including computer-generated "deepfakes" of real individuals. The ban applies specifically to real sexually explicit content, which the site will remove, and users are encouraged to report violations. Traditional 2D content, such as hentai and western-style illustrations, remains unaffected and is still permitted on appropriate NSFW boards.
+
+🔗 Read more: https://news.ycombinator.com/item?id=51131916</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51131916</guid>
+      <pubDate>Thu, 31 Dec 2026 12:31:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51131916</comments>
+    </item>
+    <item>
+      <title>Chromium, The open-source web browser Google Chrome is built from, is in F-Droid</title>
+      <link>https://f-droid.org/packages/org.chromium.chrome.fdroid/</link>
+      <description>📝 F-Droid provides an unofficial, independently built Chromium for Android package derived directly from the project's source code, substituting Google Play services with microG and removing components like Google Play Core, ML Kit, and Impress. The build replaces remaining linked Google libraries with empty stubs and bypasses first-run setup screens to keep usage and crash reporting disabled by default. 
+
+Despite these modifications, the browser retains standard rendering engines and settings while maintaining default connections to Google services for component updates, translation lists, autofill, new tab page suggestions, and default search functionality. The current release requires Android 10 or newer, supports the arm64-v8a architecture, and requests standard device permissions, including network access, location, camera, and Bluetooth.
+
+🔗 Read more: https://f-droid.org/packages/org.chromium.chrome.fdroid/</description>
+      <guid isPermaLink="true">https://f-droid.org/packages/org.chromium.chrome.fdroid/</guid>
+      <pubDate>Thu, 31 Dec 2026 07:49:12 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129807</comments>
+    </item>
+    <item>
+      <title>ARTEX attacks and how to stop them</title>
+      <link>https://stopartex.com/ttps</link>
+      <description>📝 ARTEX is an AI-driven attack tool that uses ordinary utilities like nmap and curl to execute malicious campaigns ranging from reconnaissance to data exfiltration within hours. Technical indicators of an ARTEX compromise include characteristic timing patterns, such as bursts of 1 to 14 requests followed by model-thinking pauses of 25 to 31 seconds. The tool profiles error responses by requesting randomized or nonexistent file names (such as those starting with "zz") before issuing real guesses. Operations frequently feature incremental step identifiers containing "artex" or "artx" combined with a rising number. Behavioral signatures include rapid small test writes and deletions completed in under half a second, near-identical script retries driven by error messages, and overlapping requests from multiple concurrent agents. Speed benchmarks range from test-file creation in 0.4 seconds to privileged access acquisition in under three hours.
+
+🔗 Read more: https://stopartex.com/ttps</description>
+      <guid isPermaLink="true">https://stopartex.com/ttps</guid>
+      <pubDate>Thu, 31 Dec 2026 09:42:04 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130541</comments>
+    </item>
+    <item>
+      <title>Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title>
+      <link>https://github.com/sunmodza/picgrep</link>
+      <description>📝 Picgrep is a 100% local, offline-ready command-line tool for querying and filtering images designed for terminals, continuous integration, and AI coding agents. It features zero telemetry and bundles the ONNX Runtime with starter models for blur and color analysis, object detection, and optical character recognition. 
+
+The utility supports advanced queries including object counting and positioning, spatial layout checks, regex OCR text matching, exclusion filters, duplicate finding, and open-ended CLIP searches. Results can be output as file paths, JSON, or rendered contact sheets. Benchmarks show that integrating picgrep with AI coding agents reduces token consumption, minimizes raw image openings, lowers API costs, and speeds up execution compared to baseline methods and rclip. Installation is supported via shell scripts, PowerShell, Homebrew, Scoop, Cargo, and Docker, and it can be integrated as an agent skill or Model Context Protocol (MCP) server.
+
+🔗 Read more: https://github.com/sunmodza/picgrep</description>
+      <guid isPermaLink="true">https://github.com/sunmodza/picgrep</guid>
+      <pubDate>Thu, 31 Dec 2026 07:55:34 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129845</comments>
+    </item>
+    <item>
+      <title>Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</title>
+      <link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
+      <description>📝 An investigation by The Times reveals that hundreds of people are paying Sri Lankan influencer Geeth Sooriyapura to learn how to profit from racist, AI-generated videos targeting British Facebook users. Despite previous Meta removals linked to his network in late 2025, Sooriyapura’s main accounts remain active to promote his classes, which cost £17 per student. 
+
+Students are trained to build initial local followings before shifting focus to Western audiences, altering page locations to feign legitimacy, and using ChatGPT to generate provocative content. Several active student-run accounts pose as British businesses, news outlets, or community pages while publishing divisive AI clips concerning immigration and race designed to maximize engagement payouts under Meta creator incentive schemes. Sooriyapura claims to have earned $300,000 from Facebook through these tactics, which exploit platform monetization models targeting older audiences with high hostility toward immigrants.
+
+🔗 Read more: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</description>
+      <guid isPermaLink="true">https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</guid>
+      <pubDate>Thu, 31 Dec 2026 09:16:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130327</comments>
+    </item>
+    <item>
+      <title>I just stole $960 from the lemmy.1095.me spambots</title>
+      <link>https://fedia.io/m/fediverse@lemmy.world/t/4716636</link>
+      <description>📝 Websites are increasingly using Proof of Work JavaScript challenges, such as Anubis, to block bots and malicious requests as a CAPTCHA alternative. Instead of user interaction, the visitor's browser automatically performs a computational task over a few seconds to verify its legitimacy before granting site access. 
+
+This mechanism requires modern JavaScript features to function, meaning browser plugins like JShelter must be disabled for the target domain. According to the site notification, this reliance on JavaScript execution stems from changes in web hosting dynamics driven by AI companies, while non-JavaScript solutions remain under development.
+
+🔗 Read more: https://fedia.io/m/fediverse@lemmy.world/t/4716636</description>
+      <guid isPermaLink="true">https://fedia.io/m/fediverse@lemmy.world/t/4716636</guid>
+      <pubDate>Thu, 31 Dec 2026 11:11:00 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51131263</comments>
+    </item>
+    <item>
+      <title>WhatsApp's metadata collection undermines end-to-end encryption</title>
+      <link>https://symbolic.software/blog/2026-12-30-whatsapp/</link>
+      <description>📝 A reverse-engineering analysis of the WhatsApp for Mac app (version 27.1.19) revealed that the application compiles detailed behavioral telemetry about user relationships without reading message content. A single conversation analytics record contains up to 198 fields sent back to Meta. 
+
+The tracked metadata includes typing behavior, such as when a message is started or cleared without sending, and detailed voice note metrics, including speech volume, background noise, pauses, and playback fraction. The app logs attempts to screenshot or screen-record View Once media, profile views, link clicks via the built-in browser, and specific interaction patterns like declined calls, blocked contacts, and disappearing message usage. Multiple reporting routines utilize shared monthly conversation identifiers, enabling cross-referencing of distinct user actions within a chat.
+
+🔗 Read more: https://symbolic.software/blog/2026-12-30-whatsapp/</description>
+      <guid isPermaLink="true">https://symbolic.software/blog/2026-12-30-whatsapp/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:05:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129195</comments>
+    </item>
+    <item>
+      <title>2027 inflation comes early: Gemini Flash API prices double Jan 1</title>
+      <link>https://news.ycombinator.com/item?id=51130664</link>
+      <description>📝 Google is doubling its paid API prices for Gemini 3.8 Flash and 3.6 Flash models, effective January 1, 2027. Input costs will rise from $0.75 to $1.50 per million tokens, and output costs will increase from $3.75 to $7.50 per million tokens. Caching, Batch, and Priority pricing, as well as Gemini 3.8 TTS models, will also double. Gemini 4 Carbon and Argon models received identical price increases on December 1, while Flash-Lite models remain unchanged.
+
+🔗 Read more: https://news.ycombinator.com/item?id=51130664</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130664</guid>
+      <pubDate>Thu, 31 Dec 2026 09:58:59 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51130664</comments>
+    </item>
+    <item>
+      <title>Please Do Not Install Code Generated by LLMs into GNU Packages</title>
+      <link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
+      <description>📝 The Free Software Foundation (FSF) has requested that maintainers temporarily refrain from installing LLM-generated code into GNU packages pending a review of copyright implications. The primary concern is that LLM output may complicate copyright registration or invalidate a program's copyright because machine-generated content may not be copyrightable. Furthermore, the FSF warns that passing copylefted code through an LLM is unlikely to strip away the original copyleft protections. 
+
+For GNU packages that already contain LLM-generated code, maintainers are not required to immediately delete it, but must preserve detailed generation records, including the exact prompts used. Maintainers must also avoid making further changes that increase dependence on this code or create obstacles to its potential removal. The FSF is currently examining the conditions, precautions, and record-keeping required to safely handle LLM output in the future.
+
+🔗 Read more: https://www.gnu.org/philosophy/tentative-no-llm-code.html</description>
+      <guid isPermaLink="true">https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:16:33 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51131794</comments>
+    </item>
+    <item>
+      <title>California outlaws free AI tools that won't tag your pictures</title>
+      <link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link>
+      <description>📝 A new California law taking effect January 1 makes it illegal for websites to knowingly offer downloadable generative AI tools—including free and open-source models—that do not embed hidden disclosures in their outputs. Under AB 853 and SB 1000, platforms hosting model weights or source code must ensure outputs contain permanent, hard-to-remove latent disclosures indicating the provider's name, date, time, and a unique identifier. Violations carry a $5,000 fine per occurrence. 
+
+The mandate applies to all creators regardless of user scale, effectively targeting repositories like GitHub and Hugging Face. Additionally, platforms with over two million monthly users must scan user-uploaded content for these marks and display them, and new cameras and phones sold in California must embed them by default starting in 2028. Lawmakers acknowledged technical limitations, noting watermarks can be easily stripped via screenshots or falsely applied to authentic media.
+
+🔗 Read more: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</description>
+      <guid isPermaLink="true">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:01 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51129875</comments>
+    </item>
+    <item>
+      <title>Kimi 3.2 Flash (332B)</title>
+      <link>https://twitter.com/casper_hansen_/status/2138353458055131327</link>
+      <description>📝 We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x. Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
+
+🔗 Read more: https://twitter.com/casper_hansen_/status/2138353458055131327</description>
+      <guid isPermaLink="true">https://twitter.com/casper_hansen_/status/2138353458055131327</guid>
+      <pubDate>Thu, 31 Dec 2026 13:13:51 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132311</comments>
+    </item>
     <item>
       <title>Computer, Please</title>
       <link>https://computerplease.dev/</link>
@@ -862,137 +1018,6 @@ Tracking data shows audience declines across multiple genres and artists. Major 
       <guid isPermaLink="true">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</guid>
       <pubDate>Tue, 29 Dec 2026 10:54:19 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51101836</comments>
-    </item>
-    <item>
-      <title>Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.</title>
-      <link>https://github.com/constantterm/gln/tree/main</link>
-      <description>📝 Algebraicity of Maass forms, grand Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in Challengelean. Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.
-
-🔗 Read more: https://github.com/constantterm/gln/tree/main</description>
-      <guid isPermaLink="true">https://github.com/constantterm/gln/tree/main</guid>
-      <pubDate>Tue, 29 Dec 2026 13:22:29 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51103319</comments>
-    </item>
-    <item>
-      <title>Sony updates PlayStation privacy policy with AI rules users can't opt out of</title>
-      <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
-      <description>📝 Sony updated its PlayStation Privacy Policy to say it may use players' personal information to develop and train artificial intelligence and machine learning models. The revised policy, listed as Version 10 (08.2026), went into effect on September 29, 2026. Sony only started notifying players in late December, sending out its "Global Privacy Policy Update" email.
-
-🔗 Read more: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</description>
-      <guid isPermaLink="true">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</guid>
-      <pubDate>Tue, 29 Dec 2026 11:37:46 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51102198</comments>
-    </item>
-    <item>
-      <title>Google says attacker copied Gemini 4 Hydrogen and Carbon code</title>
-      <link>https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</link>
-      <description>📝 Security teams recently identified unauthorized external access to a standalone testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from two widely available AI models.
-
-🔗 Read more: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</description>
-      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/</guid>
-      <pubDate>Tue, 29 Dec 2026 14:16:35 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51104011</comments>
-    </item>
-    <item>
-      <title>US launches airstrikes on Cuba</title>
-      <link>https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1</link>
-      <guid isPermaLink="true">https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1</guid>
-      <pubDate>Mon, 28 Dec 2026 07:39:31 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51083354</comments>
-    </item>
-    <item>
-      <title>Why Did the US Strike Cuba Now? The stated rationale doesn't make sense</title>
-      <link>https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/</link>
-      <guid isPermaLink="true">https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:07:33 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099175</comments>
-    </item>
-    <item>
-      <title>rm -rf /usr (2011)</title>
-      <link>https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</link>
-      <description>📝 The script deletes everything under /usr. 👍React with 👍1399Reacted by Florian Wendelborn, Yuxin Wu, Kotarou, Paulo Gúbio, Alexey Yurchenko, Lars Christian Schou, Raphaël Huchet, David BENCHI, phillips321, Torsten Seemann and 1389 more👎React with 👎82Reacted by Snuggs, Paulo Gúbio, Lucas Renan, Lars Christian Schou, Raphaël Huchet, David BENCHI, Hans-Michael Varbaek, Torsten Seemann, Oleksandr Dombrovskyi, Lin Mulan and 72 more😄React with 😄1429Reacted by Bas, xxxsen, İbrahim Alkan, Pavel Dotsulenko, Seth Moore, Tian Kun, Frederic Merizen, lunzz, Ivan, Marcel Guzik and 1419 more🎉React with 🎉382Reacted by Rogerio Fonseca Gonçalves, Alex, Bas, Iamanorange, Robert Yim, Yaron Shahrabani, no longer on github, Яров Илья, __init__, Zac LIN and 372 more😕React with 😕154Reacted by Iamanorange, Paulo Gúbio, Raphaël Huchet, David BENCHI, Oleksandr Dombrovskyi, Ben Baker-Smith, jotebe, Christian Neverdal, Bill Dallas, Max Ammann and 144 more❤️React with ❤️376Reacted by Sergej Zagursky, Val Lorentz, Timur Batyrshin, Chenggang Wang, Denis Nagibin, ashwin, Igor Loskutov, Cauê Waneck, Lukasz Mlodzik, Michael Kersey and 366 more🚀React with 🚀195Reacted by Kacper Pieszyk, [Dev] Pavel Penkov, Dmitry Kireev, Oldy, Marat Radchenko, ejz, Alexey Lapshin, Alexander Held, libzy. 👍React with 👍215Reacted by Ray Foss, Powi, zywong, Citrusaqua, Noob Tsai, Matthieu Vion, Jacob Aronoff, Dian Zhou, Yuzu MX, dhdj and 205 more👎React with 👎35Reacted by Snuggs, Paul, inklit, Paulo Gúbio, Lucas Renan, Raphaël Huchet, Wilson Chen, qazwsxedcrfvtg14, Lin Mulan, yanziang and 25 more😄React with 😄256Reacted by Agustín Leñero, neno, Martijn, KyleLEI, Yancharuk Alexander, Sparkette, dilfish, Sebastian Magnusson, Mike, Paulo Gúbio and 246 more🎉React with 🎉53Reacted by kenorb, Hayden Bickerton, Zizheng Wu, Vlad the Lad, Yunchih Chen, Dmitrii Romanov, Paulo Gúbio, Raphaël Huchet, Eric, Jacob Aronoff and 43 more😕React with 😕9Reacted by Daniil Demidov, LidorDublin, Daniel Enrique, Futureen, reyna, Fatih Al-Aziz, Glenn Jahnke, Arvindh Mani and Emilia❤️React with ❤️80Reacted by Val Lorentz, Cristian Achille, Dmitrii Romanov, Yancharuk Alexander, wrmsr, Paulo Gúbio, Raphaël Huchet, Trent, Matthieu Vion, Jacob Aronoff and 70 more🚀React with 🚀26Reacted by Serkan-devel, ejz, scientificworld, parazyd, Sumukh S, Aditya Chavan, LidorDublin, Diego Ugarte, Jasin Yip, dannyhpy and 16 more👀React with 👀25Reacted by tteh, Roman, scientificworld, JKCTech, Aditya Chavan, LidorDublin, Rakin Rahman, Joao Renno, Leonardo Salazar, 0xFreDi and 15 moreMrMEEEclosed this as completedon May 24, 2011goncalossilva commented on Jun 16, 2011 goncalossilvaon Jun 16, 2011More actionsThis made me laugh :)👍React with 👍93Reacted by.
-
-🔗 Read more: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</description>
-      <guid isPermaLink="true">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</guid>
-      <pubDate>Tue, 29 Dec 2026 05:28:12 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099356</comments>
-    </item>
-    <item>
-      <title>The future of electronics is European: A sovereign factory in Hamburg [video]</title>
-      <link>https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</link>
-      <description>📝 0 Download Video MP4 WebM Download 1080p eng-deu-fra 798. 9 MB Download 576p eng-deu-fra 229. 6 MB Download 1080p eng-deu-fra 589.
-
-🔗 Read more: https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</guid>
-      <pubDate>Tue, 29 Dec 2026 01:12:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51097384</comments>
-    </item>
-    <item>
-      <title>A SpaceX Odyssey: Hacking the Starlink User Terminal</title>
-      <link>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</link>
-      <description>📝 Unlike previous attacks that required invasive physical access to the terminal, our exploit requires only access to its local network. Link to this page Copy Link to this page Share with other apps Give feedback Report Feedback on this talk or session Loading the feedback form… Recordings: media. To our knowledge, we present the first remote full-chain exploit against the Starlink User Terminal, requiring only local network access and no physical access to the target.
-
-🔗 Read more: https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</description>
-      <guid isPermaLink="true">https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</guid>
-      <pubDate>Mon, 28 Dec 2026 13:07:00 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51086990</comments>
-    </item>
-    <item>
-      <title>Anthropic is stealing researchers' work and banning their accounts?</title>
-      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-      <description>📝 We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x. Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
-
-🔗 Read more: https://twitter.com/centendwiz/status/2137249654743941211</description>
-      <guid isPermaLink="true">https://twitter.com/centendwiz/status/2137249654743941211</guid>
-      <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51086611</comments>
-    </item>
-    <item>
-      <title>Springer Nature websites offline for days after cyberattack</title>
-      <link>https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</link>
-      <guid isPermaLink="true">https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack</guid>
-      <pubDate>Tue, 29 Dec 2026 01:05:50 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51097345</comments>
-    </item>
-    <item>
-      <title>QBasically</title>
-      <link>https://www.qbasically.com/</link>
-      <description>📝 Untitled ▲▼✕ Immediate Output Press any key to continue QBasically · Esc exits full screenBack to full screenPress Esc to leave full screen■ StopExit full screen Loading font… This program wants to use the full screen. Click here to go full screen &lt;Clear&gt;&lt;.
-
-🔗 Read more: https://www.qbasically.com/</description>
-      <guid isPermaLink="true">https://www.qbasically.com/</guid>
-      <pubDate>Mon, 28 Dec 2026 15:40:59 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51089265</comments>
-    </item>
-    <item>
-      <title>Old cRPGs on a Cheap Plastic Handheld</title>
-      <link>https://max.engineer/miyoo-flip-crpgs</link>
-      <description>📝 (I’m not affiliated with Miyoo. (It picked this fork of Fallout 2 CE for both games, with Restoration Project Updated for Fallout 2. I’m walking with a D-pad.
-
-🔗 Read more: https://max.engineer/miyoo-flip-crpgs</description>
-      <guid isPermaLink="true">https://max.engineer/miyoo-flip-crpgs</guid>
-      <pubDate>Mon, 28 Dec 2026 19:48:43 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51093092</comments>
-    </item>
-    <item>
-      <title>Show HN: Stem Fission, a new music source separation model</title>
-      <link>https://github.com/facebookresearch/stem-fission</link>
-      <description>📝 Stem Fission Stem Fission is a music source separation model. Installation Stem Fission needs Python 3. pt" --local-dir weights stem-fission song.
-
-🔗 Read more: https://github.com/facebookresearch/stem-fission</description>
-      <guid isPermaLink="true">https://github.com/facebookresearch/stem-fission</guid>
-      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51094636</comments>
-    </item>
-    <item>
-      <title>Inference Cooperative</title>
-      <link>https://inference.coop/</link>
-      <description>📝 Inference Cooperative inference. Members choose among powerful, open-weights models. Your data stays yours.
-
-🔗 Read more: https://inference.coop/</description>
-      <guid isPermaLink="true">https://inference.coop/</guid>
-      <pubDate>Tue, 29 Dec 2026 00:18:46 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51096845</comments>
     </item>
   </channel>
 </rss>
