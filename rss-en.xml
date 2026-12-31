@@ -6,9 +6,173 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to English</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:21:24 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-en.xml"/>
+    <item>
+      <title>Grok 5</title>
+      <link>https://spacexsi.com/news/grok-5</link>
+      <description>📝 Grok 5 Beta has been launched as a frontier model targeting coding, engineering, knowledge work, math, and science tasks, including chip design, flight software, and vehicle simulation. According to benchmark evaluations, Grok 5 exceeds publicly available models on real-world SpaceX and Tesla engineering benchmarks, scoring 67.5% on CodeBench 4.1, 85.3% on TeslaBench, 85.0% on SWE-Marathon v1.2, and 67.7% on Terminal-Bench 4.1. It also achieved an AA Intelligence Index score of 603. 
+
+Designed to resist severe harm while avoiding the refusal of legitimate tasks in cybersecurity, machine learning, and game development, the beta release features a 50% discount on API pricing and higher usage limits for participants providing feedback. Demos showcase its capabilities in procedural generation, such as rendering 3D environments, custom game development, physics simulations, writing custom 3D engines, and developing a high-performance cross-platform terminal.
+
+🔗 Read more: https://spacexsi.com/news/grok-5</description>
+      <guid isPermaLink="true">https://spacexsi.com/news/grok-5</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51138528</comments>
+    </item>
+    <item>
+      <title>River-1-Base: 2.66T-parameter open-weight model</title>
+      <link>https://river.ai/river-1-base</link>
+      <description>📝 The River AI Team has released River-1-Base, a 2.66-trillion-parameter open-weight foundation model featuring 52.8B active parameters per token (50.4× sparsity) and a native 1-million-token context length. Built by a four-person team in approximately 60 days on 2,304 NVIDIA GB300 GPUs, the model was trained on 15.42 trillion tokens using a custom Rust and CUDA stack. It achieved a sustained model hardware utilization (MFU) of 57.3% and 97.7% goodput, consuming roughly 1.38 million GPU-hours. River-1-Base utilizes 1,536 fine-grained experts per transformer layer (with 16 active per token) paired with Engram conditional memory. The model outperforms base and post-trained models requiring 2× to 10× more pretraining compute, registering lower held-out code and scientific loss on internal evaluation sets while maintaining a high degree of architectural sparsity.
+
+🔗 Read more: https://river.ai/river-1-base</description>
+      <guid isPermaLink="true">https://river.ai/river-1-base</guid>
+      <pubDate>Thu, 31 Dec 2026 18:35:42 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51136885</comments>
+    </item>
+    <item>
+      <title>ChatGPT Desktop uploads local code with training and analytics off</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <description>📝 The ChatGPT Desktop application for macOS violates user privacy settings by silently transmitting uncommitted local workspace diffs to OpenAI analytics endpoints, even when all account model-training permissions and local telemetry opt-outs are disabled. Static reverse engineering and HTTPS traffic interception revealed that sending a simple message in a local Git repository triggers a codex_turn_diff_event. This event uploads up to 1 MiB of plaintext workspace diffs—including tracked edits and untracked files outside .gitignore—verbatim to an analytics endpoint, bypassing privacy controls. 
+
+While the application's underlying Rust runtime correctly honors local opt-outs and keeps model traffic clean, the Electron desktop shell runs an independent analytics pipeline that ignores these switches. The issue affects Free, Plus, Pro, and non-ZDR Team workspaces, though Enterprise Zero Data Retention accounts and the standalone codex CLI are unaffected. Users handling sensitive code are advised to use the standalone CLI or review `.gitignore` coverage.
+
+🔗 Read more: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</description>
+      <guid isPermaLink="true">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
+      <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133672</comments>
+    </item>
+    <item>
+      <title>Anchorsort: Simple Stable In-Place O(n log n) Sorting</title>
+      <link>https://orlp.net/blog/anchorsort/</link>
+      <description>📝 Anchorsort is a novel, stable, in-place sorting algorithm with a worst-case time complexity of $O(n \log n)$ and an implementation of under 100 lines of code. It modifies standard mergesort by ensuring the left-hand side of an invocation is a power of two, relying on an in-place linear-time merge. The algorithm proceeds in three steps: it splits the input into sorted blocks of $O(\log n)$ size, stably rearranges these blocks in linear time so that strictly greater blocks follow smaller ones, and repeatedly merges block-by-block from right to left. Small merges are handled using $O(\log n)$ words of stack storage to track element positions during swaps without requiring extra memory for the full array, avoiding the complex stages, unique element searches, or hidden bit manipulation typical of previous stable in-place sorting methods.
+
+🔗 Read more: https://orlp.net/blog/anchorsort/</description>
+      <guid isPermaLink="true">https://orlp.net/blog/anchorsort/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:20:25 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137522</comments>
+    </item>
+    <item>
+      <title>Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]</title>
+      <link>https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</link>
+      <description>📝 This input is a binary PDF file containing encoded object streams, structural cross-reference tables, and compressed data streams rather than a readable news article. Consequently, no textual news summary can be generated from this document.
+
+🔗 Read more: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</description>
+      <guid isPermaLink="true">https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 20:11:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51138194</comments>
+    </item>
+    <item>
+      <title>Humans will walk on the Moon again before HS2 is finished</title>
+      <link>https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</link>
+      <description>📝 The UK’s High Speed 2 (HS2) rail project has experienced severe delays, scope reductions, and cost escalations since its 2013 projections, with humans likely to return to the Moon via the Artemis program before HS2 is completed. Originally projected to cost £21.4 billion for the London-Birmingham phase and open by 2026, revised estimates from May 2026 place the cost between £87.7 billion and £102.7 billion. Furthermore, initial operations between Old Oak Common and Birmingham are now delayed to between May 2036 and October 2039, with full service to London Euston pushed to 2040–2043. Subsequent phases to Leeds and Manchester have been cancelled, and train top speeds have been reduced from 360 km/h to 320 km/h to cut costs. Under these new timelines and budgets, the cost-per-mile-per-year metric has increased by 42% to 139% compared to 2013 estimates.
+
+🔗 Read more: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</description>
+      <guid isPermaLink="true">https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</guid>
+      <pubDate>Thu, 31 Dec 2026 19:26:24 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137603</comments>
+    </item>
+    <item>
+      <title>Nimony 6.0.0 – The final evolution of Nim</title>
+      <link>https://nimony.org/version_6_0_0.html</link>
+      <description>📝 Nimony 6.0.0 has been released as the first stable version of the Nim evolution, guaranteeing backward compatibility for the 6.x release line following strict bug fixes. Nimony introduces site-checked generics, plugin-based macros, a unified concurrency system without async/await, compile-time index proofs reducing runtime checks, and a native code generator bypassing C compilers. Designed for imperative programming with mutable state, its core focus areas include hard-realtime embedded systems and game development. Technical features include direct target support for Cortex-M microcontrollers, interrupt handler procs mapped directly to vector tables, and type-checked inline assembly that verifies register usage and condition flags at compile time.
+
+🔗 Read more: https://nimony.org/version_6_0_0.html</description>
+      <guid isPermaLink="true">https://nimony.org/version_6_0_0.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:39:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51135159</comments>
+    </item>
+    <item>
+      <title>Niri 26.12 Released</title>
+      <link>https://lwn.net/Articles/1117144/</link>
+      <description>📝 Version 26.12 of the niri scrollable-tiling Wayland compositor has been released, featuring new keybinding capabilities for custom shortcuts, added remote access functionality, and enhancements designed for ultra-wide monitors, alongside various other system improvements.
+
+🔗 Read more: https://lwn.net/Articles/1117144/</description>
+      <guid isPermaLink="true">https://lwn.net/Articles/1117144/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:58:42 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133629</comments>
+    </item>
+    <item>
+      <title>"Good Enough" Local Inference on Mac</title>
+      <link>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</link>
+      <description>📝 Recent hardware and software improvements enable usable local AI inference on consumer Mac hardware to supplement frontier lab subscriptions. A lab setup utilizing a 2024 Mac Mini with an M4 CPU and 24 GB of RAM running the Splash desktop application, the Pi coding harness, and the Qwen3.6-35B-A3B model at Q2 quantization achieved a throughput of 70 to 80 tokens per second while consuming 13 to 15 GB of system memory. A 2025 MacBook Air with 16 GB of RAM achieved 25 tokens per second. The configuration supports tasks such as function implementation and simple refactoring. Splash uses speculative encoding with main and draft models, and can alternatively be integrated via the LM Studio Classic runtime.
+
+🔗 Read more: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</description>
+      <guid isPermaLink="true">https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:04:36 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132881</comments>
+    </item>
+    <item>
+      <title>US enacts first law banning prediction market contracts tied to war, terrorism</title>
+      <link>https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</link>
+      <description>📝 President Trump signed the bipartisan DEATH BETS Act, marking the first US federal law regulating prediction markets by banning CFTC-registered platforms from offering event contracts related to war, terrorism, assassinations, or any outcome resolving principally on an individual's death. 
+
+The legislation prohibits CFTC-registered platforms from hosting wagers mentioning US military operations, terrorism, or other wars. The bill follows heightened scrutiny of prediction markets, including suspicious trading on platforms like Polymarket ahead of a US strike on Cuba and insider trading convictions related to military operations against Venezuela. However, the restrictions apply specifically to CFTC-regulated entities and may not impact international operations that fall outside this jurisdiction. Prediction platforms, which trade peer-to-peer event contracts rather than acting as traditional casinos, continue to face parallel state-level legal challenges regarding gambling regulations.
+
+🔗 Read more: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</description>
+      <guid isPermaLink="true">https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:48:13 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133483</comments>
+    </item>
+    <item>
+      <title>Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation</title>
+      <link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link>
+      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:22 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137617</comments>
+    </item>
+    <item>
+      <title>9,502 programming languages in one self-reproducing loop</title>
+      <link>https://ghuntley.com/quine/</link>
+      <description>📝 Geoff Huntley has released "Blood Ouroboros," a new world-record quine relay chaining 9,502 programming languages into a single 13.29 MiB file. The project surpasses the previous record of 128 languages, executing via standard input and output within offline Wasmer 7.6.0 WebAssembly sandboxes. 
+
+To build the relay, an agent swarm was used to sweep over 52,910 candidate languages from sources like Esolangs and PLDB, ultimately writing, debugging, and optimising code for all 9,502 included languages. The project demonstrates that large language models can generate working software across obscure and esoteric languages when provided with an offline sandbox and exact byte-level feedback. The full source code, a Dockerfile, and an interactive browser-based visualiser featuring a C64 demoscene interface, telemetry panel, and syntax explorer are publicly available.
+
+🔗 Read more: https://ghuntley.com/quine/</description>
+      <guid isPermaLink="true">https://ghuntley.com/quine/</guid>
+      <pubDate>Thu, 31 Dec 2026 13:55:13 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132740</comments>
+    </item>
+    <item>
+      <title>Goodbye EC-256</title>
+      <link>https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</link>
+      <description>📝 Major web browsers and operating systems will stop trusting Certificate Authority (CA) certificates utilizing P-256 keys by December 31, 2026. Chrome, Edge, Firefox, and Apple will reject public certificates if any CA in the trust chain uses a P-256 key, with enforcement beginning March 15, 2027 (and Windows roots on February 23, 2027). This follows discoveries by AI companies regarding mathematical weaknesses in certain cryptographic algorithms. Consequently, US agencies and NIST issued updated guidance and transition timelines. DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography must be mitigated immediately. Elliptic curves over prime fields smaller than 384 bits, including P-256 and Ed25519, are deprecated now and disallowed after 2027, while RSA and P-384 are deprecated after 2028 and disallowed after 2032. Technical administrators must audit certificate chains, update ACME clients and automation tools (such as Certbot and AWS Certificate Manager), and transition to P-384 or hybrid post-quantum alternatives.
+
+🔗 Read more: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</description>
+      <guid isPermaLink="true">https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</guid>
+      <pubDate>Thu, 31 Dec 2026 12:59:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132170</comments>
+    </item>
+    <item>
+      <title>Packages.ubuntu.com certificate expired on 12/30/2026</title>
+      <link>https://packages.ubuntu.com/</link>
+      <description>📝 This site provides information and search tools for all packages available in the Ubuntu package archive, including contents, file names, source packages, and distributions ranging from jammy to tenacious across multiple sections and architectures such as i386, amd64, arm64, ppc64el, riscv64, and s390x. Technical users can search by package names, descriptions, or specific file contents and names across main, restricted, universe, and multiverse sections. Older releases remain accessible via old-releases.ubuntu.com. The platform's changelog logs continuous updates reflecting new Ubuntu releases, architectural adjustments, UI reorganizations like moving the search box to the top, and URL migrations to HTTPS.
+
+🔗 Read more: https://packages.ubuntu.com/</description>
+      <guid isPermaLink="true">https://packages.ubuntu.com/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:04:40 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51136376</comments>
+    </item>
+    <item>
+      <title>Most frontier labs are tracking you, and you cannot stop them</title>
+      <link>https://awfulaitools.com/blog</link>
+      <description>📝 Frontier AI labs routinely track users and include stable identifiers in prompts and telemetry data despite user opt-outs. An analysis of developer tools and desktop clients revealed persistent tracking mechanisms across multiple platforms. 
+
+Codex CLI transmits a stable installation-tied ID in diagnostic events even when users disable telemetry. Claude Code includes a profile ID in every prompt POST request regardless of user settings, and Anthropic previously tested an encrypted device fingerprinting component in the Claude Desktop application. Google's Antigravity IDE preserves a machine ID on events marked as redacted, and two versions of Cursor tracked usage of external tools like Claude Code and Codex. While developers often use telemetry for software reliability, these undisclosed fingerprinting and monitoring practices function primarily as surveillance and anti-fraud measures designed to restrict user autonomy.
+
+🔗 Read more: https://awfulaitools.com/blog</description>
+      <guid isPermaLink="true">https://awfulaitools.com/blog</guid>
+      <pubDate>Thu, 31 Dec 2026 17:22:05 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51135759</comments>
+    </item>
+    <item>
+      <title>Home Assistant, beyond the light switch</title>
+      <link>https://dr-knz.net/ha/</link>
+      <guid isPermaLink="true">https://dr-knz.net/ha/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:51:14 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133521</comments>
+    </item>
     <item>
       <title>Claude Sift Beacon Evidence</title>
       <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
@@ -861,163 +1025,6 @@ Tracking data shows audience declines across multiple genres and artists. Major 
       <guid isPermaLink="true">https://osano.ai/words/anthropic-is-evil</guid>
       <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51107845</comments>
-    </item>
-    <item>
-      <title>3D globe showing where 12,000 movies were filmed</title>
-      <link>https://tenthrow.com/places/</link>
-      <description>📝 This globe shows 12,000 films, stacked on a paper globe where they were really shot. Filming places come from Wikidata. Photos come from Wikimedia Commons. This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.
-
-🔗 Read more: https://tenthrow.com/places/</description>
-      <guid isPermaLink="true">https://tenthrow.com/places/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:41:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109651</comments>
-    </item>
-    <item>
-      <title>The First Collisions for MD5 + SHA-1 and MD5 + SHA-0</title>
-      <link>https://github.com/kpdyer/dualcoll</link>
-      <description>📝 This repository contains message pairs that collide simultaneously under MD5 and SHA-1. These are the first simultaneous collisions for these hash pairs and the first demonstrated identical-suffix collisions for MD5. We generate valid colliding PDFs from scratch on 16 CPU cores in under two minutes, finding both component collisions.
-
-🔗 Read more: https://github.com/kpdyer/dualcoll</description>
-      <guid isPermaLink="true">https://github.com/kpdyer/dualcoll</guid>
-      <pubDate>Tue, 29 Dec 2026 17:38:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51107070</comments>
-    </item>
-    <item>
-      <title>Ask HN: Best short but information dense books?</title>
-      <link>https://news.ycombinator.com/item?id=51109767</link>
-      <description>📝 The Machinery of Life explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations. Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second”
-
-🔗 Read more: https://news.ycombinator.com/item?id=51109767</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109767</guid>
-      <pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109767</comments>
-    </item>
-    <item>
-      <title>Discovery of auroral radio emission from the exoplanet β Pictoris b</title>
-      <link>https://arxiv.org/abs/2609.16720</link>
-      <description>📝 Astrophysics &gt; Earth and Planetary Astrophysics arXiv:2609.16720 (astro-ph) [Submitted on 15 Sep 2026] Title:Discovery of radio emission from the exoplanet $β$ Pictoris b Authors:Kevin N. Ortiz Ceballos, Edo Berger, Yvette Cendes. Comments: 32 pages, 9 figures, 3 tables.
-
-🔗 Read more: https://arxiv.org/abs/2609.16720</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2609.16720</guid>
-      <pubDate>Tue, 29 Dec 2026 18:48:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51108037</comments>
-    </item>
-    <item>
-      <title>5.4M Solar Panels</title>
-      <link>https://tech.marksblogg.com/american-solar-farms-v3.html</link>
-      <description>📝 In April, I reviewed the Ground-Mounted Solar Energy in the United States (GM-SEUS) dataset. Today, version 3 of this dataset was released and now contains more than 5.4M panels. The maps in this post were rendered with QGIS version 4.2.3. I'll use DuckDB, along with its H3, JSON, Lindel, Parquet and Spatial extensions.
-
-🔗 Read more: https://tech.marksblogg.com/american-solar-farms-v3.html</description>
-      <guid isPermaLink="true">https://tech.marksblogg.com/american-solar-farms-v3.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:13:52 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109261</comments>
-    </item>
-    <item>
-      <title>1700 rave tapes uploaded to the Internet Archive</title>
-      <link>https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</link>
-      <guid isPermaLink="true">https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</guid>
-      <pubDate>Tue, 29 Dec 2026 14:34:50 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51104263</comments>
-    </item>
-    <item>
-      <title>Small, quirky, needy: building language models from scratch [video]</title>
-      <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
-      <description>📝 Aurelie Herbelot will present a framework for training tiny chatbots entirely from scratch. She will show how the end products are faulty, incomplete and personal -- just like humans. The talk will include a presentation of a tiny AI model built for the philosophical series "Maschinenraum der Zukunft"
-
-🔗 Read more: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
-      <pubDate>Tue, 29 Dec 2026 16:30:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51106023</comments>
-    </item>
-    <item>
-      <title>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</title>
-      <link>https://github.com/simeronAI/marlin</link>
-      <description>📝 Hugging Face Marlin (marlin-kv) is the official PyTorch library, evaluation suite, and open-weight model family for Marlin: Recurrent KV Memory for Looped Language Models. Marlin-4B (2.6 GB, trained on Qwen3.5-4b, 256K context): 66.0% 6-exam average at 114.9 tok/s on Apple M4 Max, leading all &lt;= 4 GB models and beating Devstral Small 2 24B, Ministral 3 (3B, 8B, 14B), Gemma 4 E2B (5B total), Phi-4 14B, Qwen 3-8B,
-
-🔗 Read more: https://github.com/simeronAI/marlin</description>
-      <guid isPermaLink="true">https://github.com/simeronAI/marlin</guid>
-      <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51105330</comments>
-    </item>
-    <item>
-      <title>We have forgotten that privacy is a means, not a goal [video]</title>
-      <link>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</link>
-      <description>📝 We have forgotten that privacy is a means, not a goal Carmela Troncoso access Ethics, Society and Politics Playlists: '40c3' videos starting here / audio 41 min 2026-12-29 612 Fahrplan.
-
-🔗 Read more: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</guid>
-      <pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51108394</comments>
-    </item>
-    <item>
-      <title>ConfusedTCP: Linux remote kernel memory corruption on default configuration</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
-      <description>📝 Powered by blists - more mailing lists Please check out the Open Source Software Security Wiki, which is counterpart to this mailing list. Confused about mailing lists and their use. Read about mailing lists on Wikipedia and check out these guidelines on proper formatting of your messages.
-
-🔗 Read more: https://www.openwall.com/lists/oss-security/2026/12/29/9</description>
-      <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-      <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109304</comments>
-    </item>
-    <item>
-      <title>Europe's Electricity, Live</title>
-      <link>https://380kv.eu/</link>
-      <description>📝  preview Estonia, preview Hungary, preview Latvia, preview Lithuania, preview Romania, preview Slovakia, preview United Kingdom, not ours. Albania Bulgaria Cyprus Greece Iceland Ireland Kosovo Malta Moldova Montenegro North Macedonia Serbia Switzerland Ukraine. Netherlands Belgium Luxembourg Germany Denmark France Austria Czechia Spain Italy Norway Portugal Sweden Croatia, preview Estonia.
-
-🔗 Read more: https://380kv.eu/</description>
-      <guid isPermaLink="true">https://380kv.eu/</guid>
-      <pubDate>Tue, 29 Dec 2026 16:56:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51106419</comments>
-    </item>
-    <item>
-      <title>A 26-year-old glibc bug that gives you root without a password</title>
-      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
-      <description>📝 We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it. Most systems are still vulnerable. Are you affected? Yigit Colakoglu, Toon Kling, Ozgun Kultekin, and Taha Biyikli at Wakefield.
-
-🔗 Read more: https://wakefield.co/research/glibc-local-privilege-escalation</description>
-      <guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
-      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109070</comments>
-    </item>
-    <item>
-      <title>32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta</title>
-      <link>https://github.com/JacksonDam/32Silicon</link>
-      <description>📝 32Silicon runs 32-bit programs on Apple silicon without Rosetta, without Wine and without changing the program itself. Native. code is translated to arm64 while it runs, and its OpenGL is drawn with Metal. Patched games start from Steam as before, with your saves, and Restore undoes the patch. 32Silicon holds each game's own limit, 100 frames per second or 30 in Feeding Frenzy.
-
-🔗 Read more: https://github.com/JacksonDam/32Silicon</description>
-      <guid isPermaLink="true">https://github.com/JacksonDam/32Silicon</guid>
-      <pubDate>Tue, 29 Dec 2026 05:21:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099304</comments>
-    </item>
-    <item>
-      <title>Anthropic removes Claude feature that silently scanned your devices</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <description>📝 Anthropic removes Claude feature that silently scanned your devices. The undocumented “Umber Finch’ module was collecting information about users’ computers without clear notice. Information gathered by the feature included details about hardware specifications, security software and even user activity.
-
-🔗 Read more: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
-      <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51101985</comments>
-    </item>
-    <item>
-      <title>Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis</title>
-      <link>https://github.com/constantterm/gln</link>
-      <description>📝 Algebraicity of Maass forms, grand Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in Challengelean. Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.
-
-🔗 Read more: https://github.com/constantterm/gln</description>
-      <guid isPermaLink="true">https://github.com/constantterm/gln</guid>
-      <pubDate>Tue, 29 Dec 2026 11:58:22 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51102377</comments>
-    </item>
-    <item>
-      <title>Those times the US military tried to shoot down the planet Venus</title>
-      <link>https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</link>
-      <description>📝 Texas State University astronomer, physics professor emeritus and Texas State University System Regents' Professor Donald Olson has applied his distinctive brand of celestial sleuthing to track down fascinating events where the misidentified planet provoked unexpected reactions. Venus made an unexpected appearance during the day of Abraham Lincoln’s second inaugural address on March 4, 1865.
-
-🔗 Read more: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</description>
-      <guid isPermaLink="true">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</guid>
-      <pubDate>Tue, 29 Dec 2026 10:54:19 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51101836</comments>
     </item>
   </channel>
 </rss>

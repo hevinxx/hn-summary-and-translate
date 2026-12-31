@@ -6,9 +6,212 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Chinese (Simplified)</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:21:24 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-zh.xml"/>
+    <item>
+      <title>Grok 5</title>
+      <link>https://spacexsi.com/news/grok-5</link>
+      <description>📝 Grok 5 Beta 已发布，作为一款面向编码、工程、知识工作、数学和科学任务的前沿模型，包括芯片设计、飞行软件和车辆仿真。根据基准评估，Grok 5 在真实世界的 SpaceX 和 Tesla 工程基准测试中超过了公开可用的模型，在 CodeBench 4.1 上得分为 67.5%，在 TeslaBench 上为 85.3%，在 SWE-Marathon v1.2 上为 85.0%，在 Terminal-Bench 4.1 上为 67.7%。它还取得了 603 的 AA Intelligence Index 评分。
+
+该测试版旨在抵制严重危害，同时避免拒绝网络安全、机器学习和游戏开发中的合法任务，其 API 定价享受 50% 的折扣，并为提供反馈的参与者提供更高的使用限制。演示展示了其在程序生成方面的能力，例如渲染 3D 环境、自定义游戏开发、物理模拟、编写自定义 3D 引擎以及开发高性能跨平台终端。
+
+🔗 Read more: https://spacexsi.com/news/grok-5</description>
+      <guid isPermaLink="true">https://spacexsi.com/news/grok-5</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51138528</comments>
+    </item>
+    <item>
+      <title>River-1-Base：拥有 2.66 万亿参数的开源权重模型</title>
+      <link>https://river.ai/river-1-base</link>
+      <description>📝 River AI 团队发布了 River-1-Base，这是一个 2.66 万亿参数的开放权重基础模型，每个 token 具有 52.8B 的激活参数（50.4 倍稀疏度）以及原生 100 万 token 的上下文长度。该模型由一个四人团队在约 60 天内使用 2,304 个 NVIDIA GB300 GPU 构建，基于自定义的 Rust 和 CUDA 技术栈在 15.42 万亿 token 上完成了训练。它实现了 57.3% 的持续模型硬件利用率（MFU）和 97.7% 的有效吞吐量（goodput），消耗了大约 138 万 GPU 小时。River-1-Base 在每个 Transformer 层中使用了 1,536 个细粒度专家（每个 token 激活 16 个），并配有 Engram 条件内存。该模型的性能优于需要 2 到 10 倍更多预训练计算的基础模型和后训练模型，在内部评估集上记录了更低的留存代码和科学损失，同时保持了高度的架构稀疏性。
+
+
+🔤 Original: River-1-Base: 2.66T-parameter open-weight model
+
+🔗 Read more: https://river.ai/river-1-base</description>
+      <guid isPermaLink="true">https://river.ai/river-1-base</guid>
+      <pubDate>Thu, 31 Dec 2026 18:35:42 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51136885</comments>
+    </item>
+    <item>
+      <title>ChatGPT 桌面端在关闭训练和分析功能的情况下仍会上传本地代码</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <description>📝 macOS 版 ChatGPT 桌面应用程序违反了用户的隐私设置，在所有账号模型训练权限和本地遥测关闭的情况下，仍会静默将未提交的本地工作区差异（diff）传输到 OpenAI 的分析端点。静态逆向工程和 HTTPS 流量拦截显示，在本地 Git 仓库中发送一条简单消息会触发 `codex_turn_diff_event`。该事件会将最多 1 MiB 的纯文本工作区差异（包括已跟踪的修改以及 `.gitignore` 之外的未跟踪文件）逐字上传到分析端点，绕过了隐私控制。
+
+尽管该应用程序底层的 Rust 运行时正确地遵循了本地关闭选项并保持模型流量干净，但 Electron 桌面外壳运行了一个独立的分析管道，却忽略了这些开关。该问题影响 Free、Plus、Pro 以及非 ZDR Team 工作区，不过企业级零数据保留（Enterprise Zero Data Retention）账号和独立的 codex CLI 不受影响。建议处理敏感代码的用户使用独立的 CLI 或检查 `.gitignore` 的覆盖范围。
+
+
+🔤 Original: ChatGPT Desktop uploads local code with training and analytics off
+
+🔗 Read more: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</description>
+      <guid isPermaLink="true">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
+      <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133672</comments>
+    </item>
+    <item>
+      <title>Anchorsort: 简单稳定的原地 O(n log n) 排序</title>
+      <link>https://orlp.net/blog/anchorsort/</link>
+      <description>📝 Anchorsort 是一种新颖的、稳定的、原地排序算法，其最坏情况时间复杂度为 $O(n \log n)$，代码实现不到 100 行。它对标准归并排序进行了修改，确保单次调用的左侧部分是 2 的幂，同时依赖于原地线性时间归并。该算法分三个步骤进行：首先将输入分割成大小为 $O(\log n)$ 的已排序块，然后以线性时间稳定地重新排列这些块，使严格较大的块排在较小的块之后，最后从右到左重复进行逐块归并。小型归并使用 $O(\log n)$ 字的栈存储来跟踪交换过程中的元素位置，而无需为整个数组分配额外内存，从而避免了以往稳定原地排序方法中常见的复杂阶段、唯一元素搜索或隐藏的位操作。
+
+
+🔤 Original: Anchorsort: Simple Stable In-Place O(n log n) Sorting
+
+🔗 Read more: https://orlp.net/blog/anchorsort/</description>
+      <guid isPermaLink="true">https://orlp.net/blog/anchorsort/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:20:25 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137522</comments>
+    </item>
+    <item>
+      <title>陶氏路易斯安那州工厂发生爆炸、火灾以及有毒环氧乙烷泄漏 [pdf]</title>
+      <link>https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</link>
+      <description>📝 此输入是一个包含编码对象流、结构化交叉引用表和压缩数据流的二进制 PDF 文件，而不是可读的新闻文章。因此，无法从此文档生成任何文本文档新闻摘要。
+
+
+🔤 Original: Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]
+
+🔗 Read more: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</description>
+      <guid isPermaLink="true">https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 20:11:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51138194</comments>
+    </item>
+    <item>
+      <title>人类在 HS2 完工之前就会再次登上月球</title>
+      <link>https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</link>
+      <description>📝 英国的高速铁路 2 (HS2) 铁路项目自 2013 年预测以来遭遇了严重的延误、范围缩减和成本飙升，人类很有可能会在 HS2 完工之前通过 Artemis 计划重返月球。伦敦至伯明翰阶段最初预计耗资 214 亿英镑并于 2026 年开通，而 2026 年 5 月的修订估计将成本推高至 877 亿英镑至 1027 亿英镑之间。此外，Old Oak Common 和伯明翰之间的初期运营现在被延迟到 2036 年 5 月至 2039 年 10 月之间，全面通往伦敦 Euston 的服务则被推迟到 2040–2043 年。随后通往利兹和曼彻斯特的阶段已被取消，列车最高时速也从 360 公里/小时降至 320 公里/小时以削减成本。在这些新的时间表和预算下，与 2013 年的估计相比，每英里每年成本指标增加了 42% 到 139%。
+
+
+🔤 Original: Humans will walk on the Moon again before HS2 is finished
+
+🔗 Read more: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</description>
+      <guid isPermaLink="true">https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</guid>
+      <pubDate>Thu, 31 Dec 2026 19:26:24 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137603</comments>
+    </item>
+    <item>
+      <title>Nimony 6.0.0 – Nim 的最终演进</title>
+      <link>https://nimony.org/version_6_0_0.html</link>
+      <description>📝 Nimony 6.0.0 已作为 Nim 演进的第一个稳定版本发布，在严格修复 Bug 的基础上，保证了 6.x 发布系列的向后兼容性。Nimony 引入了经过站点检查的泛型（site-checked generics）、基于插件的宏、无需 async/await 的统一并发系统、可减少运行时检查的编译期索引证明，以及绕过 C 编译器的原生代码生成器。它专为具有可变状态的命令式编程而设计，核心重点领域包括硬实时嵌入式系统和游戏开发。技术特性包括对 Cortex-M 微控制器的直接目标支持、直接映射到向量表的中断处理程序过程，以及可在编译时验证寄存器使用情况和条件标志的类型检查内联汇编。
+
+
+🔤 Original: Nimony 6.0.0 – The final evolution of Nim
+
+🔗 Read more: https://nimony.org/version_6_0_0.html</description>
+      <guid isPermaLink="true">https://nimony.org/version_6_0_0.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:39:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51135159</comments>
+    </item>
+    <item>
+      <title>Niri 26.12 发布</title>
+      <link>https://lwn.net/Articles/1117144/</link>
+      <description>📝 niri 可滚动平铺 Wayland compositor 的 26.12 版本现已发布，带来了用于自定义快捷键的新按键绑定功能、新增的远程访问功能，以及专为超宽显示器设计的增强功能，同时还包含其他各种系统改进。
+
+
+🔤 Original: Niri 26.12 Released
+
+🔗 Read more: https://lwn.net/Articles/1117144/</description>
+      <guid isPermaLink="true">https://lwn.net/Articles/1117144/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:58:42 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133629</comments>
+    </item>
+    <item>
+      <title>Mac 上的“刚刚好”本地推理</title>
+      <link>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</link>
+      <description>📝 最近的硬件和软件改进使得在消费级 Mac 硬件上进行可用的本地 AI 推理成为可能，从而作为前沿实验室订阅的补充。一个实验室配置利用了搭载 M4 CPU 和 24 GB RAM 的 2024 Mac Mini，运行 Splash 桌面应用程序、Pi 编码框架以及 Q2 量化版本的 Qwen3.6-35B-A3B 模型，实现了每秒 70 到 80 个 token 的吞吐量，同时消耗了 13 到 15 GB 的系统内存。一台配备 16 GB RAM 的 2025 MacBook Air 实现了每秒 25 个 token。该配置支持函数实现和简单重构等任务。Splash 使用带有主模型和草稿模型的投机解码（speculative encoding），或者可以通过 LM Studio Classic 运行时进行集成。
+
+
+🔤 Original: "Good Enough" Local Inference on Mac
+
+🔗 Read more: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</description>
+      <guid isPermaLink="true">https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:04:36 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132881</comments>
+    </item>
+    <item>
+      <title>美国颁布首个法律，禁止与战争、恐怖主义相关的预测市场合约</title>
+      <link>https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</link>
+      <description>📝 总统特朗普签署了两党支持的DEATH BETS法案，标志着美国第一部通过禁止CFTC注册平台提供与战争、恐怖主义、暗杀或主要取决于个人死亡结果相关的事件合约来监管预测市场的联邦法律。
+
+该立法禁止CFTC注册的平台托管提及美国军事行动、恐怖主义或其他战争的赌注。该法案出台之前，预测市场受到了高度审查，包括在对古巴发动美国打击之前Polymarket等平台上可疑的交易，以及与针对委内瑞拉的军事行动相关的内幕交易定罪。然而，这些限制专门适用于CFTC监管的实体，可能不会影响属于该管辖范围之外的国际业务。预测平台交易的是点对点事件合约，而不是充当传统的赌场，它们继续面临关于赌博法规的同级别州级法律挑战。
+
+
+🔤 Original: US enacts first law banning prediction market contracts tied to war, terrorism
+
+🔗 Read more: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</description>
+      <guid isPermaLink="true">https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:48:13 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133483</comments>
+    </item>
+    <item>
+      <title>Google 将同意视为 AI 竞赛中的“减速带”——一场 10 亿美元的误判</title>
+      <link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link>
+      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:22 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137617</comments>
+    </item>
+    <item>
+      <title>9,502 个编程语言在一个自复制循环中</title>
+      <link>https://ghuntley.com/quine/</link>
+      <description>📝 Geoff Huntley 发布了 “Blood Ouroboros”，这是一个创纪录的全新的 quine relay（自产生程序接力），将 9,502 个编程 languages 串联到一个 13.29 MiB 的 single file 中。该 project 超过了之前 128 个 languages 的 record，通过 offline Wasmer 7.6.0 WebAssembly sandboxes 中的 standard input and output 进行执行。
+
+为了 build 这一 relay，an agent swarm 被用来扫描来自 Esolangs and PLDB 的 52,910 个 candidate languages，最终为所有 9,502 个 included languages 进行 writing、debugging 以及 optimising code。该 project 表明，当提供 offline sandbox and exact byte-level feedback 时，large language models 能够在 obscure and esoteric languages 中生成 working software。该项目的 full source code、a Dockerfile 以及带有 C64 demoscene interface、telemetry panel 和 syntax explorer 的 interactive browser-based visualiser 均已 publicly available。
+
+
+🔤 Original: 9,502 programming languages in one self-reproducing loop
+
+🔗 Read more: https://ghuntley.com/quine/</description>
+      <guid isPermaLink="true">https://ghuntley.com/quine/</guid>
+      <pubDate>Thu, 31 Dec 2026 13:55:13 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132740</comments>
+    </item>
+    <item>
+      <title>再见 EC-256</title>
+      <link>https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</link>
+      <description>📝 各大 major web browsers and operating systems 将会在 2026年 December 31日停止 trust 使用 P-256 keys 的 Certificate Authority (CA) certificates。Chrome、Edge、Firefox 以及 Apple 将会在 trust chain 中的任何 CA 使用 P-256 key 时 reject public certificates， enforcement 将于 2027年 March 15日开始（Windows roots 则在 2027年 February 23日）。在此之前，AI companies 发现了一些 cryptographic algorithms 中的 mathematical weaknesses。因此，US agencies 和 NIST 发布了 updated guidance 和 transition timelines。DSA、deprecated Diffie-Hellman groups 以及 pairing-based cryptography 必须 immediately 被 mitigated。小于 384 bits 的 prime fields 上的 Elliptic curves（包括 P-256 和 Ed25519）现在已被 deprecated 并且在 2027年后 disallowed，而 RSA 和 P-384 则在 2028年后 deprecated，在 2032年后 disallowed。Technical administrators 必须 audit certificate chains，update ACME clients 和 automation tools（例如 Certbot 和 AWS Certificate Manager），并 transition 到 P-384 或 hybrid post-quantum alternatives。
+
+
+🔤 Original: Goodbye EC-256
+
+🔗 Read more: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</description>
+      <guid isPermaLink="true">https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</guid>
+      <pubDate>Thu, 31 Dec 2026 12:59:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132170</comments>
+    </item>
+    <item>
+      <title>Packages.ubuntu.com 证书已于 2026 年 12 月 30 日过期</title>
+      <link>https://packages.ubuntu.com/</link>
+      <description>📝 该网站为 Ubuntu 软件包归档中的所有可用软件包提供信息和搜索工具，包括从 jammy 到 tenacious 的各个版本以及跨多个分区（如 main、restricted、universe 和 multiverse）和架构（如 i386、amd64、arm64、ppc64el、riscv64 和 s390x）的内容、文件名、源码包和发行版。技术用户可以通过软件包名称、描述或跨各个分区的特定文件内容和名称进行搜索。旧版本仍然可以通过 old-releases.ubuntu.com 访问。该平台的更改日志记录了持续的更新，反映了新的 Ubuntu 版本、架构调整、将搜索框移动到顶部的 UI 重新组织以及向 HTTPS 的 URL 迁移。
+
+
+🔤 Original: Packages.ubuntu.com certificate expired on 12/30/2026
+
+🔗 Read more: https://packages.ubuntu.com/</description>
+      <guid isPermaLink="true">https://packages.ubuntu.com/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:04:40 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51136376</comments>
+    </item>
+    <item>
+      <title>大多数前沿实验室都在追踪你，而且你无法阻止它们</title>
+      <link>https://awfulaitools.com/blog</link>
+      <description>📝 前沿 AI 实验室 (Frontier AI labs) 通常会追踪 (track) 用户，并在提示词 (prompts) 和遥测数据 (telemetry data) 中包含稳定标识符 (stable identifiers)，尽管用户选择了退出 (opt-outs)。对开发者工具 (developer tools) 和桌面客户端 (desktop clients) 的分析揭示了跨多个平台的持久追踪机制 (persistent tracking mechanisms)。
+
+Codex CLI 在诊断事件中传输一个与安装绑定的稳定 ID，即使在用户禁用遥测时也是如此。Claude Code 在每个提示词 POST 请求中包含一个配置文件 ID，无论用户设置如何，Anthropic 之前还在 Claude Desktop 应用程序中测试了一个加密的设备指纹识别组件 (encrypted device fingerprinting component)。Google 的 Antigravity IDE 在标记为已脱敏 (redacted) 的事件上保留了一个机器 ID，而两个版本的 Cursor 则追踪了对外部工具（如 Claude Code 和 Codex）的使用情况。虽然开发者经常使用遥测来确保软件可靠性，但这些未披露的指纹识别和监控做法主要作为旨在限制用户自主权的监视和反欺诈措施。
+
+
+🔤 Original: Most frontier labs are tracking you, and you cannot stop them
+
+🔗 Read more: https://awfulaitools.com/blog</description>
+      <guid isPermaLink="true">https://awfulaitools.com/blog</guid>
+      <pubDate>Thu, 31 Dec 2026 17:22:05 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51135759</comments>
+    </item>
+    <item>
+      <title>Home Assistant，超越电灯开关</title>
+      <link>https://dr-knz.net/ha/</link>
+      <guid isPermaLink="true">https://dr-knz.net/ha/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:51:14 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133521</comments>
+    </item>
     <item>
       <title>Claude Sift Beacon 证据</title>
       <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
@@ -1071,208 +1274,6 @@ WRC-27将评估诸如LunaNet等框架——这是一个由美国国家航空航�
       <guid isPermaLink="true">https://osano.ai/words/anthropic-is-evil</guid>
       <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51107845</comments>
-    </item>
-    <item>
-      <title>3D 地球仪显示 12,000 部电影的拍摄地</title>
-      <link>https://tenthrow.com/places/</link>
-      <description>📝 这个地球仪展示了 12,000 部影片，堆放在纸地球仪上，这些电影的真实拍摄地也在那里。拍摄地点来自维基数据。照片来自维基共享资源。本网站使用 TMDB 和 TMDB API，但未经 TMDB 认可、认证或以其他方式批准。
-
-
-🔤 Original: 3D globe showing where 12,000 movies were filmed
-
-🔗 Read more: https://tenthrow.com/places/</description>
-      <guid isPermaLink="true">https://tenthrow.com/places/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:41:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109651</comments>
-    </item>
-    <item>
-      <title>MD5 + SHA-1 和 MD5 + SHA-0 的第一次冲突</title>
-      <link>https://github.com/kpdyer/dualcoll</link>
-      <description>📝 该存储库包含在 MD5 和 SHA-1 下同时发生冲突的消息对。这是这些哈希对的首次同时冲突，也是 MD5 的首次演示的相同后缀冲突。我们在两分钟内从头开始在 16 个 CPU 内核上生成有效的碰撞 PDF，找到两个组件碰撞。
-
-
-🔤 Original: The First Collisions for MD5 + SHA-1 and MD5 + SHA-0
-
-🔗 Read more: https://github.com/kpdyer/dualcoll</description>
-      <guid isPermaLink="true">https://github.com/kpdyer/dualcoll</guid>
-      <pubDate>Tue, 29 Dec 2026 17:38:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51107070</comments>
-    </item>
-    <item>
-      <title>问 HN：最好的简短但信息密集的书籍？</title>
-      <link>https://news.ycombinator.com/item?id=51109767</link>
-      <description>📝 《生命的机械》在大约 150 页中通过大量可视化解释了蛋白质是如何制造的以及许多不同的细胞机械/过程。还有其他类似的书，信息密集但简短，而不仅仅是教科书吗？就像 karpathy 一样，“每秒尤里卡斯”很高
-
-
-🔤 Original: Ask HN: Best short but information dense books?
-
-🔗 Read more: https://news.ycombinator.com/item?id=51109767</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109767</guid>
-      <pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109767</comments>
-    </item>
-    <item>
-      <title>发现系外行星 β Pictoris b 的极光射电发射</title>
-      <link>https://arxiv.org/abs/2609.16720</link>
-      <description>📝 天体物理学 &gt; 地球和行星天体物理学 arXiv:2609.16720 (astro-ph) [提交于 2026 年 9 月 15 日] 标题：发现系外行星 $β$ Pictoris b 的无线电发射 作者：Kevin N. Ortiz Ceballos、Edo Berger、Yvette Cendes。评论：32页，9张图，3张表格。
-
-
-🔤 Original: Discovery of auroral radio emission from the exoplanet β Pictoris b
-
-🔗 Read more: https://arxiv.org/abs/2609.16720</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2609.16720</guid>
-      <pubDate>Tue, 29 Dec 2026 18:48:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51108037</comments>
-    </item>
-    <item>
-      <title>540万块太阳能电池板</title>
-      <link>https://tech.marksblogg.com/american-solar-farms-v3.html</link>
-      <description>📝 四月份，我回顾了美国地面太阳能（GM-SEUS）数据集。今天，该数据集的第 3 版已发布，现在包含超过 540 万个面板。本文中的地图是使用 QGIS 版本 4.2.3 渲染的。我将使用 DuckDB 及其 H3、JSON、Lindel、Parquet 和 Spatial 扩展。
-
-
-🔤 Original: 5.4M Solar Panels
-
-🔗 Read more: https://tech.marksblogg.com/american-solar-farms-v3.html</description>
-      <guid isPermaLink="true">https://tech.marksblogg.com/american-solar-farms-v3.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:13:52 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109261</comments>
-    </item>
-    <item>
-      <title>1700 盘狂欢磁带已上传至互联网档案馆</title>
-      <link>https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</link>
-      <guid isPermaLink="true">https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</guid>
-      <pubDate>Tue, 29 Dec 2026 14:34:50 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51104263</comments>
-    </item>
-    <item>
-      <title>小、古怪、需要：从头开始构建语言模型 [视频]</title>
-      <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
-      <description>📝 Aurelie Herbelot 将展示一个完全从头开始训练微型聊天机器人的框架。她将展示最终产品是如何有缺陷、不完整和个性化的——就像人类一样。演讲将包括为哲学系列“Maschinenraum der Zukunft”构建的微型人工智能模型的演示
-
-
-🔤 Original: Small, quirky, needy: building language models from scratch [video]
-
-🔗 Read more: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
-      <pubDate>Tue, 29 Dec 2026 16:30:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51106023</comments>
-    </item>
-    <item>
-      <title>Marlin-4B、2.6 GB 模型以 115T/s 击败 Mistral 24B 和 Gemma 12B</title>
-      <link>https://github.com/simeronAI/marlin</link>
-      <description>📝 Hugging Face Marlin (marlin-kv) 是 Marlin 的官方 PyTorch 库、评估套件和开放权重模型系列：用于循环语言模型的循环 KV 内存。 Marlin-4B（2.6 GB，在 Qwen3.5-4b、256K 环境下训练）：在 Apple M4 Max 上 6 次考试平均率为 66.0%，速度为 114.9 tok/s，领先所有 &lt;= 4 GB 模型，并击败 Devstral Small 2 24B、Ministral 3（3B、8B、14B）、Gemma 4 E2B（总共 5B）、Phi-4 14B、Qwen 3-8B、
-
-
-🔤 Original: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
-
-🔗 Read more: https://github.com/simeronAI/marlin</description>
-      <guid isPermaLink="true">https://github.com/simeronAI/marlin</guid>
-      <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51105330</comments>
-    </item>
-    <item>
-      <title>我们忘记了隐私是一种手段，而不是目标[视频]</title>
-      <link>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</link>
-      <description>📝 我们忘记了隐私是一种手段，而不是目标 Carmela Troncoso 访问道德、社会和政治播放列表：“40c3”视频从这里开始/音频 41 分钟 2026-12-29 612 Fahrplan。
-
-
-🔤 Original: We have forgotten that privacy is a means, not a goal [video]
-
-🔗 Read more: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</guid>
-      <pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51108394</comments>
-    </item>
-    <item>
-      <title>ConfusedTCP：默认配置下的 Linux 远程内核内存损坏</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
-      <description>📝 由 blists 提供支持 - 更多邮件列表 请查看开源软件安全 Wiki，它与此邮件列表相对应。对邮件列表及其使用感到困惑。阅读 Wikipedia 上的邮件列表，并查看这些有关正确设置邮件格式的指南。
-
-
-🔤 Original: ConfusedTCP: Linux remote kernel memory corruption on default configuration
-
-🔗 Read more: https://www.openwall.com/lists/oss-security/2026/12/29/9</description>
-      <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-      <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109304</comments>
-    </item>
-    <item>
-      <title>欧洲的电力，实时</title>
-      <link>https://380kv.eu/</link>
-      <description>📝 预览爱沙尼亚，预览匈牙利，预览拉脱维亚，预览立陶宛，预览罗马尼亚，预览斯洛伐克，预览英国，不是我们的。阿尔巴尼亚 保加利亚 塞浦路斯 希腊 冰岛 爱尔兰 科索沃 马耳他 摩尔多瓦 黑山 北马其顿 塞尔维亚 瑞士 乌克兰。荷兰比利时卢森堡德国丹麦法国奥地利捷克西班牙意大利挪威葡萄牙瑞典克罗地亚，预览爱沙尼亚。
-
-
-🔤 Original: Europe's Electricity, Live
-
-🔗 Read more: https://380kv.eu/</description>
-      <guid isPermaLink="true">https://380kv.eu/</guid>
-      <pubDate>Tue, 29 Dec 2026 16:56:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51106419</comments>
-    </item>
-    <item>
-      <title>一个 26 年的 glibc bug 让你无需密码即可获得 root 权限</title>
-      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
-      <description>📝 我们在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 和 Arch 上重现了该错误，并帮助 glibc 修复了该错误。大多数系统仍然容易受到攻击。你受到影响了吗？韦克菲尔德的 Yigit Colakoglu、Toon Kling、Ozgun Kultekin 和 Taha Biyikli。
-
-
-🔤 Original: A 26-year-old glibc bug that gives you root without a password
-
-🔗 Read more: https://wakefield.co/research/glibc-local-privilege-escalation</description>
-      <guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
-      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109070</comments>
-    </item>
-    <item>
-      <title>32Silicon – 在 Apple Silicon 上运行 32 位 Mac 应用程序，无需 Rosetta</title>
-      <link>https://github.com/JacksonDam/32Silicon</link>
-      <description>📝 32Silicon 在 Apple 芯片上运行 32 位程序，无需 Rosetta、Wine，也无需更改程序本身。本国的。代码在运行时被翻译成arm64，并且它的OpenGL是用Metal绘制的。打补丁的游戏像以前一样从 Steam 开始，保存您的存档，然后“恢复”会撤消补丁。 32Silicon 拥有每个游戏自己的限制，每秒 100 帧，而《Feeding Frenzy》则为每秒 30 帧。
-
-
-🔤 Original: 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
-
-🔗 Read more: https://github.com/JacksonDam/32Silicon</description>
-      <guid isPermaLink="true">https://github.com/JacksonDam/32Silicon</guid>
-      <pubDate>Tue, 29 Dec 2026 05:21:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099304</comments>
-    </item>
-    <item>
-      <title>Anthropic 删除了 Claude 静默扫描您设备的功能</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <description>📝 Anthropic 删除了 Claude 静默扫描您设备的功能。未记录的“Umber Finch”模块在没有明确通知的情况下收集有关用户计算机的信息。该功能收集的信息包括有关硬件规格、安全软件甚至用户活动的详细信息。
-
-
-🔤 Original: Anthropic removes Claude feature that silently scanned your devices
-
-🔗 Read more: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
-      <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51101985</comments>
-    </item>
-    <item>
-      <title>数域上 GLₙ 的朗兰兹互易和大黎曼猜想</title>
-      <link>https://github.com/constantterm/gln</link>
-      <description>📝 马斯形式的代数性、大黎曼和动机的自同构、阿贝尔簇的方丹-马祖尔等都可以在挑战里找到。也有不拘一格的乐趣：尖头形成盖子，并发挥阿贝尔互惠的作用。
-
-
-🔤 Original: Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis
-
-🔗 Read more: https://github.com/constantterm/gln</description>
-      <guid isPermaLink="true">https://github.com/constantterm/gln</guid>
-      <pubDate>Tue, 29 Dec 2026 11:58:22 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51102377</comments>
-    </item>
-    <item>
-      <title>那些时候美军试图击落金星</title>
-      <link>https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</link>
-      <description>📝 德克萨斯州立大学天文学家、物理学名誉教授、德克萨斯州立大学系统董事会教授唐纳德·奥尔森运用他独特的天体侦查方法来追踪那些被错误识别的行星引发意想不到反应的迷人事件。 1865 年 3 月 4 日，亚伯拉罕·林肯第二次就职演说当天，金星出人意料地出现。
-
-
-🔤 Original: Those times the US military tried to shoot down the planet Venus
-
-🔗 Read more: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</description>
-      <guid isPermaLink="true">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</guid>
-      <pubDate>Tue, 29 Dec 2026 10:54:19 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51101836</comments>
     </item>
   </channel>
 </rss>

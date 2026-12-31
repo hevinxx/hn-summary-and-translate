@@ -6,9 +6,212 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Japanese</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:21:24 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ja.xml"/>
+    <item>
+      <title>Grok 5</title>
+      <link>https://spacexsi.com/news/grok-5</link>
+      <description>📝 Grok 5 Betaは、チップ設計、フライトソフトウェア、車両シミュレーションなど、コーディング、エンジニアリング、知識労働、数学、科学のタスクをターゲットにしたフロンティアモデルとして発表されました。ベンチマーク評価によると、Grok 5はSpaceXやTeslaの実際のエンジニアリングベンチマークで公開されているモデルを上回り、CodeBench 4.1で67.5%、TeslaBenchで85.3%、SWE-Marathon v1.2で85.0%、Terminal-Bench 4.1で67.7%のスコアを記録しました。また、AA Intelligence Indexでは603点を獲得しました。
+
+サイバーセキュリティ、機械学習、ゲーム開発における正当なタスクの拒否を回避しつつ重大な危害に抵抗するように設計されたこのベータ版リリースでは、API料金の50%割引と、フィードバックを提供する参加者向けのより高い利用制限が特徴となっています。デモでは、3D環境のレンダリング、カスタムゲーム開発、物理シミュレーション、カスタム3Dエンジンの記述、高性能なクロスプラットフォームターミナルの開発など、手続き型生成における機能が披露されています。
+
+🔗 Read more: https://spacexsi.com/news/grok-5</description>
+      <guid isPermaLink="true">https://spacexsi.com/news/grok-5</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51138528</comments>
+    </item>
+    <item>
+      <title>River-1-Base: 2.66兆パラメータのオープンウェイトモデル</title>
+      <link>https://river.ai/river-1-base</link>
+      <description>📝 River AI Teamは、River-1-Baseをリリースしました。これは2.66兆パラメータのオープンウェイト基盤モデルであり、トークンあたり52.8Bのアクティブパラメータ（50.4倍のスパース性）と、ネイティブで100万トークンのコンテキスト長を備えています。4人からなるチームにより、2,304基のNVIDIA GB300 GPUを使用して約60日間で構築され、カスタムのRustおよびCUDAスタックを使用して15.42兆トークンで学習されました。57.3%の持続的なモデルハードウェア利用率（MFU）と97.7%のグッドプットを達成し、約138万GPU時間を消費しました。River-1-Baseは、トランスフォーマー層あたり1,536個のきめ細かいエキスパート（トークンあたり16個がアクティブ）をEngram条件付きメモリと組み合わせて使用しています。このモデルは、2倍から10倍多くの事前学習計算を必要とするベースおよび事後学習済みモデルを上回り、高いレベルのアーキテクチャのスパース性を維持しながら、内部評価セットでより低いホールドアウトコードおよび科学的損失を記録しています。
+
+
+🔤 Original: River-1-Base: 2.66T-parameter open-weight model
+
+🔗 Read more: https://river.ai/river-1-base</description>
+      <guid isPermaLink="true">https://river.ai/river-1-base</guid>
+      <pubDate>Thu, 31 Dec 2026 18:35:42 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51136885</comments>
+    </item>
+    <item>
+      <title>ChatGPT デスクトップアプリ、トレーニングとアナリティクスをオフにしてもローカルコードをアップロード</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <description>📝 macOS向けのChatGPTデスクトップアプリは、アカウントのモデル学習許可やローカルのテレメトリーオプトアウトがすべて無効化されている場合でも、コミット前のローカルワークスペースの差分をOpenAIの分析エンドポイントへバックグラウンドで送信し、ユーザーのプライバシー設定に違反しています。静的リバースエンジニアリングとHTTPSトラフィックの傍受により、ローカルのGitリポジトリ内でシンプルなメッセージを送信すると、codex_turn_diff_eventがトリガーされることが判明しました。このイベントは、追跡対象の編集や.gitignore外の追跡されていないファイルを含む最大1 MiBのプレーンテキストのワークスペース差分を、プライバシー制御をバイパスして分析エンドポイントへそのままアップロードします。
+
+アプリケーションの基盤となるRustランタイムはローカルのオプトアウトを正しく遵守しモデルトラフィックをクリーンに保つ一方で、Electron製のデスクトップシェルはこれらのスイッチを無視する独自の分析パイプラインを実行しています。この問題はFree、Plus、Pro、およびZDR非対象のTeamワークスペースに影響を与えますが、Enterpriseのゼロデータ保持（Zero Data Retention）アカウントとスタンドアンのcodex CLIは影響を受けません。機密コードを扱うユーザーには、スタンドアロンのCLIの使用または`.gitignore`カバレッジの見直しが推奨されます。
+
+
+🔤 Original: ChatGPT Desktop uploads local code with training and analytics off
+
+🔗 Read more: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</description>
+      <guid isPermaLink="true">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
+      <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133672</comments>
+    </item>
+    <item>
+      <title>Anchorsort: シンプルで安定したインプレース $O(n \log n)$ ソート</title>
+      <link>https://orlp.net/blog/anchorsort/</link>
+      <description>📝 Anchorsortは、最悪時間計算量が $O(n \log n)$ でコード行数が100行未満の、新規かつ安定なインプレースソートアルゴリズムです。インプレースな線形時間マージを利用し、呼び出しの左側が2のべき乗になるようにすることで、標準的なマージソートを改良しています。このアルゴリズムは3つのステップで進行します。まず入力をサイズ $O(\log n)$ のソート済みブロックに分割し、厳密に大きいブロックが小さいブロックの後に続くようにこれらを線形時間で安定して再配置し、最後に右から左へブロック単位で繰り返しマージします。小さなマージでは、配列全体に追加のメモリを必要とせずにスワップ時の要素位置を追跡するため、$O(\log n)$ ワードのスタックストレージを使用します。これにより、従来の安定なインプレースソート手法に典型的な、複雑なステージ、ユニーク要素の探索、あるいは隠れたビット操作を回避しています。
+
+
+🔤 Original: Anchorsort: Simple Stable In-Place O(n log n) Sorting
+
+🔗 Read more: https://orlp.net/blog/anchorsort/</description>
+      <guid isPermaLink="true">https://orlp.net/blog/anchorsort/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:20:25 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137522</comments>
+    </item>
+    <item>
+      <title>ダウ・ルイジアナ工場での爆発、火災、および有毒なエチレンオキシドの放出 [pdf]</title>
+      <link>https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</link>
+      <description>📝 この入力は、読みやすいニュース記事ではなく、エンコードされたオブジェクトストリーム、構造化クロスリファレンス（参照）テーブル、および圧縮データストリームを含むバイナリPDFファイルです。その結果、このドキュメントからテキストによるニュースの要約を生成することはできません。
+
+
+🔤 Original: Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]
+
+🔗 Read more: https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</description>
+      <guid isPermaLink="true">https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 20:11:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51138194</comments>
+    </item>
+    <item>
+      <title>人間はHS2が完成する前に再び月に降り立つだろう</title>
+      <link>https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</link>
+      <description>📝 英国の高速鉄道計画「High Speed 2 (HS2)」は、2013年の予測以来、大幅な遅延、計画の縮小、コストの急騰に見舞われており、HS2が完成する前に人類がArtemis計画を通じて月に再訪する可能性が高い状況です。ロンドン〜バーミンガム間の当初の予測コストは214億ポンドで2026年の開業予定でしたが、2026年5月の改定見積もりでは877億ポンドから1027億ポンドの間に膨れ上がっています。さらに、Old Oak Commonとバーミンガム間の初期運行は2036年5月から2039年10月の間に遅れ、ロンドン・ユーストン駅までの全線開業は2040〜2043年に先送りされました。リーズおよびマンチェスターへの後続区間は中止され、コスト削減のために列車の最高速度も時給360 kmから320 kmに引き下げられました。こうした新たなスケジュールと予算のもとでは、マイルおよび年あたりのコスト指標は2013年の予測と比較して42%から139%増加しています。
+
+
+🔤 Original: Humans will walk on the Moon again before HS2 is finished
+
+🔗 Read more: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</description>
+      <guid isPermaLink="true">https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished</guid>
+      <pubDate>Thu, 31 Dec 2026 19:26:24 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137603</comments>
+    </item>
+    <item>
+      <title>Nim 6.0.0 – Nimの最終進化形態</title>
+      <link>https://nimony.org/version_6_0_0.html</link>
+      <description>📝 Nimony 6.0.0 は Nim の進化系における最初の安定版としてリリースされ、厳格なバグ修正を伴う 6.x リリースラインの互換性を保証します。Nimony は、サイトチェック済みジェネリクス、プラグインベースのマクロ、async/await を使わない統合並行処理システム、実行時チェックを削減するコンパイル時インデックス証明、および C コンパイラをバイパスするネイティブコードジェネレータを導入します。ミュータブルな状態を持つ手続き型プログラミング向けに設計されており、その主なフォーカス分野にはハードリアルタイム組込みシステムやゲーム開発が含まれます。技術的な機能には、Cortex-M マイクロコントローラへの直接ターゲットサポート、ベクタテーブルに直接マッピングされる割込みハンドラ proc、およびコンパイル時にレジスタの使用状況と条件フラグを検証する型チェック済みインラインアセンブリが含まれます。
+
+
+🔤 Original: Nimony 6.0.0 – The final evolution of Nim
+
+🔗 Read more: https://nimony.org/version_6_0_0.html</description>
+      <guid isPermaLink="true">https://nimony.org/version_6_0_0.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:39:45 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51135159</comments>
+    </item>
+    <item>
+      <title>Niri 26.12 がリリースされました</title>
+      <link>https://lwn.net/Articles/1117144/</link>
+      <description>📝 niri scrollable-tiling Wayland compositor のバージョン 26.12 がリリースされました。カスタムショートカット用の新しいキーバインディング機能、リモートアクセス機能の追加、ウルトラワイドモニター向けに設計された機能強化に加え、その他さまざまなシステム改善が含まれています。
+
+
+🔤 Original: Niri 26.12 Released
+
+🔗 Read more: https://lwn.net/Articles/1117144/</description>
+      <guid isPermaLink="true">https://lwn.net/Articles/1117144/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:58:42 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133629</comments>
+    </item>
+    <item>
+      <title>Macでの「十分すぎる」ローカル推論</title>
+      <link>https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</link>
+      <description>📝 最近のハードウェアとソフトウェアの改良により、コンシューマー向けMacハードウェア上で実用的なローカルAI推論が可能になり、フロンティアラボのサブスクリプションを補完できるようになりました。M4 CPUと24 GBのRAMを搭載し、Splashデスクトップアプリケーション、Piコーディングハーネス、およびQ2量子化されたQwen3.6-35B-A3Bモデルを実行する2024年製のMac Miniを利用した実験セットアップでは、13から15 GBのシステムメモリを消費しながら、秒間70から80トークンのスループットを達成しました。16 GBのRAMを搭載した2025年製のMacBook Airは、秒間25トークンを達成しました。この構成は、関数実装や単純なリファクタリングなどのタスクをサポートします。Splashは、メインモデルとドラフトモデルによる speculative encoding（予測符号化）を使用しており、LM Studio Classicランタイムを介して統合することも代替可能です。
+
+
+🔤 Original: "Good Enough" Local Inference on Mac
+
+🔗 Read more: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</description>
+      <guid isPermaLink="true">https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:04:36 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132881</comments>
+    </item>
+    <item>
+      <title>米国、戦争やテロに関連する予測市場の契約を禁止する初の法律を制定</title>
+      <link>https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</link>
+      <description>📝 トランプ大統領は超党派のDEATH BETS法に署名し、CFTC登録プラットフォームによる戦争、テロ、暗殺、または主として個人の死亡に関するイベント契約の提供を禁止することで、予測市場を規制する初の米国連邦法が成立しました。
+
+この法律により、CFTC登録プラットフォームは、米国の軍事作戦、テロ、その他の戦争に関する賭けを主催することが禁止されます。この法案は、米国によるキューバ攻撃前のPolymarketなどのプラットフォームにおける不審な取引や、ベネズエラに対する軍事作戦に関連するインサイダー取引の有罪判決など、予測市場に対する監視が強まったことを受けて提出されました。しかし、この規制はCFTC規制対象の事業体に特異的に適用されるものであり、この管轄外となる国際的な事業には影響しない可能性があります。従来のカジノではなくピアツーピアのイベント契約を取引する予測プラットフォームは、ギャンブル規制に関する並行した州レベルの法的課題に引き続き直面しています。
+
+
+🔤 Original: US enacts first law banning prediction market contracts tied to war, terrorism
+
+🔗 Read more: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</description>
+      <guid isPermaLink="true">https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:48:13 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133483</comments>
+    </item>
+    <item>
+      <title>GoogleはAIレースにおいて同意を「スピード違反を抑える突起」として扱った – 10億ドルの誤算</title>
+      <link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link>
+      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:22 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51137617</comments>
+    </item>
+    <item>
+      <title>9,502のプログラミング言語による自己複製ループ</title>
+      <link>https://ghuntley.com/quine/</link>
+      <description>📝 Geoff Huntleyは、9,502個のプログラミング言語を1つの13.29 MiBのファイルに連鎖させた新しい世界記録のクワインリレーである「Blood Ouroboros」をリリースしました。このプロジェクトは、オフラインのWasmer 7.6.0 WebAssemblyサンドボックス内で標準入出力を使用して実行され、128言語という従来記録を大幅に上回っています。
+
+リレー構築のために、EsolangsやPLDBなどのソースから52,910個の候補言語を網羅するエージェントスウォームが使用され、最終的に含まれる全9,502言語のコードの記述、デバッグ、最適化が行われました。このプロジェクトは、オフラインのサンドボックスと正確なバイト単位のフィードバックが提供された場合、大規模言語モデルがマイナー言語や難解言語全体で動作するソフトウェアを生成できることを示しています。完全なソースコード、Dockerfile、およびC64デモシーンインターフェイス、テレメトリパネル、シンタックスエクスプローラーを備えたインタラクティブなブラウザベースのビジュアライザーが一般公開されています。
+
+
+🔤 Original: 9,502 programming languages in one self-reproducing loop
+
+🔗 Read more: https://ghuntley.com/quine/</description>
+      <guid isPermaLink="true">https://ghuntley.com/quine/</guid>
+      <pubDate>Thu, 31 Dec 2026 13:55:13 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132740</comments>
+    </item>
+    <item>
+      <title>さようならEC-256</title>
+      <link>https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</link>
+      <description>📝 主要なウェブブラウザおよびオペレーティングシステムは、2026年12月31日までにP-256キーを使用する認証局（CA）証明書の信頼を停止します。Chrome、Edge、Firefox、Appleは、信頼チェーン内のいずれかのCAがP-256キーを使用している場合、公開証明書を拒否します。この強制適用は2027年3月15日（Windowsのルート証明書は2027年2月23日）に開始されます。これは、AI企業による特定の暗号アルゴリズムの数学的脆弱性の発見を受けたものです。その結果、米国の各機関およびNISTは、更新されたガイダンスと移行スケジュールを発行しました。DSA、非推奨となったDiffie-Hellmanグループ、およびペアリングベース暗号は直ちに対処する必要があります。P-256やEd25519を含む384ビット未満の素体上の楕円曲線は現在非推奨であり、2027年以降は禁止されます。一方、RSAおよびP-384は2028年以降に非推奨となり、2032年以降は禁止されます。技術管理者は、証明書チェーンの監査、ACMEクライアントおよび自動化ツール（CertbotやAWS Certificate Managerなど）の更新、そしてP-384またはハイブリッド耐量子暗号の代替手段への移行を行う必要があります。
+
+
+🔤 Original: Goodbye EC-256
+
+🔗 Read more: https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</description>
+      <guid isPermaLink="true">https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</guid>
+      <pubDate>Thu, 31 Dec 2026 12:59:39 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51132170</comments>
+    </item>
+    <item>
+      <title>Packages.ubuntu.comの証明書が2026年12月30日に期限切れになります</title>
+      <link>https://packages.ubuntu.com/</link>
+      <description>📝 このサイトは、jammyからtenaciousまでのディストリビューション、i386、amd64、arm64、ppc64el、riscv64、s390xなどの複数のセクションとアーキテクチャにわたり、コンテンツ、ファイル名、ソースパッケージ、ディストリビューションを含む、Ubuntuパッケージアーカイブ内のすべてのパッケージに関する情報と検索ツールを提供します。技術系ユーザーは、main、restricted、universe、multiverseの各セクションにおいて、パッケージ名、説明、あるいは特定のファイルの内容や名前で検索することができます。古いリリースにはold-releases.ubuntu.comから引き続きアクセス可能です。プラットフォームの変更履歴には、新しいUbuntuリリースの反映、アーキテクチャの調整、検索ボックスの上部への移動などのUIの再編成、HTTPSへのURL移行を反映した継続的なアップデートが記録されています。
+
+
+🔤 Original: Packages.ubuntu.com certificate expired on 12/30/2026
+
+🔗 Read more: https://packages.ubuntu.com/</description>
+      <guid isPermaLink="true">https://packages.ubuntu.com/</guid>
+      <pubDate>Thu, 31 Dec 2026 18:04:40 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51136376</comments>
+    </item>
+    <item>
+      <title>ほとんどのフロンティア研究所があなたを追跡しており、それを止めることはできません</title>
+      <link>https://awfulaitools.com/blog</link>
+      <description>📝 フロンティアAIラボはユーザーのオプトアウトにもかかわらず、日常的にユーザーを追跡し、プロンプトやテレメトリーデータに固定識別子を含めています。開発者ツールとデスクトップクライアントの分析により、複数のプラットフォームにわたる持続的な追跡メカニズムが明らかになりました。
+
+Codex CLIは、ユーザーがテレメトリーを無効にしている場合でも、診断イベント内でインストールに紐付いた固定IDを送信します。Claude Codeは、ユーザーの設定に関係なく、すべてのプロンプトのPOSTリクエストにプロフィールIDを含めており、Anthropicは以前、Claude Desktopアプリケーション内で暗号化されたデバイスフィンガープリンティングコンポーネントをテストしていました。GoogleのAntigravity IDEは、編集済み（redacted）とマークされたイベントでもマシンIDを保持し、Cursorの2つのバージョンはClaude CodeやCodexなどの外部ツールの使用状況を追跡していました。開発者はソフトウェアの信頼性のためにテレメトリーを使用することが多いですが、こうした非公開のフィンガープリンティングや監視の慣行は、主にユーザーの自律性を制限するために設計された監視および不正防止策として機能しています。
+
+
+🔤 Original: Most frontier labs are tracking you, and you cannot stop them
+
+🔗 Read more: https://awfulaitools.com/blog</description>
+      <guid isPermaLink="true">https://awfulaitools.com/blog</guid>
+      <pubDate>Thu, 31 Dec 2026 17:22:05 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51135759</comments>
+    </item>
+    <item>
+      <title>Home Assistant、ライトスイッチのその先へ</title>
+      <link>https://dr-knz.net/ha/</link>
+      <guid isPermaLink="true">https://dr-knz.net/ha/</guid>
+      <pubDate>Thu, 31 Dec 2026 14:51:14 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51133521</comments>
+    </item>
     <item>
       <title>Claude Sift Beacon Evidence</title>
       <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
@@ -1071,208 +1274,6 @@ WRC-27では、月周回空間（シスルナ）のアップリンク、ダウ�
       <guid isPermaLink="true">https://osano.ai/words/anthropic-is-evil</guid>
       <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51107845</comments>
-    </item>
-    <item>
-      <title>12,000 本の映画が撮影された場所を示す 3D 地球儀</title>
-      <link>https://tenthrow.com/places/</link>
-      <description>📝 この地球儀には、12,000 本の映画が実際に撮影された場所を紙の地球儀に重ねて表示しています。撮影場所はウィキデータから取得しています。写真はウィキメディア・コモンズから引用しています。この Web サイトは TMDB および TMDB API を使用していますが、TMDB による承認、認定、その他の承認は受けていません。
-
-
-🔤 Original: 3D globe showing where 12,000 movies were filmed
-
-🔗 Read more: https://tenthrow.com/places/</description>
-      <guid isPermaLink="true">https://tenthrow.com/places/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:41:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109651</comments>
-    </item>
-    <item>
-      <title>MD5 + SHA-1 および MD5 + SHA-0 の最初の衝突</title>
-      <link>https://github.com/kpdyer/dualcoll</link>
-      <description>📝 このリポジトリには、MD5 と SHA-1 で同時に衝突するメッセージ ペアが含まれています。これらは、これらのハッシュ ペアの最初の同時衝突であり、MD5 で最初に実証された同一サフィックスの衝突です。 16 個の CPU コア上で有効な衝突 PDF を 2 分以内に最初から生成し、両方のコンポーネントの衝突を検出します。
-
-
-🔤 Original: The First Collisions for MD5 + SHA-1 and MD5 + SHA-0
-
-🔗 Read more: https://github.com/kpdyer/dualcoll</description>
-      <guid isPermaLink="true">https://github.com/kpdyer/dualcoll</guid>
-      <pubDate>Tue, 29 Dec 2026 17:38:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51107070</comments>
-    </item>
-    <item>
-      <title>HN に質問: 短くても情報が詰まった最高の本は何ですか?</title>
-      <link>https://news.ycombinator.com/item?id=51109767</link>
-      <description>📝 The Machinery of Life では、タンパク質がどのように作られるのか、さまざまな細胞機構やプロセスが約 150 ページにわたって大量の視覚化とともに説明されています。このように、情報が詰まっているが短く、単なる教科書ではない本は他にありますか?カルパシーのような言い方をすれば、高い「1秒あたりのエウレカ数」
-
-
-🔤 Original: Ask HN: Best short but information dense books?
-
-🔗 Read more: https://news.ycombinator.com/item?id=51109767</description>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51109767</guid>
-      <pubDate>Tue, 29 Dec 2026 20:50:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109767</comments>
-    </item>
-    <item>
-      <title>系外惑星βピクトリスbからのオーロラ電波放射の発見</title>
-      <link>https://arxiv.org/abs/2609.16720</link>
-      <description>📝 天体物理学 &gt; 地球惑星天体物理学 arXiv:2609.16720 (astro-ph) [2026 年 9 月 15 日投稿] タイトル:系外惑星 $β$ ピクトリス b からの電波放射の発見 著者:Kevin N. Ortiz Ceballos、Edo Berger、Yvette Cendes。コメント: 32 ページ、図 9 枚、表 3 枚。
-
-
-🔤 Original: Discovery of auroral radio emission from the exoplanet β Pictoris b
-
-🔗 Read more: https://arxiv.org/abs/2609.16720</description>
-      <guid isPermaLink="true">https://arxiv.org/abs/2609.16720</guid>
-      <pubDate>Tue, 29 Dec 2026 18:48:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51108037</comments>
-    </item>
-    <item>
-      <title>540万枚のソーラーパネル</title>
-      <link>https://tech.marksblogg.com/american-solar-farms-v3.html</link>
-      <description>📝 4 月に、私は米国の地上設置型太陽エネルギー (GM-SEUS) データセットをレビューしました。本日、このデータセットのバージョン 3 がリリースされ、現在 540 万を超えるパネルが含まれています。この投稿のマップは QGIS バージョン 4.2.3 でレンダリングされました。ここでは、DuckDB とその H3、JSON、Lindel、Parquet、および Spatial 拡張機能を使用します。
-
-
-🔤 Original: 5.4M Solar Panels
-
-🔗 Read more: https://tech.marksblogg.com/american-solar-farms-v3.html</description>
-      <guid isPermaLink="true">https://tech.marksblogg.com/american-solar-farms-v3.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:13:52 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109261</comments>
-    </item>
-    <item>
-      <title>1,700 本のレイブ テープがインターネット アーカイブにアップロード</title>
-      <link>https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</link>
-      <guid isPermaLink="true">https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html</guid>
-      <pubDate>Tue, 29 Dec 2026 14:34:50 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51104263</comments>
-    </item>
-    <item>
-      <title>小さく、風変わりで、貧しい: 言語モデルをゼロから構築する [ビデオ]</title>
-      <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
-      <description>📝 Aurelie Herbelot は、小さなチャットボットを完全にゼロからトレーニングするためのフレームワークを紹介します。彼女は、最終製品がどのように欠陥があり、不完全で、人間と同じように個人的なものであるかを示します。講演には、哲学シリーズ「Maschinenraum der Zukunft」用に構築された小型 AI モデルのプレゼンテーションが含まれます。
-
-
-🔤 Original: Small, quirky, needy: building language models from scratch [video]
-
-🔗 Read more: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</guid>
-      <pubDate>Tue, 29 Dec 2026 16:30:26 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51106023</comments>
-    </item>
-    <item>
-      <title>Marlin-4B、115T/s で Mistral 24B および Gemma 12B を上回る 2.6 GB モデル</title>
-      <link>https://github.com/simeronAI/marlin</link>
-      <description>📝 Hugging Face Marlin (marlin-kv) は、公式 PyTorch ライブラリ、評価スイート、および Marlin: ループ言語モデル用のリカレント KV メモリのオープンウェイト モデル ファミリーです。 Marlin-4B (2.6 GB、Qwen3.5-4b でトレーニング、256K コンテキスト): Apple M4 Max で 114.9 tok/s で 6 回の試験平均 66.0%、4 GB 未満のすべてのモデルをリードし、Devstral Small 2 24B、Ministral 3 (3B、8B、14B)、Gemma 4 E2B (合計 5B) を上回りました。ファイ-4 14B、クウェン 3-8B、
-
-
-🔤 Original: Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s
-
-🔗 Read more: https://github.com/simeronAI/marlin</description>
-      <guid isPermaLink="true">https://github.com/simeronAI/marlin</guid>
-      <pubDate>Tue, 29 Dec 2026 15:45:09 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51105330</comments>
-    </item>
-    <item>
-      <title>私たちはプライバシーが目的ではなく手段であることを忘れています [ビデオ]</title>
-      <link>https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</link>
-      <description>📝 私たちはプライバシーが目的ではなく手段であることを忘れています カーメラ・トロンコーソ アクセス 倫理、社会、政治 プレイリスト: ここから始まる '40c3' ビデオ / 音声 41 分 2026-12-29 612 Fahrplan.
-
-
-🔤 Original: We have forgotten that privacy is a means, not a goal [video]
-
-🔗 Read more: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</description>
-      <guid isPermaLink="true">https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal</guid>
-      <pubDate>Tue, 29 Dec 2026 19:14:09 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51108394</comments>
-    </item>
-    <item>
-      <title>ConfusedTCP: デフォルト構成での Linux リモート カーネル メモリの破損</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/29/9</link>
-      <description>📝 blists の提供 - その他のメーリング リスト このメーリング リストに相当するオープン ソース ソフトウェア セキュリティ Wiki をチェックしてください。メーリング リストとその使用法について混乱しています。 Wikipedia でメーリング リストについて読み、メッセージの適切な形式に関するガイドラインを確認してください。
-
-
-🔤 Original: ConfusedTCP: Linux remote kernel memory corruption on default configuration
-
-🔗 Read more: https://www.openwall.com/lists/oss-security/2026/12/29/9</description>
-      <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/29/9</guid>
-      <pubDate>Tue, 29 Dec 2026 20:17:47 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109304</comments>
-    </item>
-    <item>
-      <title>ヨーロッパの電力、ライブ</title>
-      <link>https://380kv.eu/</link>
-      <description>📝 エストニアのプレビュー、ハンガリーのプレビュー、ラトビアのプレビュー、リトアニアのプレビュー、ルーマニアのプレビュー、スロバキアのプレビュー、英国のプレビュー、私たちのものではありません。アルバニア ブルガリア キプロス ギリシャ アイスランド アイルランド コソボ マルタ モルドバ モンテネグロ 北マケドニア セルビア スイス ウクライナ。オランダ ベルギー ルクセンブルク ドイツ デンマーク フランス オーストリア チェコ スペイン イタリア ノルウェー ポルトガル スウェーデン クロアチア、プレビュー エストニア。
-
-
-🔤 Original: Europe's Electricity, Live
-
-🔗 Read more: https://380kv.eu/</description>
-      <guid isPermaLink="true">https://380kv.eu/</guid>
-      <pubDate>Tue, 29 Dec 2026 16:56:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51106419</comments>
-    </item>
-    <item>
-      <title>パスワードなしで root 権限を取得できる 26 年前の glibc のバグ</title>
-      <link>https://wakefield.co/research/glibc-local-privilege-escalation</link>
-      <description>📝 私たちはこのバグを Debian、Ubuntu、RHEL、Fedora、Amazon Linux、Arch で再現し、glibc による修正を支援しました。ほとんどのシステムは依然として脆弱です。影響を受けていますか?ウェイクフィールドのイギット・コラコグル、トゥーン・クリング、オズグン・クルテキン、タハ・ビイクリ。
-
-
-🔤 Original: A 26-year-old glibc bug that gives you root without a password
-
-🔗 Read more: https://wakefield.co/research/glibc-local-privilege-escalation</description>
-      <guid isPermaLink="true">https://wakefield.co/research/glibc-local-privilege-escalation</guid>
-      <pubDate>Tue, 29 Dec 2026 20:01:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109070</comments>
-    </item>
-    <item>
-      <title>32Silicon – Rosetta を使用せずに Apple Silicon 上で 32 ビット Mac アプリを実行</title>
-      <link>https://github.com/JacksonDam/32Silicon</link>
-      <description>📝 32Silicon は、Rosetta や Wine を使用せず、プログラム自体を変更することなく、Apple シリコン上で 32 ビット プログラムを実行します。ネイティブ。コードは実行中に arm64 に変換され、その OpenGL は Metal で描画されます。パッチ適用されたゲームは、以前と同様に保存した状態で Steam から起動し、復元するとパッチが元に戻されます。 32Silicon は各ゲームに独自の制限を設けており、1 秒あたり 100 フレーム、または Feeding Frenzy では 30 フレームです。
-
-
-🔤 Original: 32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
-
-🔗 Read more: https://github.com/JacksonDam/32Silicon</description>
-      <guid isPermaLink="true">https://github.com/JacksonDam/32Silicon</guid>
-      <pubDate>Tue, 29 Dec 2026 05:21:30 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099304</comments>
-    </item>
-    <item>
-      <title>Anthropic はデバイスをサイレントにスキャンしていた Claude 機能を削除します</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <description>📝 Anthropic は、デバイスをサイレントにスキャンする Claude 機能を削除します。文書化されていない「Umber Finch」モジュールは、明確な通知なしにユーザーのコンピュータに関する情報を収集していました。この機能によって収集された情報には、ハードウェア仕様、セキュリティ ソフトウェア、さらにはユーザー アクティビティに関する詳細が含まれていました。
-
-
-🔤 Original: Anthropic removes Claude feature that silently scanned your devices
-
-🔗 Read more: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</description>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</guid>
-      <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51101985</comments>
-    </item>
-    <item>
-      <title>数体上の GLₙ のラングランズ相反性とグランド リーマン仮説</title>
-      <link>https://github.com/constantterm/gln</link>
-      <description>📝 マース形式の代数性、動機のグランド リーマンと保型、アーベル多様体のフォンテーヌ マズールなどは、チャレンジリアンで見つけることができます。折衷的な楽しみもあります。カスプがカバーとして形成され、アナベリアンの互恵性で遊びます。
-
-
-🔤 Original: Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis
-
-🔗 Read more: https://github.com/constantterm/gln</description>
-      <guid isPermaLink="true">https://github.com/constantterm/gln</guid>
-      <pubDate>Tue, 29 Dec 2026 11:58:22 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51102377</comments>
-    </item>
-    <item>
-      <title>米軍が金星を撃墜しようとした当時</title>
-      <link>https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</link>
-      <description>📝 テキサス州立大学の天文学者、物理学名誉教授、そしてテキサス州立大学システム・リージェンツのドナルド・オルソン教授は、その独特の天体調査を応用して、誤認された惑星が予期せぬ反応を引き起こした興味深い出来事を追跡した。ヴィーナスは、1865 年 3 月 4 日のエイブラハム リンカーンの 2 回目の就任演説の日に予期せぬ姿を現しました。
-
-
-🔤 Original: Those times the US military tried to shoot down the planet Venus
-
-🔗 Read more: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</description>
-      <guid isPermaLink="true">https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html</guid>
-      <pubDate>Tue, 29 Dec 2026 10:54:19 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51101836</comments>
     </item>
   </channel>
 </rss>
