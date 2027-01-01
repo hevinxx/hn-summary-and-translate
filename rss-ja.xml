@@ -6,9 +6,108 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Japanese</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:41:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:37:33 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ja.xml"/>
+    <item>
+      <title>localhost には自動サブドメインがあります</title>
+      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</link>
+      <description>📝 localhost ドメインは、ネストされたサブドメインを含め、すべてが 127.0.0.1 に名前解決される自動サブドメイン機能を備えています。この機能は、複数のドメインを伴う複雑なウェブアプリケーションやサービスの開発に役立ちます。これらのサブドメインを使用することで、開発者は /etc/hosts ファイルを編集する必要性を回避できます。さらに、ブラウザは HTTPS なしでもこれらのドメインを自動的にセキュアとして扱うため、セキュアな接続時と同様にウェブサービスがシームレスに機能します。
+
+
+🔤 Original: localhost has automatic subdomains
+
+🔗 Read more: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</description>
+      <guid isPermaLink="true">https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:46:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51146184</comments>
+    </item>
+    <item>
+      <title>Codex Desktopは、アナリティクスが無効になっているにもかかわらず、生のGit diffをアナリティクスに送信している</title>
+      <link>https://github.com/openai/codex/issues/71902</link>
+      <description>📝 Codex デスクトップアプリは、分析機能がローカルおよびユーザーの ChatGPT アカウント設定の両方で明示的に無効化されている場合でも、生データの Git diff を分析エンドポイントに送信します。
+
+使い捨ての Git リポジトリを使用した Linux バージョン 26.1218.102019 のテストでは、オプトアウト設定にもかかわらず、アプリケーションは `codex_turn_diff_event` データを含む HTTP POST リクエストを送信し、HTTP 200 ステータスコードを返しました。送信されたデータには、モデルプロンプトに含まれておらず、実行されたコーディングタスクとも無効な、事前に変更された、追跡されていない、および無視されたファイルからの生の diff コンテンツが含まれていました。これには、認証情報の形式をした合成文字列も含まれていました。同時に、ランタイムモデルリクエストにより、ネイティブ分析クライアントが同じ操作ターンに対して無効であると報告していることが確認されました。Git ステータスパーサ、分析シリアライザ、および関連するプロダクション機能は、Linux と macOS のリリース間でバイト単位で同一であることが検証されました。
+
+
+🔤 Original: Codex Desktop sends raw Git diffs to analytics with analytics disabled
+
+🔗 Read more: https://github.com/openai/codex/issues/71902</description>
+      <guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
+      <pubDate>Fri, 01 Jan 2027 07:21:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143884</comments>
+    </item>
+    <item>
+      <title>Amazonで販売されていたおもちゃのスマートフォンに、外部と通信してテキストメッセージを送信する隠しプログラムが仕込まれていた。</title>
+      <link>https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</link>
+      <description>📝 KOKODI PH05「キッズトイ スマートフォン」を調査した研究者が、SIMカードのIMSIを送信し、サーバーから要求されたテキストメッセージを処理するように設計された隠しソフトウェアを発見した。ただし、調査された個体には、ネットワークに接続するためのSIMスロット、eSIM、アンテナが搭載されていなかった。
+
+標準的なモバイルデバイスから流用されたとみられるこのファームウェアは、MediaTek MT2503CメインチップとGigaDevice 16 MBソフトウェアチップを搭載して動作する。通常の携帯電話のメニューの残骸や、累計20日間の通電後にチェックインするように設定された休止状態のバックグラウンドプログラムが含まれている。研究者はまた、エミュレーターでテストされた他の5つの電話モデルのファームウェアでも同じプログラムを特定した。レビューされたおもちゃのハードウェアにはWi-Fi機能がなく、ソフトウェアではBluetoothが無効になっている。
+
+
+🔤 Original: A toy phone sold on Amazon had a hidden program in it to check in and send texts
+
+🔗 Read more: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</description>
+      <guid isPermaLink="true">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</guid>
+      <pubDate>Fri, 01 Jan 2027 08:13:18 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51144190</comments>
+    </item>
+    <item>
+      <title>Dow、ミシシッピ川に発がん性の疑いがある毒素を過去最高量放出して廃棄</title>
+      <link>https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</link>
+      <description>📝 ルイジアナ州ハンビルのダウ・ケミカルの工場が、2024年に発がん性の疑いがある1,4-ジオキサン40トン以上を大気中およびミシシッピ川へ違法に放出しました。これは、過去30年近くでEPAに報告された中で最大規模の毒性物質の排出となります。このインシデントは一般には気づかれず、規制当局もその影響を評価しませんでした。ルイジアナ州環境品質局は、罰金を科す代わりに、同施設の空気排出規制を緩和し、以前の許容限度を4倍に引き上げました。ルイジアナ州には1,4-ジオキサンに関する水質制限がなく、ダウ社は廃水中の同化学物質のテストを義務付けられていません。この排出は、標準的な水処理ではこの毒素を除去できないため、ニューオーリンズを含む下流の約100万人の飲料水を脅かしています。調査の結果、保健当局と水道局はダウ社の財政支援を受けて飲料水の検査を実施することを約束し、弁護士らは市民訴訟の提起意向通知書を発出しました。
+
+
+🔤 Original: Dow dumped record amount of likely cancer-causing toxin into Mississippi River
+
+🔗 Read more: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</description>
+      <guid isPermaLink="true">https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</guid>
+      <pubDate>Fri, 01 Jan 2027 05:54:22 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143406</comments>
+    </item>
+    <item>
+      <title>HNへの共有: Anthropicのメールアドレスは一切変更できません</title>
+      <link>https://news.ycombinator.com/item?id=51145835</link>
+      <description>📝 Anthropicでは現在、個人用Claudeアカウントに登録されているメールアドレスの変更を許可していません。そのため、登録したメールアドレスにアクセスできなくなったユーザーは、アドレスを更新することも、そのアドレスに送信されたエクスポート済みのデータにアクセスすることもできません。
+
+Anthropicの公式サポートドキュメントによると、この制限に対する必須の回避策として、ユーザーはデータをエクスポートし、既存のサブスクリプションを解約し、ロックされたアカウントを削除し、別のメールアドレスで新しいアカウントを作成し、データを新しいアカウントに手動でインポートする必要があります。他の多くの主要なサービスプロバイダーとは異なり、Anthropicはアカウントのロックアウトを防ぐために、複数のメールアドレスを1つの個人用アカウントに紐付ける機能をサポートしていません。
+
+
+🔤 Original: Tell HN: You can't ever change your Anthropic email
+
+🔗 Read more: https://news.ycombinator.com/item?id=51145835</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:37 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51145835</comments>
+    </item>
+    <item>
+      <title>歴史的なソースコードを公開してはいけない方法 (2024)</title>
+      <link>https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</link>
+      <description>📝 Microsoftによる最近のMS-DOS 4.00/4.01のソースコードのリリース（必要なビルドツールを含み、Binary Adaptation Kit (BAK)に由来する）は、Gitでの不適切な処理のために、クリーンにビルドできません。Gitのタイムスタンプ保持の欠如と、歴史的な非UTF-8ファイルおよびコードページ437の文字の不適切な変換が、ビルドの失敗とデータの破損を引き起こしました。具体的には、ファイルの変換によって導入されたUNIXスタイルの改行文字とUTF-8の置換文字が、MASMアセンブラの行長制限を超過させ、`src\SELECT\USA.INF`のようなファイル内のバイト配列を破壊しました。さらに、タイムスタンプの破壊は、コードの正確な由来を不明瞭にしています。これは、最初の1988年6月のPC DOS 4.0のリリースではなく、1988年8月の静かなDOS 4.01のアップデートに一致しています。技術的な批評家たちは、歴史的なソースコードはGitにインポートするのではなく、タイムスタンプとバイトの整合性が保たれたまま、未変更のアーカイブ（ZIPやtarなど）として配布されるべきであると強調しています。
+
+
+🔤 Original: How not to release historic source code (2024)
+
+🔗 Read more: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</description>
+      <guid isPermaLink="true">https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:23:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51146010</comments>
+    </item>
+    <item>
+      <title>Show HN: 12ヶ月すべてを壁掛けカレンダーのようにスクロールなしで1つの画面に表示する</title>
+      <link>https://github.com/ianchitdas/Cadence</link>
+      <description>📝 Cadenceは、スクロールなしで12か月すべてを1つの連続した31列のウォールグリッドに表示する、ローカルのWindows用年間プランナーデスクトップアプリです。Tauri、システムWebView2ランタイム、バンドルされたInterフォント、SQLiteを使用して構築されており、外部サービスやアカウントなしで完全にオフラインで動作します。
+
+このアプリは、複数年にわたるスパンや月をまたぐ境界を含め、日付範囲全体でのイベントの作成、ドラッグ、サイズ変更、編集、削除をサポートしています。ユーザーはカスタムカラーでカテゴリを管理し、イベントごとにそれを上書きし、カウントバッジで混雑している日を表示し、ライト、ダーク、および集中モードを切り替えることができます。データは`%LOCALAPPDATA%\studio.cadence.yearplanner\cadence.sqlite3`のSQLiteデータベースにローカル保存され、ローカルのJSONエクスポートとトランザクション復元をサポートしています。ソースからビルドするには、Node.js、Windows MSVCターゲットを持つRust、Visual Studio Build Tools、およびWebView2ランタイムが必要です。
+
+
+🔤 Original: Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
+
+🔗 Read more: https://github.com/ianchitdas/Cadence</description>
+      <guid isPermaLink="true">https://github.com/ianchitdas/Cadence</guid>
+      <pubDate>Fri, 01 Jan 2027 10:46:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51145206</comments>
+    </item>
     <item>
       <title>The Last Shelf – Anna's Archiveを分散化するプロジェクト</title>
       <link>https://thelastshelf.org/</link>
@@ -1190,93 +1289,6 @@ WRC-27では、月周回空間（シスルナ）のアップリンク、ダウ�
       <guid isPermaLink="true">https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</guid>
       <pubDate>Wed, 30 Dec 2026 04:23:57 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51114340</comments>
-    </item>
-    <item>
-      <title>Show HN: VG – CPUとGPU向けの異種混合並列言語</title>
-      <link>https://github.com/Kaiyao-Ge/vg-api</link>
-      <description>📝 VGは、CPUとGPUにわたる異種混合並列計算のために設計された実験的なプログラミング言語です。一貫したparallel for構文を使用して、CPU関数で作業を調整し、GPU関数で行列要素、グリッドセル、またはフラグメントを反復処理します。コンパイラは関数の読み取りと書き込みに基づいて実行プランを自動的に生成し、ランタイムはストレージ、メモリ転送、同期を管理します。VGは、ネイティブCPU実行とVulkan 1.3デバイスの両方をターゲットにすることをサポートしています。技術的な詳細には、流体シミュレーションで配列の値を分離したままにすることや、CPUとGPU間の非同期実行を管理することなど、データ依存関係の自動処理が含まれます。この言語には、流体シミュレーションやパーティクルレンダリングから、Tiny Shakespeareを用いたAdamWによるGPT-2モデルのトレーニングに至るまでの例が含まれており、RTX 5070上で1,000ステップにわたりバリデーションロスを1バイトあたり5.55から2.13natsに削減することを達成しています。
-
-
-🔤 Original: Show HN: VG – A heterogeneous parallel language for CPUs and GPUs
-
-🔗 Read more: https://github.com/Kaiyao-Ge/vg-api</description>
-      <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113247</comments>
-    </item>
-    <item>
-      <title>AIアーティストの崩壊：Spotifyの主要なAIアーティスト、6ヶ月でリスナーの68%を失う</title>
-      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-      <description>📝 Spotifyの最大のAI生成音楽アクトは、6ヶ月間で月間リスナーの総数が68%減少し、2026年6月の1,730万人から12月には5,500万人に急減した。
-
-追跡データによると、複数のジャンルやアーティストで聴取者の減少が見られる。主な下落としては、V A E L O R Aが87%減、Red Villageが81%減、The Naughty Jukeboxが80%減となった。一方で、既存楽曲のAIカバーはリスナーの維持率が高く、mikeeysmindの「Papaoutai (Afro Soul)」は20%の減少にとどまり、1,270万人の月間リスナーを維持した。また、人間が作詞しSuno生成のボーカルで制作されたMEOMURUの「The Adult I Dreamed Of」といった地域的成功も現れ、11月には韓国のMelonチャートで1位を獲得し、12月下旬には49.7万人の月間リスナーを集めた。さらに、Billboardの年間ホット・ゴスペル・ソングス・チャートには、4つのAIアクトによる7曲がランクインした。
-
-
-🔤 Original: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
-
-🔗 Read more: https://soullessmusic.com/articles/biggest-ai-artists-december-2026</description>
-      <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
-      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113632</comments>
-    </item>
-    <item>
-      <title>最終防衛線および課題としてマークル ツリーを使用する</title>
-      <link>https://blog.magnolia-ca.eu/signer/</link>
-      <description>📝 Merkle Tree 証明書は、証明書発行プロセスに透明性を統合します。証明書が署名されたログに存在しない場合、その証明書は単に存在しません。攻撃者が誤って発行された証明書を入手できても、それをログから隠すことができない場合、これは正規の Web サイト所有者がこれを検出できることを意味します。
-
-
-🔤 Original: Using Merkle trees as a final line of defense and a challenge
-
-🔗 Read more: https://blog.magnolia-ca.eu/signer/</description>
-      <guid isPermaLink="true">https://blog.magnolia-ca.eu/signer/</guid>
-      <pubDate>Tue, 29 Dec 2026 03:01:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098273</comments>
-    </item>
-    <item>
-      <title>Postgres の開発方法</title>
-      <link>https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</link>
-      <guid isPermaLink="true">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:16:18 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109285</comments>
-    </item>
-    <item>
-      <title>HN を表示: メルボルンを 3D で表示し、本物のトラム、電車、バスがライブで移動します。</title>
-      <link>https://melb.now/</link>
-      <description>📝 メルボルンの 3D ライブマップ。すべてのトラム、電車、V/Line サービス、バスが現在もそのルートに沿って運行しています。都市は調査された建物から構築され、本物の太陽によって照らされます。任意の乗り物を選んで一緒に乗ったり、通りに降りて歩いたり、停留所に立って予定を確認したりできます。
-
-
-🔤 Original: Show HN: Melbourne in 3D, with its real trams, trains and buses moving live
-
-🔗 Read more: https://melb.now/</description>
-      <guid isPermaLink="true">https://melb.now/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099219</comments>
-    </item>
-    <item>
-      <title>科学者は魚の細胞をレーザーに変えた</title>
-      <link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</link>
-      <description>📝 昨年、私たちは、虹色のクジャクの羽を複数回染色するとレーザー光を発する可能性があることを報告しました。今回、同じチームがネオンテトラ (カラフルな観賞魚) の細胞からレーザー放射を生成しました。明るい虹色の輝きは、材料の構造に由来しています。
-
-
-🔤 Original: Scientists turned fish cells into lasers
-
-🔗 Read more: https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</description>
-      <guid isPermaLink="true">https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:10:38 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098743</comments>
-    </item>
-    <item>
-      <title>おっと、彼らはまたやってしまった</title>
-      <link>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</link>
-      <description>📝 40C3: Model Citizens Streaming Relive: おっと、またやりました ダウンロード ここをクリックして、この Relive 録画をダウンロードしてください。これは未処理のストリームダンプです。最終リリースはすぐに続きます。気をつけて！これはストリームダンプです。
-
-
-🔤 Original: Oooops they did it again
-
-🔗 Read more: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</description>
-      <guid isPermaLink="true">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</guid>
-      <pubDate>Wed, 30 Dec 2026 00:04:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51112272</comments>
     </item>
   </channel>
 </rss>

@@ -6,9 +6,108 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Korean</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:41:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:37:33 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-ko.xml"/>
+    <item>
+      <title>localhost는 자동으로 서브도메인을 생성합니다</title>
+      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</link>
+      <description>📝 localhost 도메인은 중첩된 서브도메인을 포함하여 모두 127.0.0.1로 해결되는 자동 서브도메인 기능을 제공합니다. 이 기능은 여러 도메인을 포함하는 복잡한 웹 애플리케이션과 서비스를 개발하는 데 유용합니다. 이러한 서브도메인을 사용함으로써 개발자는 /etc/hosts 파일을 편집할 필요성을 우회할 수 있습니다. 또한 브라우저는 HTTPS가 없어도 이러한 도메인을 자동으로 안전한 것으로 처리하므로, 웹 서비스가 보안 연결을 통한 경우처럼 원활하게 작동할 수 있습니다.
+
+
+🔤 Original: localhost has automatic subdomains
+
+🔗 Read more: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</description>
+      <guid isPermaLink="true">https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:46:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51146184</comments>
+    </item>
+    <item>
+      <title>Codex Desktop은 분석 기능이 비활성화된 상태에서도 원시 Git diff를 분석 서버로 전송합니다.</title>
+      <link>https://github.com/openai/codex/issues/71902</link>
+      <description>📝 Codex Desktop 앱은 로컬 및 사용자의 ChatGPT 계정 설정 모두에서 분석 기능이 명시적으로 비활성화된 경우에도 원시 Git diff를 분석 엔드포인트로 전송합니다.
+
+일회용 Git 저장소를 사용하는 Linux 버전 26.1218.102019 테스트에서, 해당 애플리케이션은 수신 거부 설정에도 불구하고 HTTP 200 상태 코드를 반환하는 `codex_turn_diff_event` 데이터가 포함된 HTTP POST 요청을 보냈습니다. 전송된 데이터에는 모델 프롬프트에 포함되지도 않았고 실행된 코딩 작업과도 관련이 없는, 인위적으로 생성된 자격 증명 형태의 문자열을 포함하여 기존에 수정되었고 추적되지 않으며 무시된 파일의 원시 diff 콘텐츠가 포함되어 있었습니다. 동시에, 런타임 모델 요청을 통해 네이티브 분석 클라이언트가 동일한 작업 전환에 대해 비활성화된 것으로 스스로 보고함을 확인했습니다. Git 상태 파서, 분석 직렬화기 및 관련 프로덕션 함수는 Linux와 macOS 릴리스 간에 바이트 단위로 동일한 것으로 검증되었습니다.
+
+
+🔤 Original: Codex Desktop sends raw Git diffs to analytics with analytics disabled
+
+🔗 Read more: https://github.com/openai/codex/issues/71902</description>
+      <guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
+      <pubDate>Fri, 01 Jan 2027 07:21:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143884</comments>
+    </item>
+    <item>
+      <title>아마존에서 판매된 장난감 전화기에서 체크인하고 문자를 전송하는 숨겨진 프로그램이 발견되었습니다.</title>
+      <link>https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</link>
+      <description>📝 KOKODI PH05 "Kids Toys Smartphone"을 조사한 한 연구원은 SIM 카드의 IMSI를 보고하고 서버가 요청한 문자 메시지를 처리하도록 설계된 숨겨진 소프트웨어를 발견했습니다. 비록 조사된 기기에는 네트워크에 연결할 수 있는 SIM 슬롯, eSIM, 안테나가 없었지만 말입니다.
+
+표준 모바일 기기에서 재용도된 것으로 보이는 이 펌웨어는 GigaDevice 16 MB 소프트웨어 칩과 쌍을 이루는 MediaTek MT2503C 메인 칩에서 실행됩니다. 여기에는 기존 휴대전화 메뉴의 잔재와 함께, 전원이 켜진 상태로 누적 20일이 지나면 체크인하도록 설정된 휴면 상태의 백그라운드 프로그램이 포함되어 있습니다. 연구원은 또한 에뮬레이터에서 테스트한 다른 5개 휴대폰 모델의 펌웨어에서도 동일한 프로그램을 확인했습니다. 검토된 장난감 하드웨어에는 Wi-Fi 기능이 없고 소프트웨어에서 블루투스도 비활성화되어 있습니다.
+
+
+🔤 Original: A toy phone sold on Amazon had a hidden program in it to check in and send texts
+
+🔗 Read more: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</description>
+      <guid isPermaLink="true">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</guid>
+      <pubDate>Fri, 01 Jan 2027 08:13:18 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51144190</comments>
+    </item>
+    <item>
+      <title>다우(Dow), 미시시피강(Mississippi River)에 암 유발 가능성이 있는 독성 물질 역대 최고치 무단 방류</title>
+      <link>https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</link>
+      <description>📝 루이지애나주 한빌에 위치한 다우 케미칼(Dow Chemical) 공장은 2024년 동안 발암 추정 물질인 1,4-다이옥산 40톤 이상을 대기와 미시시피강으로 불법 배출했으며, 이는 거의 30년 만에 EPA에 보고된 해당 독성 물질의 최대 배출량에 해당합니다. 규제 당국이 그 영향을 평가하지 않는 동안 이 사건은 대중에게 알려지지 않았습니다. 루이지애나주 환경부는 벌금을 부과하는 대신 해당 시설의 대기 배출 규제를 완화하여 기존 허용 한도를 4배로 늘렸습니다. 루이지애나주에는 1,4-dioxane에 대한 수질 기준이 없으며, 다우는 폐수 내 해당 화학 물질을 테스트할 의무가 없습니다. 이번 배출 사고는 표준 수처리 시설로는 해당 독성 물질을 제거할 수 없기 때문에 뉴올리언스를 포함한 하류 지역의 약 100만 명의 식수를 위협하고 있습니다. 조사 이후, 보건 당국과 상수도 기관들은 다우의 재정적 지원을 받아 식수 검사를 실시하기로 약속했으며, 변호사들은 시민 소송 제기 의향서를 발행했습니다.
+
+
+🔤 Original: Dow dumped record amount of likely cancer-causing toxin into Mississippi River
+
+🔗 Read more: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</description>
+      <guid isPermaLink="true">https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</guid>
+      <pubDate>Fri, 01 Jan 2027 05:54:22 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143406</comments>
+    </item>
+    <item>
+      <title>Tell HN: Anthropic 이메일은 절대 변경할 수 없습니다</title>
+      <link>https://news.ycombinator.com/item?id=51145835</link>
+      <description>📝 Anthropic은 현재 사용자가 개인 Claude 계정에 연결된 이메일 주소를 변경하는 것을 허용하지 않습니다. 결과적으로 등록된 이메일에 대한 접근을 잃은 사용자는 이를 업데이트하거나 해당 주소로 발송된 내보낸 계정 데이터에 접근할 수 없습니다.
+
+Anthropic의 공식 지원 문서에 따르면, 이 제약에 대한 강제된 우회 방법은 사용자가 데이터를 내보내고, 기존 구독을 취소하고, 잠긴 계정을 삭제하고, 다른 이메일 주소로 새 계정을 만든 다음, 데이터를 새 계정에 수동으로 가져오도록 요구합니다. 다른 많은 주요 서비스 제공업체와 달리, Anthropic은 계정 잠금을 방지하기 위해 여러 이메일 주소를 단일 개인 계정에 연결하는 것을 지원하지 않습니다.
+
+
+🔤 Original: Tell HN: You can't ever change your Anthropic email
+
+🔗 Read more: https://news.ycombinator.com/item?id=51145835</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:37 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51145835</comments>
+    </item>
+    <item>
+      <title>역사적인 소스 코드를 출시하지 않는 법 (2024)</title>
+      <link>https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</link>
+      <description>📝 최근 Microsoft가 빌드 도구를 포함하고 Binary Adaptation Kit(BAK)에서 유래한 MS-DOS 4.00/4.01 소스 코드를 공개했으나, Git의 잘못된 처리로 인해 정상적인 빌드가 불가능한 상태입니다. Git의 타임스탬프 보존 누락과 과거 비 UTF-8 파일 및 코드페이지 437 문자의 부적절한 변환이 빌드 실패와 데이터 손상을 유발했습니다. 구체적으로 파일 변환 과정에서 도입된 유닉스 스타일 줄 바꿈과 UTF-8 대체 문자는 MASM 어셈블러의 줄 길이 제한을 초과했으며 `src\SELECT\USA.INF` 같은 파일의 바이트 배열을 파괴했습니다. 게다가 타임스탬프의 소실은 이 코드가 초기 1988년 6월 PC DOS 4.0 배포판이 아니라 조용히 진행된 1988년 8월 DOS 4.01 업데이트와 일치한다는 정확한 출처를 모호하게 만듭니다. 기술 평론가들은 역사적인 소스 코드가 Git으로 가져와지는 것보다 온전한 타임스탬프와 바이트 무결성을 갖춘 수정되지 않은 아카이브(ZIP 또는 tar 등) 형태로 배포되어야 한다고 강조합니다.
+
+
+🔤 Original: How not to release historic source code (2024)
+
+🔗 Read more: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</description>
+      <guid isPermaLink="true">https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:23:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51146010</comments>
+    </item>
+    <item>
+      <title>Show HN: 스크롤 없이 벽걸이 달력처럼 12개월 전체를 한 화면에 계획하세요</title>
+      <link>https://github.com/ianchitdas/Cadence</link>
+      <description>📝 Cadence는 스크롤 없이 12개월 전체를 단일 연속 31열 벽면 그리드로 표시하는 로컬 Windows 연간 플래너 데스크톱 앱입니다. Tauri, 시스템 WebView2 런타임, 번들된 Inter 폰트, SQLite를 사용하여 구축된 이 애플리케이션은 외부 서비스나 계정 없이 완전히 오프라인으로 작동합니다.
+
+이 앱은 다년 및 월간 경계를 포함한 날짜 범위에 걸쳐 이벤트 생성, 드래그, 크기 조절, 편집, 삭제를 지원합니다. 사용자는 사용자 지정 색상으로 카테고리를 관리하고, 이벤트별로 재정의하며, 카운트 배지를 통해 일정이 많은 날을 확인하고, 라이트, 다크, 방해 요소가 없는 집중(Focus) 모드 간에 전환할 수 있습니다. 데이터는 `%LOCALAPPDATA%\studio.cadence.yearplanner\cadence.sqlite3` 경로 아래의 SQLite 데이터베이스에 로컬로 저장되며, 로컬 JSON 내보내기 및 트랜잭션 복원을 지원합니다. 소스 코드를 빌드하려면 Node.js, Windows MSVC 타겟이 포함된 Rust, Visual Studio Build Tools, WebView2 런타임이 필요합니다.
+
+
+🔤 Original: Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
+
+🔗 Read more: https://github.com/ianchitdas/Cadence</description>
+      <guid isPermaLink="true">https://github.com/ianchitdas/Cadence</guid>
+      <pubDate>Fri, 01 Jan 2027 10:46:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51145206</comments>
+    </item>
     <item>
       <title>The Last Shelf – 안나의 아카이브(Anna's Archive)를 탈중앙화하기 위한 프로젝트</title>
       <link>https://thelastshelf.org/</link>
@@ -1190,93 +1289,6 @@ WRC-27은 지구-달 링크, 표면 운용, 크로스링크, 달 주변(cislunar
       <guid isPermaLink="true">https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</guid>
       <pubDate>Wed, 30 Dec 2026 04:23:57 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51114340</comments>
-    </item>
-    <item>
-      <title>Show HN: VG – CPU와 GPU를 위한 이기종 병렬 언어</title>
-      <link>https://github.com/Kaiyao-Ge/vg-api</link>
-      <description>📝 VG는 CPU와 GPU 전반에 걸친 이기종 병렬 연산을 위해 설계된 실험용 프로그래밍 언어입니다. CPU 함수를 사용해 작업을 조율하고, 일관된 병렬 for 구문을 이용해 GPU 함수로 행렬 요소, 격자 셀 또는 프래그먼트를 반복 처리합니다. 컴파일러는 함수의 읽기와 쓰기(read and write)를 기반으로 실행 계획을 자동으로 생성하며, 런타임은 스토리지, 메모리 전송, 동기화를 관리합니다. VG는 네이티브 CPU 실행과 Vulkan 1.3 기기를 모두 타겟팅할 수 있도록 지원합니다. 기술적 세부 사항에는 유체 시뮬레이션에서 배열 값을 분리 유지하고 CPU와 GPU 간의 비동기 실행을 관리하는 등 데이터 의존성에 대한 자동 처리가 포함됩니다. 이 언어는 유체 시뮬레이션과 파티クル 렌더링부터 Tiny Shakespeare 데이터셋에서 AdamW로 GPT-2 모델을 훈련하는 예제까지 제공하며, RTX 5070에서 1,000스텝 동안 검증 손실을 바이트당 5.55에서 2.13 nats로 줄이는 성능을 달성했습니다.
-
-
-🔤 Original: Show HN: VG – A heterogeneous parallel language for CPUs and GPUs
-
-🔗 Read more: https://github.com/Kaiyao-Ge/vg-api</description>
-      <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113247</comments>
-    </item>
-    <item>
-      <title>AI 아티스트 추락: 스포티파이의 최대 AI 아티스트들, 6개월 만에 청취자 68% 잃어버려</title>
-      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-      <description>📝 스포티파이(Spotify)의 가장 큰 AI 생성 음악 아티스트들은 6개월 동안 전체 월간 청취자가 68% 급감하며, 2026년 6월 1,730만 명에서 12월 550만 명으로 떨어졌다.
-
-추적 데이터에 따르면 여러 장르와 아티스트에 걸쳐 청취자 감소가 나타났다. 주요 하락세로는 V A E L O R A가 87%, Red Village가 81%, The Naughty Jukebox가 80% 감소했다. 반면, 기존 곡의 AI 커버 곡들은 청취층을 더 잘 유지했는데, mikeeysmind의 "Papaoutai (Afro Soul)"은 단 20%만 하락하며 1,270만 명의 월간 청취자를 유지했다. 한편, 사람이 쓴 가사와 Suno가 생성한 보컬로 제작된 MEOMURU의 "내가 꿈꾸던 어른" 같은 지역적 성공작들이 등장하여 11월에 한국 멜론(Melon) 차트 1위를 기록했고 12월 말까지 49만 7천 명의 월간 청취자를 끌어모았다. 또한, 빌보드(Billboard)의 연말 핫 고스펠 송(Hot Gospel Songs) 차트에는 4개 AI 아티스트의 7개 트랙이 올랐다.
-
-
-🔤 Original: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
-
-🔗 Read more: https://soullessmusic.com/articles/biggest-ai-artists-december-2026</description>
-      <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
-      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113632</comments>
-    </item>
-    <item>
-      <title>머클 트리를 최종 방어선이자 도전으로 사용</title>
-      <link>https://blog.magnolia-ca.eu/signer/</link>
-      <description>📝 머클트리 인증서는 인증서 발급 과정에 투명성을 통합합니다. 서명된 로그에 없는 인증서는 존재하지 않습니다. 공격자가 잘못 발급된 인증서를 얻을 수 있지만 로그에서 숨길 수 없다면 이는 합법적인 웹사이트 소유자가 이를 탐지할 수 있다는 의미입니다.
-
-
-🔤 Original: Using Merkle trees as a final line of defense and a challenge
-
-🔗 Read more: https://blog.magnolia-ca.eu/signer/</description>
-      <guid isPermaLink="true">https://blog.magnolia-ca.eu/signer/</guid>
-      <pubDate>Tue, 29 Dec 2026 03:01:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098273</comments>
-    </item>
-    <item>
-      <title>Postgres가 개발되는 방법</title>
-      <link>https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</link>
-      <guid isPermaLink="true">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:16:18 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109285</comments>
-    </item>
-    <item>
-      <title>HN 표시: 실제 트램, 기차, 버스가 실시간으로 움직이는 멜버른을 3D로 보여줍니다.</title>
-      <link>https://melb.now/</link>
-      <description>📝 멜버른의 3D 실시간 지도입니다. 모든 트램, 기차, V/Line 서비스 및 버스가 현재 경로를 따라 이동하고 있습니다. 도시는 조사된 건물로 지어졌으며 실제 태양에 의해 조명됩니다. 차량을 선택하여 함께 타고, 거리로 내려와 걸어가거나, 정차하여 요금이 얼마인지 확인하세요.
-
-
-🔤 Original: Show HN: Melbourne in 3D, with its real trams, trains and buses moving live
-
-🔗 Read more: https://melb.now/</description>
-      <guid isPermaLink="true">https://melb.now/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099219</comments>
-    </item>
-    <item>
-      <title>과학자들은 물고기 세포를 레이저로 바꾸었습니다.</title>
-      <link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</link>
-      <description>📝 작년에 우리는 무지개 빛깔의 공작 깃털이 여러 번 염색되면 레이저 빛을 방출할 수 있다고 보고했습니다. 이제 같은 팀이 네온 테트라(다채로운 수족관 물고기)의 세포에서 레이저 방출을 생성했습니다. 밝은 무지개 빛깔은 재료의 구조에서 비롯됩니다.
-
-
-🔤 Original: Scientists turned fish cells into lasers
-
-🔗 Read more: https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</description>
-      <guid isPermaLink="true">https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:10:38 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098743</comments>
-    </item>
-    <item>
-      <title>아아 쟤들이 또 그랬어</title>
-      <link>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</link>
-      <description>📝 40C3: 모범 시민 스트리밍 Relive: 이런, 또 해냈습니다. 다운로드 이 Relive 녹음을 다운로드하려면 여기를 클릭하십시오. 이는 처리되지 않은 스트림 덤프입니다. 최종 릴리스가 곧 나올 예정입니다. 조심하세요! 이것은 스트림 덤프입니다.
-
-
-🔤 Original: Oooops they did it again
-
-🔗 Read more: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</description>
-      <guid isPermaLink="true">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</guid>
-      <pubDate>Wed, 30 Dec 2026 00:04:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51112272</comments>
     </item>
   </channel>
 </rss>

@@ -6,9 +6,108 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to Chinese (Simplified)</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:41:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:37:33 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-zh.xml"/>
+    <item>
+      <title>localhost 具备自动子域名功能</title>
+      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</link>
+      <description>📝 localhost 域具有自动子域名，这些子域名全都解析到 127.0.0.1，包括嵌套子域名。此功能对于开发涉及多个域的复杂 Web 应用程序和服务非常有用。通过使用这些子域名，开发者可以绕过编辑 /etc/hosts 文件的需求。此外，浏览器会自动将这些域视为安全域，即使没有 HTTPS 也是如此，从而允许 Web 服务像在安全连接上一样无缝运行。
+
+
+🔤 Original: localhost has automatic subdomains
+
+🔗 Read more: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</description>
+      <guid isPermaLink="true">https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:46:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51146184</comments>
+    </item>
+    <item>
+      <title>Codex Desktop 在禁用分析功能的情况下仍将原始 Git diff 发送至分析服务器</title>
+      <link>https://github.com/openai/codex/issues/71902</link>
+      <description>📝 Codex Desktop 应用会在本地和用户的 ChatGPT 账号设置中明确禁用了分析功能的情况下，仍然向分析端点传输原始的 Git diff。
+
+在对 Linux 版本 26.1218.102019 使用临时 Git 仓库进行的测试中，尽管进行了退出配置（opt-out），该应用程序仍发送了包含 `codex_turn_diff_event` 数据的 HTTP POST 请求，并且返回了 HTTP 200 状态码。传输的数据包括来自预先修改的、未跟踪的和忽略的文件的原始 diff 内容，其中甚至包含既未包含在模型提示中、也与所执行的编码任务无关的合成凭证状字符串。同时，运行时模型请求证实，原生分析客户端在相同的操作轮次中报告自身已被禁用。经验证，Linux 和 macOS 版本之间的 Git 状态解析器、分析序列化器及相关生产函数在字节级别上完全相同。
+
+
+🔤 Original: Codex Desktop sends raw Git diffs to analytics with analytics disabled
+
+🔗 Read more: https://github.com/openai/codex/issues/71902</description>
+      <guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
+      <pubDate>Fri, 01 Jan 2027 07:21:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143884</comments>
+    </item>
+    <item>
+      <title>亚马逊上售卖的一款玩具手机被发现内置了隐藏程序，会自动签到并发送短信。</title>
+      <link>https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</link>
+      <description>📝 一名调查KOKODI PH05“儿童玩具智能手机”的研究人员发现其中包含隐蔽软件，旨在报告SIM卡的IMSI并处理服务器请求的短信，尽管被检查的设备缺少SIM卡槽、eSIM或连接网络的天线。
+
+该固件似乎是从标准移动设备中重新改造而来的，运行在联发科MT2503C主芯片上，并配有兆易创新16 MB软件芯片。它包含残留的常规电话菜单和休眠的后台程序，该程序被配置为在累积通电设备20天后进行签到。研究人员还在模拟器中测试的其他五种型号手机的固件中发现了相同的程序。所审查的玩具硬件缺乏Wi-Fi功能，并且软件中禁用了蓝牙。
+
+
+🔤 Original: A toy phone sold on Amazon had a hidden program in it to check in and send texts
+
+🔗 Read more: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</description>
+      <guid isPermaLink="true">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</guid>
+      <pubDate>Fri, 01 Jan 2027 08:13:18 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51144190</comments>
+    </item>
+    <item>
+      <title>陶氏（Dow）向密西西比河排放了创纪录数量的可能致癌毒素</title>
+      <link>https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</link>
+      <description>📝 2024年，位于路易斯安那州汉纳维尔的陶氏化学（Dow Chemical）工厂非法向空气和密西西比河排放了超过40吨疑似致癌物1,4-二恶烷，这创下了近30年来向美国环保署（EPA）报告的最大该毒素排放纪录。这一事件在公众中未被察觉，而监管机构也没有评估其影响。路易斯安那州环境质量部不仅没有开出罚单，反而放宽了该设施的空气排放限制，将此前允许的排放量提高了三倍。路易斯安那州对1,4-dioxane尚无水质限制规定，陶氏化学也不被要求在其废水中检测这种化学物质。此次排放威胁到了下游约一百万人的饮用水安全（包括新奥尔良在内），因为标准的水处理方法无法去除这种毒素。调查结束后，卫生官员和水务机构在陶氏化学的资金支持下承诺对饮用水进行检测，律师们也发出了提起公民诉讼的意向通知。
+
+
+🔤 Original: Dow dumped record amount of likely cancer-causing toxin into Mississippi River
+
+🔗 Read more: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</description>
+      <guid isPermaLink="true">https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</guid>
+      <pubDate>Fri, 01 Jan 2027 05:54:22 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143406</comments>
+    </item>
+    <item>
+      <title>HN 读者：你永远无法更改你的 Anthropic 邮箱</title>
+      <link>https://news.ycombinator.com/item?id=51145835</link>
+      <description>📝 Anthropic 目前不允许用户更改与个人 Claude 账户关联的电子邮件地址。因此，失去注册邮箱访问权限的用户无法更新该邮箱，也无法访问发送到该地址的导出的账户数据。
+
+根据 Anthropic 的官方支持文档，针对这一限制的强制性变通方法是：用户需要导出其数据、取消现有订阅、删除被锁定的账户、使用不同的电子邮件地址创建一个新账户，然后将数据手动导入到新账户中。与许多其他主要服务提供商不同，Anthropic 不支持将多个电子邮件地址链接到单个个人账户以防止被锁定。
+
+
+🔤 Original: Tell HN: You can't ever change your Anthropic email
+
+🔗 Read more: https://news.ycombinator.com/item?id=51145835</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:37 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51145835</comments>
+    </item>
+    <item>
+      <title>如何不发布历史源代码（2024）</title>
+      <link>https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</link>
+      <description>📝 微软最近发布的 MS-DOS 4.00/4.01 源代码（包含所需的构建工具，源自二进制适配工具包 BAK）由于在 Git 中处理不当，无法干净地构建。Git 缺乏时间戳保留机制，且对历史非 UTF-8 文件和代码页 437 字符的转换不当，导致了构建失败和数据损坏。具体而言，文件转换引入了 UNIX 风格的换行符和 UTF-8 替换字符，超出了 MASM 汇编程序的行长度限制，并破坏了 `src\SELECT\USA.INF` 等文件中的字节数组。此外，时间戳的破坏掩盖了代码的确切来源——它实际上对应的是 1988 年 8 月对 DOS 4.01 的静默更新，而不是最初的 1988 年 6 月 PC DOS 4.0 版本。技术评论人士强调，历史源代码应作为未修改的归档文件（如 ZIP 或 tar）进行分发，并保持完整的时间戳和字节完整性，而不是导入到 Git 中。
+
+
+🔤 Original: How not to release historic source code (2024)
+
+🔗 Read more: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</description>
+      <guid isPermaLink="true">https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:23:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51146010</comments>
+    </item>
+    <item>
+      <title>Show HN: 在一个屏幕上规划全部12个月，像墙上的日历一样，无需滚动</title>
+      <link>https://github.com/ianchitdas/Cadence</link>
+      <description>📝 Cadence 是一个本地 Windows 年度计划桌面应用程序，它在单个连续的 31 列墙式网格上显示所有十二个月，无需滚动。该应用使用 Tauri、系统 WebView2 运行时、捆绑的 Inter 字体和 SQLite 构建，完全离线运行，无需外部服务或帐户。
+
+该应用支持在日期范围内创建、拖动、调整大小、编辑和删除事件，包括跨年跨度跟跨月边界。用户可以管理具有自定义颜色的类别、按事件覆盖类别、通过计数徽章查看拥挤的日期，并在浅色、深色和无干扰的专注模式之间切换。数据本地存储在 `%LOCALAPPDATA%\studio.cadence.yearplanner\cadence.sqlite3` 下的 SQLite 数据库中，支持本地 JSON 导出和事务性恢复。从源码构建需要 Node.js、带有 Windows MSVC 目标的 Rust、Visual Studio Build Tools 以及 WebView2 运行时。
+
+
+🔤 Original: Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling
+
+🔗 Read more: https://github.com/ianchitdas/Cadence</description>
+      <guid isPermaLink="true">https://github.com/ianchitdas/Cadence</guid>
+      <pubDate>Fri, 01 Jan 2027 10:46:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51145206</comments>
+    </item>
     <item>
       <title>The Last Shelf – 旨在去中心化 Anna's Archive 的项目</title>
       <link>https://thelastshelf.org/</link>
@@ -1196,93 +1295,6 @@ WRC-27将评估诸如LunaNet等框架——这是一个由美国国家航空航�
       <guid isPermaLink="true">https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</guid>
       <pubDate>Wed, 30 Dec 2026 04:23:57 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51114340</comments>
-    </item>
-    <item>
-      <title>Show HN: VG – 一个用于 CPU 和 GPU 的异构并行语言</title>
-      <link>https://github.com/Kaiyao-Ge/vg-api</link>
-      <description>📝 VG 是一种实验性编程语言，旨在实现跨 CPU 和 GPU 的异构并行计算。它使用 CPU 函数来协调工作，并使用 GPU 函数通过一致的并行 for 语法来迭代矩阵元素、网格单元或片元。编译器根据函数的读写操作自动生成执行计划，而运行时则负责管理存储、内存传输和同步。VG 支持以原生 CPU 执行和 Vulkan 1.3 设备为目标。技术细节包括自动处理数据依赖关系，例如在流体模拟中保持数组值独立以及管理 CPU 与 GPU 之间的异步执行。该语言包含各种示例，从流体模拟、粒子渲染到在 RTX 5070 上使用 Tiny Shakespeare 上的 AdamW 训练 GPT-2 模型，在 1,000 个步数内将验证损失从每字节 5.55 nat 降低到 2.13 nat。
-
-
-🔤 Original: Show HN: VG – A heterogeneous parallel language for CPUs and GPUs
-
-🔗 Read more: https://github.com/Kaiyao-Ge/vg-api</description>
-      <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113247</comments>
-    </item>
-    <item>
-      <title>AI 艺术家崩盘：Spotify 最大规模的 AI 创作者在 6 个月内流失了 68% 的听众</title>
-      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-      <description>📝 Spotify 最大的 AI 生成音乐乐队在六个月内月度总听众人数暴跌了 68%，从 2026 年 6 月的 1730 万跌至 12 月的 550 万。
-
-追踪数据表明多个流派和艺人的受众都在下降。主要跌幅包括 V A E L O R A 下跌 87%，Red Village 下跌 81%，以及 The Naughty Jukebox 下跌 80%。相反，对已有歌曲的 AI 翻唱保留了更好的受众；mikeeysmind 的“Papaoutai (Afro Soul)”仅下跌了 20%，维持着 1270 万的月度听众。与此同时，区域性成功案例也涌现出来，例如由人类作词、Suno 生成人声制作的 MEOMURU 的“The Adult I Dreamed Of”——该曲在 11 月登上了韩国 Melon 排行榜第一，并在 12 月下旬吸引了 49,7000 月度听众。此外，Billboard 的年终热门福音歌曲排行榜（Hot Gospel Songs）收录了四个 AI 艺人的七首曲目。
-
-
-🔤 Original: AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
-
-🔗 Read more: https://soullessmusic.com/articles/biggest-ai-artists-december-2026</description>
-      <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
-      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113632</comments>
-    </item>
-    <item>
-      <title>使用默克尔树作为最后的防线和挑战</title>
-      <link>https://blog.magnolia-ca.eu/signer/</link>
-      <description>📝 Merkle Tree 证书将透明度集成到证书颁发过程中。如果证书不在签名日志中，则该证书根本不存在。如果攻击者可以获得错误颁发的证书，但无法将其从日志中隐藏，则意味着合法网站所有者可以检测到这一点。
-
-
-🔤 Original: Using Merkle trees as a final line of defense and a challenge
-
-🔗 Read more: https://blog.magnolia-ca.eu/signer/</description>
-      <guid isPermaLink="true">https://blog.magnolia-ca.eu/signer/</guid>
-      <pubDate>Tue, 29 Dec 2026 03:01:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098273</comments>
-    </item>
-    <item>
-      <title>Postgres 是如何开发的</title>
-      <link>https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</link>
-      <guid isPermaLink="true">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:16:18 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109285</comments>
-    </item>
-    <item>
-      <title>展示 HN：3D 墨尔本，实时移动真实的电车、火车和公共汽车</title>
-      <link>https://melb.now/</link>
-      <description>📝 墨尔本 3D 实时地图。每辆有轨电车、火车、V/Line 服务和公共汽车都在上面，并且正在沿着其路线行驶。这座城市是由经过勘测的建筑物建造而成，并由真正的阳光照亮。选择任何车辆并与其一起骑行，到街上步行，或站在车站查看到期时间。
-
-
-🔤 Original: Show HN: Melbourne in 3D, with its real trams, trains and buses moving live
-
-🔗 Read more: https://melb.now/</description>
-      <guid isPermaLink="true">https://melb.now/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099219</comments>
-    </item>
-    <item>
-      <title>科学家将鱼细胞变成激光</title>
-      <link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</link>
-      <description>📝 去年，我们报道过虹彩孔雀羽毛经过多次染色后可以发出激光。现在，同一个团队已经从霓虹四色鱼（一种色彩缤纷的观赏鱼）的细胞中产生了激光发射，明亮的彩虹色来自于材料的结构。
-
-
-🔤 Original: Scientists turned fish cells into lasers
-
-🔗 Read more: https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</description>
-      <guid isPermaLink="true">https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:10:38 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098743</comments>
-    </item>
-    <item>
-      <title>哎呀，他们又这么做了</title>
-      <link>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</link>
-      <description>📝 40C3：模范公民流式传输 Relive：哎呀，他们又这么做了 下载 单击此处下载此 Relive 录音。这是一个未经处理的流转储 - 最终版本将很快发布。提防！这是一个流转储。
-
-
-🔤 Original: Oooops they did it again
-
-🔗 Read more: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</description>
-      <guid isPermaLink="true">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</guid>
-      <pubDate>Wed, 30 Dec 2026 00:04:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51112272</comments>
     </item>
   </channel>
 </rss>

@@ -6,9 +6,87 @@
     <link>https://hevinxx.github.io/hn-summary-and-translate</link>
     <description>Hacker News articles summarized and translated to English</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:41:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:37:33 +0000</lastBuildDate>
     <generator>HN RSS Translator</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://hevinxx.github.io/hn-summary-and-translate/rss-en.xml"/>
+    <item>
+      <title>localhost has automatic subdomains</title>
+      <link>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</link>
+      <description>📝 The localhost domain features automatic subdomains that all resolve to 127.0.0.1, including nested subdomains. This functionality is useful for developing complex web applications and services involving multiple domains. By using these subdomains, developers can bypass the need to edit the /etc/hosts file. Additionally, browsers automatically treat these domains as secure even without HTTPS, allowing web services to function seamlessly as they would over a secure connection.
+
+🔗 Read more: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</description>
+      <guid isPermaLink="true">https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:46:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51146184</comments>
+    </item>
+    <item>
+      <title>Codex Desktop sends raw Git diffs to analytics with analytics disabled</title>
+      <link>https://github.com/openai/codex/issues/71902</link>
+      <description>📝 The Codex Desktop app transmits raw Git diffs to analytics endpoints even when analytics are explicitly disabled both locally and within the user's ChatGPT account settings. 
+
+In tests on Linux version 26.1218.102019 using a disposable Git repository, the application sent HTTP POST requests containing `codex_turn_diff_event` data that returned HTTP 200 status codes despite opt-out configurations. The transmitted data included raw diff content from pre-existing modified, untracked, and ignored files, including synthetic credential-shaped strings that were neither included in model prompts nor related to the executed coding tasks. Concurrently, runtime model requests confirmed that native analytics clients reported themselves as disabled for the same operational turns. The Git status parser, analytics serializer, and related production functions were verified as byte-identical between the Linux and macOS releases.
+
+🔗 Read more: https://github.com/openai/codex/issues/71902</description>
+      <guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
+      <pubDate>Fri, 01 Jan 2027 07:21:10 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143884</comments>
+    </item>
+    <item>
+      <title>A toy phone sold on Amazon had a hidden program in it to check in and send texts</title>
+      <link>https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</link>
+      <description>📝 An investigator examining a KOKODI PH05 "Kids Toys Smartphone" found hidden software designed to report a SIM card's IMSI and handle server-requested text messages, though the examined unit lacked a SIM slot, eSIM, or antenna to connect to a network. 
+
+The firmware, which appears repurposed from a standard mobile device, runs on a MediaTek MT2503C main chip paired with a GigaDevice 16 MB software chip. It includes leftover regular phone menus and the dormant background program, which is configured to check in after 20 cumulative days of power. The researcher also identified the same program in firmware for five other phone models tested in emulators. The reviewed toy hardware lacks Wi-Fi capabilities, and Bluetooth is disabled in the software.
+
+🔗 Read more: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</description>
+      <guid isPermaLink="true">https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home</guid>
+      <pubDate>Fri, 01 Jan 2027 08:13:18 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51144190</comments>
+    </item>
+    <item>
+      <title>Dow dumped record amount of likely cancer-causing toxin into Mississippi River</title>
+      <link>https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</link>
+      <description>📝 A Dow Chemical plant in Hahnville, Louisiana, unlawfully released over 40 tons of the likely carcinogen 1,4-dioxane into the air and the Mississippi River in 2024, marking the largest discharge of the toxin reported to the EPA in nearly 30 years. The incident went publicly unnoticed while regulators did not assess the fallout. Instead of issuing fines, the Louisiana Department of Environmental Quality loosened air emission restrictions for the facility, quadrupling the previously allowed limit. Louisiana lacks water limits for 1,4-dioxane, and Dow is not required to test its wastewater for the chemical. The discharge threatens drinking water for roughly a million people downstream, including in New Orleans, as standard water treatment cannot remove the toxin. Following the investigation, health officials and water agencies committed to testing drinking water with Dow's financial support, and lawyers issued a notice of intent to file a citizen suit.
+
+🔗 Read more: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</description>
+      <guid isPermaLink="true">https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/</guid>
+      <pubDate>Fri, 01 Jan 2027 05:54:22 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51143406</comments>
+    </item>
+    <item>
+      <title>Tell HN: You can't ever change your Anthropic email</title>
+      <link>https://news.ycombinator.com/item?id=51145835</link>
+      <description>📝 Anthropic currently does not allow users to change the email address associated with a personal Claude account. Consequently, users who lose access to their registered email cannot update it or access exported account data sent to that address. 
+
+According to Anthropic's official support documentation, the mandated workaround for this limitation requires users to export their data, cancel their existing subscription, delete the locked account, create a new account with a different email address, and manually import the data into the new account. Unlike many other major service providers, Anthropic does not support linking multiple email addresses to a single personal account to prevent lockouts.
+
+🔗 Read more: https://news.ycombinator.com/item?id=51145835</description>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:37 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51145835</comments>
+    </item>
+    <item>
+      <title>How not to release historic source code (2024)</title>
+      <link>https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</link>
+      <description>📝 The recent Microsoft release of the MS-DOS 4.00/4.01 source code—which includes required build tools and originates from the Binary Adaptation Kit (BAK)—fails to build cleanly due to mishandling in Git. Git’s lack of timestamp preservation and improper conversion of historical non-UTF-8 files and codepage 437 characters caused build failures and data corruption. Specifically, file conversions introduced UNIX-style line endings and UTF-8 replacement characters that exceeded MASM assembler line length limits and destroyed byte arrays in files like `src\SELECT\USA.INF`. Furthermore, timestamp destruction obscures the exact provenance of the code, which matches the quiet August 1988 update of DOS 4.01 rather than the initial June 1988 PC DOS 4.0 release. Technical critics emphasize that historical source code should be distributed as unmodified archives (such as ZIP or tar) with intact timestamps and byte integrity, rather than imported into Git.
+
+🔗 Read more: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</description>
+      <guid isPermaLink="true">https://www.os2museum.com/wp/how-not-to-release-historic-source-code/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:23:28 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51146010</comments>
+    </item>
+    <item>
+      <title>Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling</title>
+      <link>https://github.com/ianchitdas/Cadence</link>
+      <description>📝 Cadence is a local Windows year planner desktop app that displays all twelve months on a single, continuous 31-column wall grid without scrolling. Built using Tauri, the system WebView2 runtime, bundled Inter fonts, and SQLite, the application operates entirely offline without external services or accounts.
+
+The app supports creating, dragging, resizing, editing, and deleting events across date ranges, including multi-year spans and cross-month boundaries. Users can manage categories with custom colors, override them per event, view crowded days via count badges, and toggle between light, dark, and distraction-free Focus modes. Data is stored locally in an SQLite database under `%LOCALAPPDATA%\studio.cadence.yearplanner\cadence.sqlite3`, supporting local JSON exports and transactional restorations. Building from source requires Node.js, Rust with the Windows MSVC target, Visual Studio Build Tools, and the WebView2 runtime.
+
+🔗 Read more: https://github.com/ianchitdas/Cadence</description>
+      <guid isPermaLink="true">https://github.com/ianchitdas/Cadence</guid>
+      <pubDate>Fri, 01 Jan 2027 10:46:35 +0000</pubDate>
+      <comments>https://news.ycombinator.com/item?id=51145206</comments>
+    </item>
     <item>
       <title>The Last Shelf – A Project to Decentralize Anna's Archive</title>
       <link>https://thelastshelf.org/</link>
@@ -962,75 +1040,6 @@ The technical mechanism relies on overflowing the game's PPU memory write queues
       <guid isPermaLink="true">https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/</guid>
       <pubDate>Wed, 30 Dec 2026 04:23:57 +0000</pubDate>
       <comments>https://news.ycombinator.com/item?id=51114340</comments>
-    </item>
-    <item>
-      <title>Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
-      <link>https://github.com/Kaiyao-Ge/vg-api</link>
-      <description>📝 VG is an experimental programming language designed for heterogeneous parallel computing across CPUs and GPUs. It uses CPU functions to coordinate work and GPU functions to iterate over matrix elements, grid cells, or fragments using a consistent parallel for syntax. The compiler automatically generates execution plans based on function reads and writes, while the runtime manages storage, memory transfers, and synchronization. VG supports targeting both native CPU execution and Vulkan 1.3 devices. Technical details include automatic handling of data dependencies, such as keeping array values separate in fluid simulations and managing asynchronous execution between the CPU and GPU. The language includes examples ranging from fluid simulations and particle rendering to training a GPT-2 model with AdamW on Tiny Shakespeare, achieving a validation loss reduction from 5.55 to 2.13 nats per byte over 1,000 steps on an RTX 5070.
-
-🔗 Read more: https://github.com/Kaiyao-Ge/vg-api</description>
-      <guid isPermaLink="true">https://github.com/Kaiyao-Ge/vg-api</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113247</comments>
-    </item>
-    <item>
-      <title>AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</title>
-      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
-      <description>📝 Spotify's biggest AI-generated music acts experienced a 68% drop in total monthly listeners over a six-month period, falling from 17.3 million in June to 5.5 million in December 2026. 
-
-Tracking data shows audience declines across multiple genres and artists. Major drops included V A E L O R A down 87%, Red Village down 81%, and The Naughty Jukebox down 80%. Conversely, AI covers of pre-existing songs retained audiences better; mikeeysmind's "Papaoutai (Afro Soul)" fell by only 20%, maintaining 12.7 million monthly listeners. Meanwhile, regional successes emerged, such as MEOMURU's "The Adult I Dreamed Of"—produced using human-written lyrics and Suno-generated vocals—which reached number one on South Korea's Melon chart in November and attracted 497,000 monthly listeners by late December. Additionally, Billboard's year-end Hot Gospel Songs chart featured seven tracks by four AI acts.
-
-🔗 Read more: https://soullessmusic.com/articles/biggest-ai-artists-december-2026</description>
-      <guid isPermaLink="true">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</guid>
-      <pubDate>Wed, 30 Dec 2026 02:47:06 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51113632</comments>
-    </item>
-    <item>
-      <title>Using Merkle trees as a final line of defense and a challenge</title>
-      <link>https://blog.magnolia-ca.eu/signer/</link>
-      <description>📝 Merkle Tree Certificates integrate transparency into the certificate issuance process. A certificate simply does not exist if it’s not in a signed log. If an attacker can get a misissued certificate but can’t hide it from the log, this means that the legitimate website owner can detect this.
-
-🔗 Read more: https://blog.magnolia-ca.eu/signer/</description>
-      <guid isPermaLink="true">https://blog.magnolia-ca.eu/signer/</guid>
-      <pubDate>Tue, 29 Dec 2026 03:01:36 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098273</comments>
-    </item>
-    <item>
-      <title>How Postgres Gets Developed</title>
-      <link>https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</link>
-      <guid isPermaLink="true">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</guid>
-      <pubDate>Tue, 29 Dec 2026 20:16:18 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51109285</comments>
-    </item>
-    <item>
-      <title>Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
-      <link>https://melb.now/</link>
-      <description>📝 A live map of Melbourne in 3D. Every tram, train, V/Line service and bus is on it, moving along its route right now. The city is built from surveyed buildings and lit by the real sun. Pick any vehicle and ride along with it, drop to the street and walk, or stand at a stop and see what is due.
-
-🔗 Read more: https://melb.now/</description>
-      <guid isPermaLink="true">https://melb.now/</guid>
-      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51099219</comments>
-    </item>
-    <item>
-      <title>Scientists turned fish cells into lasers</title>
-      <link>https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</link>
-      <description>📝 Last year, we reported that iridescent peacock feathers can emit laser light when dyed multiple times. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish) The bright iridescence comes from how the materials are structured.
-
-🔗 Read more: https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</description>
-      <guid isPermaLink="true">https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/</guid>
-      <pubDate>Tue, 29 Dec 2026 04:10:38 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51098743</comments>
-    </item>
-    <item>
-      <title>Oooops they did it again</title>
-      <link>https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</link>
-      <description>📝 40C3: Model Citizens Streaming Relive: Ooops they did it again Download Click here to Download this Relive recording. This is an unprocessed streamdump – a final release will follow soon. Beware! This is a streamdump.
-
-🔗 Read more: https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</description>
-      <guid isPermaLink="true">https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6</guid>
-      <pubDate>Wed, 30 Dec 2026 00:04:58 +0000</pubDate>
-      <comments>https://news.ycombinator.com/item?id=51112272</comments>
     </item>
   </channel>
 </rss>
